@@ -1,0 +1,40 @@
+{
+  "stamp": "20261126",
+  "asof": "Rating actions as of Nov 25, 2026",
+  "kicker": "NVDA / CREDIT RATINGS / 2026",
+  "title": "Nvidia Under Watch",
+  "subtitle": "Moody's cut the outlook; S&P put the AA rating on negative watch.",
+  "agencies": [
+    { "key": "moodys",  "name": "Moody's",    "logo": "MCO.png"  },
+    { "key": "sp",      "name": "S&P Global", "logo": "SPGI.png" }
+  ],
+  "table_head": ["AGENCY", "RATING MOVE", "ACTION / DATE"],
+  "status": {
+    "down":  { "color": "#F1541E", "ink": "#C93C10", "tint": "#FFF0E8" },
+    "watch": { "color": "#F1541E", "ink": "#C93C10", "tint": "#FFF0E8" }
+  },
+  "moves": [
+    {
+      "key": "moodys",
+      "agency": "Moody's",
+      "detail": "Aa1 affirmed · outlook cut",
+      "old": "Positive",
+      "new": "Stable",
+      "new_solid": true,
+      "action": "OUTLOOK CUT",
+      "date": "Nov 18, 2026",
+      "status": "down"
+    },
+    {
+      "key": "sp",
+      "agency": "S&P Global",
+      "detail": "AA affirmed · 90-day review",
+      "old": "AA",
+      "new": "AA",
+      "new_solid": false,
+      "action": "NEGATIVE WATCH",
+      "date": "Nov 25, 2026",
+      "status": "watch"
+    }
+  ]
+}
