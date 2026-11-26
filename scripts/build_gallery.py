@@ -84,6 +84,7 @@ POST_OF = {
     'sox-drawdown': 'gpu-capex-sox',
 }
 POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
+             'nvda-watch': 'Nvidia Under Watch',
              'nasdaq-deepv': 'Nasdaq Deepv',
              'nvda-huang-bounce': 'Nvda Huang Bounce',
              'assets-2x2': 'Assets 2X2',
