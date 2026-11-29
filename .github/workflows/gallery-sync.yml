@@ -27,6 +27,10 @@ on:
         description: '可選：只渲染最近 N 天（留空＝全部）'
         required: false
         default: ''
+      include:
+        description: '可選：強制收錄日期偏舊的卡（逗號分隔檔名）'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -53,6 +57,7 @@ jobs:
           ARGS=""
           [ -n "${{ github.event.inputs.days }}" ] && ARGS="$ARGS --days ${{ github.event.inputs.days }}"
           [ -n "${{ github.event.inputs.show }}" ] && ARGS="$ARGS --show ${{ github.event.inputs.show }}"
+          [ -n "${{ github.event.inputs.include }}" ] && ARGS="$ARGS --include ${{ github.event.inputs.include }}"
           echo "build_gallery.py$ARGS"
           python3 scripts/build_gallery.py $ARGS
 
