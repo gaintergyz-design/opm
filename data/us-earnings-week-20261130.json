@@ -1,0 +1,140 @@
+{
+  "stem": "us-earnings-week-20261130",
+  "headline": "Who reports this week?",
+  "subhead": "23 US companies · Nov 30–Dec 4, 2026 · all times ET",
+  "note": "BMO = before market open, AMC = after market close. Schedules can change; check company filings.",
+  "meta": "US earnings · Week of Nov 30–Dec 4, 2026 · ET",
+  "days": [
+    {
+      "label": "MON",
+      "date": "11/30",
+      "bmo": [
+        [
+          "CHA",
+          "Chagee"
+        ]
+      ],
+      "amc": [
+        [
+          "NNE",
+          "Nano Nuclear Energy"
+        ],
+        [
+          "RBRK",
+          "Rubrik"
+        ]
+      ]
+    },
+    {
+      "label": "TUE",
+      "date": "12/01",
+      "bmo": [
+        [
+          "CPRT",
+          "Copart"
+        ]
+      ],
+      "amc": [
+        [
+          "CRDO",
+          "Credo Technology"
+        ],
+        [
+          "GTLB",
+          "GitLab"
+        ],
+        [
+          "MDB",
+          "MongoDB"
+        ],
+        [
+          "MRVL",
+          "Marvell Technology"
+        ],
+        [
+          "NTAP",
+          "NetApp"
+        ],
+        [
+          "OKTA",
+          "Okta"
+        ]
+      ]
+    },
+    {
+      "label": "WED",
+      "date": "12/02",
+      "bmo": [
+        [
+          "M",
+          "Macy's"
+        ],
+        [
+          "VFS",
+          "VinFast Auto"
+        ]
+      ],
+      "amc": [
+        [
+          "AEO",
+          "American Eagle"
+        ],
+        [
+          "AI",
+          "C3.ai"
+        ],
+        [
+          "CRM",
+          "Salesforce"
+        ],
+        [
+          "SNOW",
+          "Snowflake"
+        ]
+      ]
+    },
+    {
+      "label": "THU",
+      "date": "12/03",
+      "bmo": [
+        [
+          "DG",
+          "Dollar General"
+        ],
+        [
+          "KR",
+          "Kroger"
+        ],
+        [
+          "VSXY",
+          "Victoria's Secret"
+        ]
+      ],
+      "amc": [
+        [
+          "DOCU",
+          "DocuSign"
+        ],
+        [
+          "IOT",
+          "Samsara"
+        ],
+        [
+          "PATH",
+          "UiPath"
+        ],
+        [
+          "ULTA",
+          "Ulta Beauty"
+        ]
+      ]
+    },
+    {
+      "label": "FRI",
+      "date": "12/04",
+      "bmo": [],
+      "amc": []
+    }
+  ],
+  "caption": "Marvell Technology ($MRVL) is the semiconductor name to watch this week, with earnings due after the U.S. close on December 1 ET. The focus is on its data center business, custom compute chips and high-speed interconnect products: can cloud providers' AI spending keep turning into real opportunities for Marvell? How are customer programs progressing and new products ramping? And what will shifts in legacy demand mean? For Marvell, the market wants to see more than AI-linked growth - order visibility, product delivery and margin quality matter too. Management's take on forward demand is worth listening to.\n\nCredo Technology ($CRDO) offers another window into AI connectivity demand. Watch customer adoption of its high-speed connectivity products, the rollout of new products, and how data center build-out is changing demand.\n\nSalesforce ($CRM) is the core software name of the week, reporting after the close on December 2 ET. The key questions: how resilient is demand for customer relationship management, are customers adopting its AI agent products, and can new features drive paid adoption and renewals? Growth is not the only thing that matters - so is the payoff on investment. Whether Salesforce can keep operating efficiency while pushing AI forward, and turn \"customer adoption - revenue growth - margin improvement\" into a clearer path, will be a big part of the story.\n\nVinFast Auto ($VFS) offers a look at overseas expansion in EVs. Model deliveries, sales network build-out, production and inventory management, plus costs and funding are all worth watching. For an automaker still expanding, the balance between growth speed and capital efficiency matters too.\n\nBeyond Salesforce, several data and software names report this week. Snowflake ($SNOW), MongoDB ($MDB) and NetApp ($NTAP) offer a read on customer demand and usage from data management, cloud services and enterprise storage. Rubrik ($RBRK) and Okta ($OKTA) focus on data protection and identity management, where customer expansion, renewals and subscription performance are worth watching. GitLab ($GTLB), UiPath ($PATH) and C3.ai ($AI) show how AI is combining with development, automation and enterprise applications - and whether that converts into recurring payments. Samsara ($IOT) is about customer expansion for its connected operations platform, while DocuSign ($DOCU) is about the stability of eSignature and the growth potential of contract management products.\n\nConsumer earnings show both how companies are running and what shoppers are choosing. Macy's ($M) is a window into department store spending; Kroger ($KR) offers clues on shopping habits and private-label performance; Dollar General ($DG) is about demand from price-sensitive shoppers, store operations and inventory efficiency; Ulta Beauty ($ULTA) is about beauty demand, brand mix, promotions and loyalty.\n\nOn apparel: Victoria's Secret ($VSXY) - brand adjustments, core category performance and inventory management; American Eagle Outfitters ($AEO) - demand from younger shoppers, brand performance, and how discounting affects margins."
+}
