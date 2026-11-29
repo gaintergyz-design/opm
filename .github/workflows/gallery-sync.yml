@@ -31,6 +31,10 @@ on:
         description: '可選：強制收錄日期偏舊的卡（逗號分隔檔名）'
         required: false
         default: ''
+      full:
+        description: '可選：傳 1 強制全量重建索引（補文案／重排時用）'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -58,6 +62,7 @@ jobs:
           [ -n "${{ github.event.inputs.days }}" ] && ARGS="$ARGS --days ${{ github.event.inputs.days }}"
           [ -n "${{ github.event.inputs.show }}" ] && ARGS="$ARGS --show ${{ github.event.inputs.show }}"
           [ -n "${{ github.event.inputs.include }}" ] && ARGS="$ARGS --include ${{ github.event.inputs.include }}"
+          [ "${{ github.event.inputs.full }}" = "1" ] && ARGS="$ARGS --full"
           echo "build_gallery.py$ARGS"
           python3 scripts/build_gallery.py $ARGS
 
