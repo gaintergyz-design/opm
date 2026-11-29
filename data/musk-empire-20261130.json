@@ -1,0 +1,41 @@
+{
+  "stem": "musk-empire-20261130",
+  "as_of": "As of Nov 27, 2026",
+  "eyebrow": "TESLA SHAREHOLDER MEETING  ·  DEC 3, 4:00 PM ET",
+  "headline": ["Musk's $3T empire", "takes shape?"],
+  "subtitle": "A Tesla–SpaceX tie-up would be the largest corporate merger ever",
+  "merger_label": "POTENTIAL MERGER SIZE",
+  "merger_value": "$3,280B",
+  "merger_parts": ["TSLA $1,550B", "+ SPCX $1,730B"],
+  "joint": "Joint project: Terafab chip manufacturing",
+  "entities": [
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "cap": "$1,550B",
+      "color": "#F1541E",
+      "soft": "#FEEDE7",
+      "items": ["Electric vehicles", "FSD & Robotaxi", "Optimus humanoid robots", "Megapack energy storage"]
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SpaceX",
+      "cap": "$1,730B",
+      "color": "#2E7CF6",
+      "soft": "#EAF2FF",
+      "items": ["Rockets & space launch", "xAI & Grok", "Starlink satellites", "AI data centers & space compute"]
+    }
+  ],
+  "control_title": "MUSK'S CONTROL",
+  "control": [
+    { "label": "TSLA votes now", "value": 20, "color": "#00A98C" },
+    { "label": "SPCX votes now", "value": 84, "color": "#00A98C" },
+    { "label": "Equity after deal (est.)", "value": 37, "color": "#FF8A1E" },
+    { "label": "Votes after deal (est.)", "value": 56, "color": "#FF8A1E" }
+  ],
+  "catalyst_title": "S&P 500 CATALYST",
+  "catalyst_value": "~10%",
+  "catalyst_lines": ["PASSIVE BUYING IF SPCX", "JOINS THE S&P 500"],
+  "caption": "Biggest merger ever? Tesla + SpaceX = $3,280B.\nMusk's votes: 20% at TSLA, 84% at SPCX, ~56% post-deal.",
+  "notes": "Source card: 富途牛牛〈特斯拉股東大會／馬斯克商業帝國〉(2026-11-27, user-provided image). Figures retained verbatim and converted to $B: merged size ~$3.28T = $3,280B; TSLA cap ~$1.55T = $1,550B; SPCX cap ~$1.73T = $1,730B; Musk control 20% / 84% / 37% / 56%; S&P 500 passive buying ~10%. OPM rules applied: English only, no diagonal watermark, explicit MiSans font weights, OPM wordmark top right, standard footer, generous spacing, no horizontal rules between list rows, US ticker above company name, no extra annotations or source notes on card."
+}
