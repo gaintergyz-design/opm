@@ -1,0 +1,94 @@
+{
+  "stem": "wallstreet-2027-targets-20261130",
+  "as_of": "As of Nov 24, 2026",
+  "eyebrow": "WALL STREET  ·  S&P 500 END-2027 TARGETS",
+  "headline": [
+    "8,700 is the new black",
+    "JPMorgan says 8,200"
+  ],
+  "banks": [
+    {
+      "firm": "Deutsche Bank",
+      "strategist": "Binky Chadha",
+      "target": 9000,
+      "upside": 25.0,
+      "eps": null,
+      "tier": "high",
+      "note": "Street high"
+    },
+    {
+      "firm": "Yardeni Research",
+      "strategist": "Ed Yardeni",
+      "target": 9000,
+      "upside": 25.0,
+      "eps": null,
+      "tier": "high",
+      "note": "Ties DB"
+    },
+    {
+      "firm": "UBS",
+      "strategist": "Mike Ryan",
+      "target": 8900,
+      "upside": 23.6,
+      "eps": "$430",
+      "tier": "high",
+      "note": ""
+    },
+    {
+      "firm": "Goldman Sachs",
+      "strategist": "David Kostin",
+      "target": 8700,
+      "upside": 20.8,
+      "eps": "$415",
+      "tier": "mid",
+      "note": ""
+    },
+    {
+      "firm": "Morgan Stanley",
+      "strategist": "Michael Wilson",
+      "target": 8700,
+      "upside": 20.8,
+      "eps": "~$420",
+      "tier": "mid",
+      "note": ""
+    },
+    {
+      "firm": "Barclays",
+      "strategist": "Venu Krishna",
+      "target": 8700,
+      "upside": 20.8,
+      "eps": "$434",
+      "tier": "mid",
+      "note": ""
+    },
+    {
+      "firm": "Wells Fargo",
+      "strategist": "Christopher Harvey",
+      "target": 8200,
+      "upside": 13.9,
+      "eps": "$425",
+      "tier": "low",
+      "note": ""
+    },
+    {
+      "firm": "JPMorgan",
+      "strategist": "Dubravko Lakos-Bujas",
+      "target": 8200,
+      "upside": 13.9,
+      "eps": "$430",
+      "tier": "jpm",
+      "note": ""
+    },
+    {
+      "firm": "BofA",
+      "strategist": "Savita Subramanian",
+      "target": 7800,
+      "upside": 8.3,
+      "eps": null,
+      "tier": "low",
+      "note": "Street low"
+    }
+  ],
+  "caption": "Wall Street's 2027 targets side by side: JPMorgan is one of the \"most bearish bulls\"\n\nMajor banks' end-2027 S&P 500 targets range from BofA's 7,800 to Deutsche Bank's 9,000, with three firms landing on exactly the same number. JPMorgan's 8,200 ties Wells Fargo for second-lowest, ahead of only BofA — but its $430 EPS forecast tops Goldman's $415 and matches UBS. Put another way, JPMorgan's conservatism shows up in its valuation multiple, not its earnings forecast.\n\nGoldman Sachs, Morgan Stanley and Barclays all call for 8,700 — but their macro paths could not be more different. Goldman sees slower earnings and lower yields; Morgan Stanley assumes the 10-year stays at 5% and recommends full stock exposure; Barclays counts on chip stocks to deliver half of earnings growth. Deutsche Bank has the Street-high 9,000 — yet its own credit team is recommending buying puts. BofA's bear case is 6,600; Morgan Stanley's bear case is 6,000, with a bull case of 10,000.\n\nThe Bloomberg survey average is 8,638 and the Reuters poll median of 42 forecasters is 8,150 — JPMorgan's call sits closer to what actual money managers expect than to the strategist crowd's midpoint.",
+  "notes": "Source card: ZeroHedge / JPMorgan, Goldman Sachs, Morgan Stanley, BofA, Barclays, UBS, Deutsche Bank, Wells Fargo, Bloomberg, Reuters, CNBC (image supplied by user, update to Nov 24). Targets retained verbatim from image: DB & Yardeni 9000 (+25.0%), UBS 8900 (+23.6%), GS/MS/Barclays 8700 (+20.8%), Wells Fargo & JPM 8200 (+13.9%), BofA 7800 (+8.3%). EPS: UBS $430, GS $415, MS ~$420, Barclays $434, Wells Fargo $425, JPM $430. Per user 2026-11-30 revision: Citi row removed (no published 2027 target), bottom two-column analysis panel removed, subtitle removed, headline/list font sizes and row spacing enlarged to fill the page. OPM rules applied: English only, no diagonal watermark, eyebrow top-aligned with OPM logo, explicit MiSans font files, no horizontal rules between list rows, generous spacing, OPM wordmark top right, standard footer, no source note on card. Full Chinese-to-English translation of the user's caption is delivered in chat, not on the card."
+}
