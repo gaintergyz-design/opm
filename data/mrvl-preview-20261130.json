@@ -1,0 +1,39 @@
+{
+  "stem": "mrvl-earnings-preview-20261130",
+  "as_of": "As of Nov 30, 2026",
+  "eyebrow": "EARNINGS PREVIEW",
+  "ticker": "MRVL",
+  "company": "Marvell Technology",
+  "quarters": ["2026Q4", "2027Q1", "2027Q2", "2027Q3", "2027Q4"],
+  "revenue": {
+    "axis": [2.0, 2.5, 3.0, 3.5, 4.0],
+    "min": 2.0,
+    "max": 4.0,
+    "actual": [2.2187, 2.4178, 2.7393, null, null],
+    "estimate": [2.2093, 2.4078, 2.7108, 3.1522, 3.7278],
+    "actual_disp": ["$2.22B", "$2.42B", "$2.74B", "", ""],
+    "est_disp": ["$2.21B", "$2.41B", "$2.71B", "$3.15B", "$3.73B"]
+  },
+  "eps": {
+    "axis": [0.0, 0.3, 0.6, 0.9],
+    "min": 0.0,
+    "max": 0.9,
+    "actual": [0.46, 0.04, 0.33, null, null],
+    "estimate": [0.345, 0.323, 0.41, 0.542, 0.79],
+    "actual_disp": ["0.460", "0.040", "0.330", "", ""],
+    "est_disp": ["0.345", "0.323", "0.410", "0.542", "0.790"]
+  },
+  "rating": {
+    "consensus": "STRONG BUY",
+    "avg_target": "$317.12",
+    "bar": [0.86, 0.13, 0.01],
+    "bar_labels": ["Buy", "Hold", "Sell"],
+    "analysts": [
+      { "firm": "Piper Sandler", "old": "325", "new": "325", "rating": "BUY", "analyst": "Harsh Kumar" },
+      { "firm": "Oppenheimer", "old": "425", "new": "325", "rating": "BUY", "analyst": "Rick Schafer" },
+      { "firm": "UBS", "old": "350", "new": "350", "rating": "BUY", "analyst": "Timothy Arcuri" }
+    ]
+  },
+  "caption": "$Marvell Technology (MRVL.US)$ will report fiscal Q3 2027 results after the U.S. market close on Dec 1 (ET), covering the quarter ended Oct 31, 2026.\n\nInvestors are watching Marvell's custom AI chips, its data center business, and progress in its bid to acquire optical communications giant $Lumentum (LITE.US)$. Consensus calls for fiscal Q3 2027 revenue of $3.15B, up 51.95% year over year, and EPS of $0.542. On price targets, Wall Street's average is $317.12, implying 90% upside, with a high of $450 and a low of $175.\n\nManagement's earlier Q3 and full-year guidance was exceptionally strong. It sees Q3 revenue accelerating further to $3.15B, with year-over-year growth topping 50%. At its October Investor Day, the company raised its fiscal 2028 revenue outlook to about $20B from $18B, and set a goal of more than $12B in custom chip revenue in fiscal 2029.\n\nOverall, if next-quarter revenue guidance, AI orders and margin outlook all come in above expectations, it could be a key catalyst for a share-price rebound. But if results merely meet expectations, or management sounds less upbeat about future growth, the market may keep working through the valuation pressure built up earlier.",
+  "notes": "Source: user-provided Futu Bull image '邁威爾科技業績前瞻' (2026-11-30). Transcribed verbatim: revenue 22.187/22.093, 24.178/24.078, 27.393/27.108, 31.522, 37.278 億 USD; EPS 0.460/0.345, 0.040/0.323, 0.330/0.410, 0.542, 0.790; consensus Strong Buy, avg target 317.12; Piper Sandler 325→325 Buy/Harsh Kumar, Oppenheimer 425→325 Buy/Rick Schafer, UBS 350→350 Buy/Timothy Arcuri. Revenue converted from 億 to $B (e.g. 22.187億 = $2.2187B, shown $2.22B). Distribution bar widths visually approximated from source; no percentages printed. Win-rate figures (70.30% / 67.40% / 65.20%) deliberately omitted per user request; ratings retained. 2026-11-30 second pass per user: eyebrow reduced to 'EARNINGS PREVIEW'; subtitle removed; 'Marvell Technology' moved onto the MRVL line; MRVL logo added beside top-right OPM mark; content-area fonts and spacing enlarged; distribution bar square-cornered. 2026-11-30 third pass: caption replaced with the full English translation of the user's Chinese post per '无需压缩文案' (not the compressed OPM short version). OPM rules: English only, no source note, no diagonal watermark, OPM wordmark top right, eyebrow aligned to logo top, explicit MiSans font files, generous spacing, no horizontal rules between analyst rows, no extra annotations."
+}
