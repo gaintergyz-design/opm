@@ -1,0 +1,72 @@
+{
+  "stem": "week-ahead-20261130",
+  "eyebrow": "NOV 30 – DEC 04, 2026",
+  "headline": ["Week Ahead"],
+  "subtitle": "All times ET · day prefix = event's ET day",
+  "days": [
+    {
+      "day": "MON",
+      "date": "NOV 30",
+      "groups": [
+        { "kind": "EVENTS", "items": [
+          { "time": "SUN 8:05 PM", "text": "BoJ Gov. Kazuo Ueda speaks" },
+          { "time": "SUN 11:30 PM", "text": "BoJ Gov. Ueda press conference" },
+          { "time": "NOV 30–DEC 3", "text": "Nvidia GTC · Washington, D.C." },
+          { "time": "NOV 30–DEC 4", "text": "Amazon AWS re:Invent · Las Vegas" }
+        ]}
+      ]
+    },
+    {
+      "day": "TUE",
+      "date": "DEC 01",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "MON 8:45 PM", "text": "China RatingDog Manufacturing PMI" },
+          { "time": "10:00 AM", "text": "US ISM Manufacturing PMI" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "", "text": "Jensen Huang: closed-door House questioning" },
+          { "time": "", "text": "Silicon Valley Humanoid Robot Summit · Optimus Gen 3 debut" }
+        ]},
+        { "kind": "EARNINGS", "pre": ["NIO"], "post": ["MRVL", "CRDO"] }
+      ]
+    },
+    {
+      "day": "WED",
+      "date": "DEC 02",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "8:15 AM", "text": "US ADP Employment Change" }
+        ]},
+        { "kind": "EARNINGS", "post": ["CRM", "SNOW", "AI"] }
+      ]
+    },
+    {
+      "day": "THU",
+      "date": "DEC 03",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "8:30 AM", "text": "US Initial Jobless Claims" },
+          { "time": "10:00 AM", "text": "US ISM Services PMI" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "10:00 AM", "text": "Jensen Huang testifies at Senate hearing" }
+        ]}
+      ]
+    },
+    {
+      "day": "FRI",
+      "date": "DEC 04",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "8:30 AM", "text": "US Nonfarm Payrolls" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "THU 4:00 PM", "text": "Tesla Annual Shareholder Meeting · Austin, TX" },
+          { "time": "", "text": "Trump tariffs on polysilicon & derivatives take effect" }
+        ]}
+      ]
+    }
+  ],
+  "caption": "Who lines up behind Jensen Huang this week?\nGTC kicks off today, the Senate hearing lands Thursday, and payrolls close it out Friday.\nA packed five days."
+}
