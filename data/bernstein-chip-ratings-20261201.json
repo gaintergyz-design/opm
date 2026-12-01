@@ -1,0 +1,37 @@
+{
+  "stem": "bernstein-chip-ratings-20261201",
+  "meta": "Prices as of Nov 27, 2026 close · Upside = target vs close",
+  "eyebrow": "BERNSTEIN  ·  U.S. SEMICONDUCTOR RATINGS",
+  "headline": [
+    "Bernstein's chip calls",
+    "up to 86% upside"
+  ],
+  "groups": [
+    {
+      "label": "OUTPERFORM",
+      "tone": "teal",
+      "stocks": [
+        { "ticker": "NVDA", "name": "NVIDIA", "close": 150.49, "target": 200, "upside": 33 },
+        { "ticker": "AVGO", "name": "Broadcom", "close": 312.34, "target": 575, "upside": 84 },
+        { "ticker": "AMAT", "name": "Applied Materials", "close": 322.04, "target": 600, "upside": 86 },
+        { "ticker": "LRCX", "name": "Lam Research", "close": 192.69, "target": 350, "upside": 82 },
+        { "ticker": "KLAC", "name": "KLA", "close": 140.86, "target": 225, "upside": 60 },
+        { "ticker": "AMD", "name": "Advanced Micro Devices", "close": 424.54, "target": 650, "upside": 53 },
+        { "ticker": "ADI", "name": "Analog Devices", "close": 346.00, "target": 410, "upside": 19 },
+        { "ticker": "PDFS", "name": "PDF Solutions", "close": 34.68, "target": 50, "upside": 44 }
+      ]
+    },
+    {
+      "label": "MARKET PERFORM",
+      "tone": "slate",
+      "stocks": [
+        { "ticker": "INTC", "name": "Intel", "close": 57.40, "target": 75, "upside": 31, "logo_square": true },
+        { "ticker": "NXPI", "name": "NXP Semiconductors", "close": 253.19, "target": 270, "upside": 7 },
+        { "ticker": "QCOM", "name": "Qualcomm", "close": 179.27, "target": 155, "upside": -14 },
+        { "ticker": "TXN", "name": "Texas Instruments", "close": 281.85, "target": 310, "upside": 10 }
+      ]
+    }
+  ],
+  "caption": "The firm maintains its \"Outperform\" rating on Nvidia with a $200 price target, roughly 33% above the Nov 27 close. Bernstein sees a huge market opportunity for Nvidia in data centers and believes the stock is undervalued at current levels, although uncertainty from the ongoing investigations may persist for some time.\n\nThe firm maintains its \"Outperform\" rating on Broadcom with a $575 price target, implying roughly 84% potential upside. Bernstein expects Broadcom's strong AI growth momentum in 2026 to accelerate significantly in 2027 and 2028.\n\nOn semiconductor equipment, Bernstein maintains \"Outperform\" ratings on Applied Materials, Lam Research and KLA, with price targets of $600, $350 and $225, implying roughly 86%, 82% and 60% potential upside, respectively.\n\nThe firm remains bullish on the long-term growth outlook for the wafer fab equipment market. It believes Applied Materials is well positioned to benefit from an expanding serviceable addressable market, service business growth and capital returns, while Lam Research stands to gain from multiple growth drivers including gate-all-around (GAA) transistors, advanced packaging, high-bandwidth memory (HBM) and NAND flash technology upgrades. KLA, with its solid competitive position, structural growth drivers and prudent capital allocation, still deserves a valuation premium.\n\nIn addition, Bernstein maintains \"Outperform\" ratings on AMD, Analog Devices and PDF Solutions, with price targets of $650, $410 and $50. Despite high market expectations for AMD's growth, the firm believes AI demand presents substantial growth opportunities for both its central processing unit (CPU) and graphics processing unit (GPU) businesses.\n\nOn the other hand, Bernstein maintains \"Market Perform\" ratings on Intel, NXP Semiconductors, Qualcomm and Texas Instruments, with price targets of $75, $270, $155 and $310, respectively.",
+  "notes": "Source: user-supplied Chinese brief on Bernstein's ratings for 12 U.S. semiconductor stocks. Targets retained verbatim: Outperform — NVDA $200, AVGO $575, AMAT $600, LRCX $350, KLAC $225, AMD $650, ADI $410, PDFS $50; Market Perform — INTC $75, NXPI $270, QCOM $155, TXN $310. Nov 27, 2026 closes fetched from CNBC restQuote (previous_day_closing at 2026-11-30 = Nov 27 close, weekend). Cross-check: brief-stated upsides 33/84/86/82/60% match CNBC-derived 32.9/84.1/86.3/81.6/59.7% after rounding, validating the source. Remaining upsides derived from close and target: AMD +53%, ADI +19%, PDFS +44%, INTC +31%, NXPI +7%, QCOM -14% (target below close, shown in orange), TXN +10%. Card is English-only; full translation of the user's caption is delivered in chat, not on the card. V2 per user 2026-12-01 feedback: rating rendered as a pill on every stock row, logos enlarged, row spacing increased, all 12 upsides shown with close price column, group bands dropped to fill the page with 12 evenly spaced rows."
+}
