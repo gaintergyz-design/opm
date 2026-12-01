@@ -1,0 +1,70 @@
+{
+  "stem": "ai-rebound-sox-vix-20261130",
+  "as_of": "As of Nov 30, 2026 close (ET)",
+  "eyebrow": "AFTER NOVEMBER'S SELLOFF",
+  "headline": "AI finds its footing",
+  "subtitle": "Two straight up sessions  ·  SOX +16% off the low  ·  VIX 34.95 to 21.96",
+  "sources": {
+    "sox": "Nasdaq official historical (^SOX), daily close + intraday low",
+    "vix": "CBOE official VIX historical CSV, daily close + intraday high"
+  },
+  "charts": [
+    {
+      "name": "Philadelphia Semiconductor",
+      "symbol": ".SOX  ·  PHLX SEMICONDUCTOR INDEX",
+      "color": "teal",
+      "pill": "+16%",
+      "pill_note": "OFF NOV 25 LOW",
+      "last": "9,438.71",
+      "marker_date": "Nov 25",
+      "marker_label": "8,129.23",
+      "marker_note": "intraday low",
+      "points": [
+        ["2026-11-10", 9998.33],
+        ["2026-11-11", 10564.11],
+        ["2026-11-12", 10506.67],
+        ["2026-11-13", 10146.32],
+        ["2026-11-16", 9610.65],
+        ["2026-11-17", 9642.88],
+        ["2026-11-18", 9652.80],
+        ["2026-11-19", 9419.72],
+        ["2026-11-20", 8408.59],
+        ["2026-11-23", 9588.05],
+        ["2026-11-24", 8832.50],
+        ["2026-11-25", 8774.86],
+        ["2026-11-27", 9186.71],
+        ["2026-11-30", 9438.71]
+      ],
+      "marker_value": 8129.23
+    },
+    {
+      "name": "CBOE Volatility Index",
+      "symbol": ".VIX  ·  CBOE VOLATILITY INDEX",
+      "color": "orange",
+      "pill": "-37%",
+      "pill_note": "FROM NOV 25 HIGH",
+      "last": "21.96",
+      "marker_date": "Nov 25",
+      "marker_label": "34.95",
+      "marker_note": "intraday high",
+      "points": [
+        ["2026-11-10", 19.46],
+        ["2026-11-11", 17.49],
+        ["2026-11-12", 18.70],
+        ["2026-11-13", 19.30],
+        ["2026-11-16", 22.91],
+        ["2026-11-17", 25.46],
+        ["2026-11-18", 24.56],
+        ["2026-11-19", 28.44],
+        ["2026-11-20", 35.89],
+        ["2026-11-23", 26.62],
+        ["2026-11-24", 26.36],
+        ["2026-11-25", 28.29],
+        ["2026-11-26", 26.80],
+        ["2026-11-27", 23.81],
+        ["2026-11-30", 21.96]
+      ],
+      "marker_value": 34.95
+    }
+  ]
+}

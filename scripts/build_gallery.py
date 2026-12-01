@@ -134,7 +134,7 @@ POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'anthropic-timeline': 'Anthropic After the IPO',
              'only-dollar-up': 'Only the dollar was up',
              'bear2000-rallies': 'Beware the bounce',
-             'gpu-capex-sox': 'GPU Capex Cut & SOX Drawdown'}
+             'gpu-capex-sox': 'GPU Capex Cut & SOX Drawdown', 'ai-rebound-sox-vix': 'AI Rebound: SOX vs VIX'}
 ORDER = ['on-deck', 'winners-losers', 'week-ahead', 'the-close',
          'who-owns-nvda', 'who-owns-spcx', 'who-owns-meta', 'who-owns-aapl',
          'who-owns-msft', 'etf-omah', 'anthropic-s1', 'cpi',
