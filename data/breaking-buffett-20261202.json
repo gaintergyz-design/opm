@@ -1,0 +1,16 @@
+{
+  "stamp": "20261202",
+  "kind": "buffett",
+  "bg": "assets/breaking/buffett-breaking-bg.png",
+  "brand_logo": "assets/breaking/opm-logo-full.png",
+  "hide_logo": true,
+  "accent": "#1B4E8F",
+  "accent_name": "Berkshire blue",
+  "headline": "Investing legend Warren E. Buffett dies at 96",
+  "kicker": "BREAKING:",
+  "source_note": "Source: Berkshire Hathaway, Dec 1, 2026",
+  "asof": "Dec 1, 2026",
+  "wrap_width": 980,
+  "title_size": 82,
+  "title_line": 100
+}
