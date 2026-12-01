@@ -1,0 +1,32 @@
+{
+  "stem": "burry-shorts-20261201",
+  "eyebrow": "ARE U.S. SAFE HAVENS STILL SAFE?",
+  "headline": [
+    "Michael Burry",
+    "targets 10 blue-chip \u201cGenerals\u201d"
+  ],
+  "shorts": [
+    { "ticker": "AAPL", "name": "Apple", "sector": "Consumer electronics" },
+    { "ticker": "COST", "name": "Costco", "sector": "Membership retail" },
+    { "ticker": "JPM", "name": "JPMorgan Chase", "sector": "Banking" },
+    { "ticker": "KO", "name": "Coca-Cola", "sector": "Consumer staples" },
+    { "ticker": "GE", "name": "GE Aerospace", "sector": "Aerospace" },
+    { "ticker": "MS", "name": "Morgan Stanley", "sector": "Investment banking" },
+    { "ticker": "APO", "name": "Apollo Global Management", "sector": "Alternative asset mgmt" },
+    { "ticker": "ARES", "name": "Ares Management", "sector": "Alternative asset mgmt" },
+    { "ticker": "CTAS", "name": "Cintas", "sector": "Business services" },
+    { "ticker": "WCN", "name": "Waste Connections", "sector": "Waste management" }
+  ],
+  "thesis": {
+    "title": "Michael Burry",
+    "label": "THE SHORT THESIS",
+    "lines": [
+      "He calls them the \u201cGenerals\u201d \u2014",
+      "the market's safest, most",
+      "resilient blue chips. Even",
+      "these, he argues, can't hide",
+      "in a long bear market."
+    ]
+  },
+  "caption": "According to Benzinga, Burry's latest top short targets span consumer electronics, retail, finance, aerospace and business services, including Apple (AAPL), Costco (COST), JPMorgan (JPM), Coca-Cola (KO), GE Aerospace (GE), Morgan Stanley (MS), Apollo Global Management (APO), Ares Management (ARES), Cintas (CTAS) and Waste Connections (WCN). Unlike his previous short strategy mainly targeting AI tech stocks, Burry has now set his sights on a group of high-quality blue chips Wall Street regards as \u201csafe havens.\u201d\n\nIn Burry's view, even companies with solid fundamentals and strong competitive advantages cannot stay unscathed in a prolonged bear market.\n\nIn addition to the short positions above, Burry also disclosed put option holdings in three companies:\nApple (AAPL): deep out-of-the-money puts expiring in the summer of 2027;\nApollo Global Management (APO): slightly out-of-the-money puts expiring in early 2029;\nMorgan Stanley (MS): slightly out-of-the-money puts expiring in early 2029.\n\nBurry also named cybersecurity leaders Palo Alto Networks and CrowdStrike as potential short targets, but is still waiting for a better entry point."
+}
