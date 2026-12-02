@@ -1,0 +1,72 @@
+{
+  "ticker": "MRVL",
+  "company": "Marvell Technology",
+  "quarter": "Q3 FY2027",
+  "period_end": "Oct 31, 2026",
+  "reported": "Dec 1, 2026 · after US close",
+  "brand": {
+    "deep": "#8B0F2A",
+    "primary": "#C8102E",
+    "mid": "#E23A55",
+    "teal": "#E9A13B",
+    "pos": "#028948"
+  },
+  "strip": "Record quarter · Data center $2.65B +75% Y/Y (84% of sales) · OCF $775.5M record · Lumentum S-4 filed",
+  "kpi": {
+    "revenue": {
+      "label": "Revenue (US$)",
+      "actual": 3155.2,
+      "actual_disp": "$3.16B",
+      "est_disp": "$3.15B",
+      "surprise": 0.2,
+      "pill": "Top guide",
+      "prior": 2074.5,
+      "prior_txt": "3Q26",
+      "cur_txt": "3Q27",
+      "yoy": 52
+    },
+    "eps": {
+      "label": "EPS (diluted, non-GAAP)",
+      "actual": 1.11,
+      "actual_disp": "$1.11",
+      "est_disp": "$1.10",
+      "surprise": 0.9,
+      "prior": 0.76,
+      "prior_txt": "3Q26",
+      "cur_txt": "3Q27",
+      "yoy": 46
+    }
+  },
+  "layout": {
+    "marginMax": 70,
+    "marginStep": 10
+  },
+  "quarters": ["3Q26", "4Q26", "1Q27", "2Q27", "3Q27"],
+  "gross_margin": [59.7, 59.0, 58.9, 58.9, 58.4],
+  "op_margin": [36.3, 35.7, 35.0, 36.6, 37.5],
+  "ocf": [582.3, 373.7, 638.8, 605.5, 775.5],
+  "ocf_fmt": {
+    "unit": "US$M",
+    "div": 1,
+    "dec": 0,
+    "step": 200
+  },
+  "mix_title": "Revenue by end market",
+  "mix_center": "data center",
+  "mix_colors": ["#C8102E", "#E9A13B"],
+  "mix": [
+    { "name": "Data center", "pct": 84, "value": "$2.65B" },
+    { "name": "Comm. & other", "pct": 16, "value": "$505M" }
+  ],
+  "outlook": {
+    "title": "Q4 FY27 guide",
+    "items": [
+      { "k": "Revenue", "v": "$3.90B ±5%", "note": "mid $3.90B · DC to more than double Y/Y" },
+      { "k": "Non-GAAP EPS", "v": "$1.47 ±0.09", "note": "vs $1.11 this quarter" },
+      { "k": "Non-GAAP GM", "v": "59.0–60.0%", "note": "GAAP 55.3–56.3%" },
+      { "k": "FY28 outlook", "v": "Raised again", "note": "above Oct 6 Investor Day · ~$20B" },
+      { "k": "Lumentum", "v": "S-4 filed", "note": "all-stock · target close end CY2027" }
+    ]
+  },
+  "notes": "口徑：Marvell Q3 FY2027 官方新聞稿（investor.marvell.com／SEC 8-K Exhibit 99.1，2026-12-01 盤後）＋ Q2/Q1 FY27、Q4/Q3 FY26 官方新聞稿與電話會逐字稿。營收 $3,155.2M（+52.1% Y/Y、+15.2% Q/Q，創歷史新高），較 8/27 給的指引中值 $3.15B 高 $5.2M（Top guide）；Zacks 共識約 $3.16B，實際與之基本持平。GAAP 淨利 $693.1M／EPS $0.75；non-GAAP 淨利 $1.025B／EPS $1.11（3Q26 為 $0.76，+46%），較共識 $1.10 高 $0.01。GAAP 毛利率 52.8%／non-GAAP 58.4%。GAAP 營業利潤 $643.9M／營業利潤率 20.4%；non-GAAP 營業利潤 $1,183.3M／營業利潤率 37.5%。折線用 non-GAAP 口徑（官方逐季披露、可比性佳）：毛利率 3Q26 59.7／4Q26 59.0／1Q27 58.9／2Q27 58.9／3Q27 58.4，營業利潤率 3Q26 36.3／4Q26 35.7（電話會）／1Q27 35.0／2Q27 36.6／3Q27 37.5。OCF（US$M）：3Q26 582.3／4Q26 373.7／1Q27 638.8／2Q27 605.5／3Q27 775.5（本季創紀錄）。終端市場（官方僅披露兩大類）：Data center $2,650.4M（84%，+75% Y/Y、+22% Q/Q）、Communications and other $504.8M（16%，−9% Y/Y、−11% Q/Q）。指引：Q4 營收 $3.90B ±5%（高於共識約 $3.75B，DC 業務同比翻倍以上）、non-GAAP EPS $1.47 ±0.09、non-GAAP 毛利率 59.0–60.0%（GAAP 55.3–56.3%）、non-GAAP opex 約 $760M；再次上調 FY28 營收展望（10/6 Investor Day 之上，分析師約 $20B）。Lumentum 全股票收購 11/1 簽署、12/1 遞交 S-4，目標 2027 自然年底完成，FY31 合併 non-GAAP EPS 目標 >$35。股價 12/1 盤後一度跌約 1.8%（AI 板塊高預期＋Lumentum 稀釋憂慮）。"
+}
