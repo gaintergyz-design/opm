@@ -1,0 +1,3 @@
+On December 2, eight technology companies including Google, Microsoft, Anthropic, and Cloudflare issued a joint call to accelerate the migration to quantum-resistant encryption standards.
+
+Related research remains theoretical and has not yet resulted in any practical breach of existing encryption systems. Following the announcement, the cybersecurity (LIST2570.US) and quantum computing (LIST2594.US) segments drew attention, with Cloudflare, Palo Alto Networks, and CrowdStrike rising premarket and quantum names such as IonQ also being mentioned. Whether encryption migration, digital identity, and cloud security translate into actual orders still depends on subsequent corporate disclosures of spending and contracts.

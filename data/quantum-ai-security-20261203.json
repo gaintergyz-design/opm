@@ -1,0 +1,90 @@
+{
+  "caption": "On December 2, eight technology companies including Google, Microsoft, Anthropic, and Cloudflare issued a joint call to accelerate the migration to quantum-resistant encryption standards.\n\nRelated research remains theoretical and has not yet resulted in any practical breach of existing encryption systems. Following the announcement, the cybersecurity (LIST2570.US) and quantum computing (LIST2594.US) segments drew attention, with Cloudflare, Palo Alto Networks, and CrowdStrike rising premarket and quantum names such as IonQ also being mentioned. Whether encryption migration, digital identity, and cloud security translate into actual orders still depends on subsequent corporate disclosures of spending and contracts.",
+  "cards": [
+    {
+      "stem": "quantum-computing-concepts-20261203",
+      "headline": ["Quantum Computing", "in Focus!"],
+      "accent": "orange",
+      "subtitle": "Which concept stocks could take off?",
+      "layout": "stack",
+      "groups": [
+        {
+          "name": "Quantum Computers & Cloud",
+          "tone": "orange",
+          "stocks": [
+            {"tk": "IBM", "name": "IBM Corp", "tag": "Superconducting"},
+            {"tk": "QUBT", "name": "Quantum Computing", "tag": "Photonic Quantum"},
+            {"tk": "RGTI", "name": "Rigetti Computing", "tag": "Superconducting"},
+            {"tk": "QBTS", "name": "D-Wave Quantum", "tag": "Quantum Annealing"},
+            {"tk": "IONQ", "name": "IonQ Inc", "tag": "Trapped Ion"},
+            {"tk": "QNT", "name": "Quantinuum", "tag": "Trapped Ion"},
+            {"tk": "INFQ", "name": "Inflection", "tag": "Neutral Atom"},
+            {"tk": "XNDU", "name": "Xanadu Quantum", "tag": "Photonic Computing"},
+            {"tk": "GOOGL", "name": "Alphabet", "tag": "Superconducting"},
+            {"tk": "HON", "name": "Honeywell", "tag": "Trapped Ion"}
+          ]
+        },
+        {
+          "name": "Data Storage & Management",
+          "tone": "blue",
+          "stocks": [
+            {"tk": "QMCO", "name": "Quantum Corp", "tag": "Integrated Quantum"},
+            {"tk": "WIMI", "name": "WiMi Hologram", "tag": "Quantum Memory"}
+          ]
+        },
+        {
+          "name": "Quantum Chips & Solutions",
+          "tone": "green",
+          "stocks": [
+            {"tk": "INTC", "name": "Intel", "tag": "Silicon Spin Qubit"},
+            {"tk": "HOLO", "name": "MicroCloud Hologram", "tag": "Quantum Solutions"}
+          ]
+        },
+        {
+          "name": "Quantum Security & Encryption",
+          "tone": "cyan",
+          "stocks": [
+            {"tk": "LAES", "name": "SEALSQ Corp", "tag": "Quantum Crypto"},
+            {"tk": "ARQQ", "name": "Arqit Quantum", "tag": "Quantum-Safe Comms"}
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "ai-security-concepts-20261203",
+      "headline": ["The AI Security Era", "Is Here!"],
+      "accent": "orange",
+      "subtitle": "Which US stocks could benefit?",
+      "layout": "grid",
+      "groups": [
+        {"name": "Threat Detection", "tone": "teal", "stocks": [
+          {"tk": "CRWD", "name": "CrowdStrike"}, {"tk": "PANW", "name": "Palo Alto Networks"},
+          {"tk": "S", "name": "SentinelOne"}, {"tk": "AKAM", "name": "Akamai"}
+        ]},
+        {"name": "IT Services & Consulting", "tone": "teal", "stocks": [
+          {"tk": "INFY", "name": "Infosys"}, {"tk": "LDOS", "name": "Leidos"},
+          {"tk": "BAH", "name": "Booz Allen Hamilton"}, {"tk": "PSN", "name": "Parsons"}
+        ]},
+        {"name": "Cloud Security", "tone": "blue", "stocks": [
+          {"tk": "NET", "name": "Cloudflare"}, {"tk": "OKTA", "name": "Okta"},
+          {"tk": "ZS", "name": "Zscaler"}, {"tk": "RBRK", "name": "Rubrik"},
+          {"tk": "DDOG", "name": "Datadog"}, {"tk": "SAIL", "name": "SailPoint"}
+        ]},
+        {"name": "Network Security Vendors", "tone": "blue", "stocks": [
+          {"tk": "CSCO", "name": "Cisco"}, {"tk": "GEN", "name": "Gen Digital"},
+          {"tk": "FTNT", "name": "Fortinet"}, {"tk": "ATEN", "name": "A10 Networks"},
+          {"tk": "FFIV", "name": "F5 Inc"}, {"tk": "CHKP", "name": "Check Point Software"}
+        ]},
+        {"name": "Vulnerability Management", "tone": "sky", "stocks": [
+          {"tk": "TENB", "name": "Tenable Holdings"}, {"tk": "RPD", "name": "Rapid7"}
+        ]},
+        {"name": "Data Security & Analytics", "tone": "sky", "stocks": [
+          {"tk": "VRNS", "name": "Varonis Systems"}
+        ]},
+        {"name": "Biometric Authentication", "tone": "sky", "stocks": [
+          {"tk": "YOU", "name": "Clear Secure"}
+        ]}
+      ]
+    }
+  ]
+}
