@@ -2,278 +2,208 @@
   "handle": "@onepagemarket",
   "disclaimer": "For informational purposes only. Not investment advice. The relevant data and content are obtained from public sources and for reference only. All third-party trademarks, brand names and logos displayed are for identification purposes only and remain the property of their respective owners.",
   "source": "Nasdaq official calendar & screener",
-  "generated_at": "2026-11-27 21:35",
-  "week_label": "Nov 23 – Nov 27",
+  "generated_at": "2026-12-04 21:34",
+  "week_label": "Nov 30 – Dec 04",
   "ondeck": {
-    "session": "2026-11-30",
+    "session": "2026-12-07",
     "slot": "next session",
     "prev_close": [
       {
         "label": "S&P 500",
-        "pct": 1.6
+        "pct": -1.47
       },
       {
         "label": "Nasdaq",
-        "pct": 2.31
+        "pct": -2.37
       },
       {
         "label": "Russell 2000",
-        "pct": 1.71
+        "pct": -0.21
       }
     ],
     "econ": [
       {
-        "time": "10:30",
-        "event": "Dallas Fed Mfg Business Index",
+        "time": "11:00",
+        "event": "NY Fed 1-Year Consumer Inflation Expectations",
         "consensus": "",
-        "previous": "13.4",
+        "previous": "3.9%",
         "impact": ""
       },
       {
-        "time": "09:45",
-        "event": "Chicago PMI",
+        "time": "10:00",
+        "event": "CB Employment Trends Index",
         "consensus": "",
-        "previous": "55.3",
+        "previous": "108.36",
+        "impact": ""
+      },
+      {
+        "time": "15:00",
+        "event": "Consumer Credit",
+        "consensus": "",
+        "previous": "27.84B",
         "impact": ""
       },
       {
         "time": "11:30",
         "event": "3-Month Bill Auction",
-        "consensus": "4.111%",
-        "previous": "4.180%",
+        "consensus": "4.211%",
+        "previous": "4.220%",
         "impact": ""
       },
       {
         "time": "11:30",
         "event": "6-Month Bill Auction",
         "consensus": "",
-        "previous": "4.340%",
+        "previous": "4.370%",
         "impact": ""
       },
       {
-        "time": "15:30",
-        "event": "CFTC Aluminium speculative net positions",
+        "time": "13:00",
+        "event": "3-Year Note Auction",
         "consensus": "",
-        "previous": "-1.8K",
-        "impact": ""
-      },
-      {
-        "time": "15:30",
-        "event": "CFTC Copper speculative net positions",
-        "consensus": "",
-        "previous": "17.8K",
-        "impact": ""
-      },
-      {
-        "time": "15:30",
-        "event": "CFTC Corn speculative net positions",
-        "consensus": "",
-        "previous": "79.8K",
-        "impact": ""
-      },
-      {
-        "time": "15:30",
-        "event": "CFTC Crude Oil speculative net positions",
-        "consensus": "",
-        "previous": "63.1K",
-        "impact": ""
-      },
-      {
-        "time": "15:30",
-        "event": "CFTC Gold speculative net positions",
-        "consensus": "",
-        "previous": "166.1K",
-        "impact": ""
-      },
-      {
-        "time": "15:30",
-        "event": "CFTC Nasdaq 100 speculative net positions",
-        "consensus": "",
-        "previous": "4.3K",
+        "previous": "4.627%",
         "impact": ""
       }
     ],
-    "econ_all": 15,
+    "econ_all": 6,
     "earnings": {
       "before": [
-        "CHA",
-        "HMR",
-        "BOSC",
-        "PWRL"
+        "MOMO"
       ],
       "after": [
-        "RBRK",
-        "NNE",
-        "CANG",
-        "PXS",
-        "MOB"
+        "TOL",
+        "ODC"
       ],
-      "before_n": 4,
-      "after_n": 5,
-      "total": 17,
+      "before_n": 1,
+      "after_n": 2,
+      "total": 11,
       "top": [
         {
           "ticker": "CBAT",
           "name": "CBAK Energy Technology Limited",
-          "cap": 79745792,
+          "cap": 90418752,
           "growth": 265.2,
           "eps": -0.16,
           "surprise": 25.0,
           "time": ""
         },
         {
-          "ticker": "HMR",
-          "name": "Heidmar Maritime Holdings",
-          "cap": 71380320,
-          "growth": 43.5,
-          "eps": 0.04,
-          "surprise": 500.0,
-          "time": "BMO"
-        },
-        {
-          "ticker": "PXS",
-          "name": "Pyxis Tankers",
-          "cap": 50245432,
-          "growth": 37.3,
-          "eps": 0.24,
-          "surprise": -35.3,
-          "time": "AMC"
-        },
-        {
           "ticker": "GDEV",
           "name": "GDEV",
-          "cap": 147926480,
-          "growth": 24.4,
-          "eps": 1.32,
+          "cap": 127053424,
+          "growth": 5.6,
+          "eps": 0.78,
           "surprise": -3.8,
           "time": ""
         },
         {
-          "ticker": "RBRK",
-          "name": "Rubrik",
-          "cap": 22382659600,
-          "growth": 22.9,
-          "eps": 0.08,
-          "surprise": 158.0,
+          "ticker": "TOL",
+          "name": "Toll Brothers",
+          "cap": 13265481700,
+          "growth": 2.7,
+          "eps": 4.87,
+          "surprise": -6.4,
           "time": "AMC"
         },
         {
-          "ticker": "CHA",
-          "name": "Chagee Holdings Limited",
-          "cap": 2054520960,
-          "growth": 21.8,
-          "eps": 2.88,
-          "surprise": -12.5,
+          "ticker": "MOMO",
+          "name": "Hello Group",
+          "cap": 593944580,
+          "growth": -7.8,
+          "eps": 1.34,
+          "surprise": 14.2,
           "time": "BMO"
-        },
-        {
-          "ticker": "NNE",
-          "name": "Nano Nuclear Energy",
-          "cap": 475497088,
-          "growth": 0.0,
-          "eps": -0.29,
-          "surprise": 38.2,
-          "time": "AMC"
-        },
-        {
-          "ticker": "CANG",
-          "name": "Cango",
-          "cap": 57840972,
-          "growth": -86.5,
-          "eps": -0.35,
-          "surprise": -116.8,
-          "time": "AMC"
         }
       ]
     }
   },
   "winners": {
-    "from": "2026-11-23",
-    "to": "2026-11-27",
-    "universe": 1821,
+    "from": "2026-11-30",
+    "to": "2026-12-04",
+    "universe": 1826,
     "is_demo": false,
     "gainers": [
       {
-        "ticker": "ANF",
-        "pct": 31.31
+        "ticker": "SMMT",
+        "pct": 42.33
       },
       {
-        "ticker": "STOK",
-        "pct": 31.07
+        "ticker": "QNT",
+        "pct": 39.43
       },
       {
-        "ticker": "KSS",
-        "pct": 30.99
+        "ticker": "MAAS",
+        "pct": 39.19
       },
       {
-        "ticker": "COGT",
-        "pct": 26.79
+        "ticker": "NTSK",
+        "pct": 28.88
       },
       {
-        "ticker": "VERA",
-        "pct": 26.51
+        "ticker": "INFQ",
+        "pct": 26.24
       },
       {
-        "ticker": "INTR",
-        "pct": 26.29
+        "ticker": "LSCC",
+        "pct": 25.89
       },
       {
-        "ticker": "XP",
-        "pct": 25.29
+        "ticker": "SLS",
+        "pct": 24.18
       },
       {
-        "ticker": "CELC",
-        "pct": 23.55
+        "ticker": "FTNT",
+        "pct": 23.42
       },
       {
-        "ticker": "DKS",
-        "pct": 23.0
+        "ticker": "S",
+        "pct": 23.17
       },
       {
-        "ticker": "AYA",
-        "pct": 21.81
+        "ticker": "LYCA",
+        "pct": 23.1
       }
     ],
     "losers": [
       {
-        "ticker": "NTNX",
-        "pct": -19.21
+        "ticker": "VSXY",
+        "pct": -26.35
       },
       {
-        "ticker": "DY",
-        "pct": -17.38
+        "ticker": "FRHC",
+        "pct": -22.45
       },
       {
-        "ticker": "CENTA",
-        "pct": -16.47
+        "ticker": "MDB",
+        "pct": -20.68
       },
       {
-        "ticker": "CENT",
-        "pct": -16.21
+        "ticker": "PCVX",
+        "pct": -19.36
       },
       {
-        "ticker": "XE",
-        "pct": -16.06
+        "ticker": "MSTR",
+        "pct": -19.04
       },
       {
-        "ticker": "HPE",
-        "pct": -10.95
+        "ticker": "XXI",
+        "pct": -18.76
       },
       {
-        "ticker": "MXL",
-        "pct": -10.89
+        "ticker": "M",
+        "pct": -17.52
       },
       {
-        "ticker": "MTSI",
-        "pct": -9.4
+        "ticker": "CRDO",
+        "pct": -15.1
       },
       {
-        "ticker": "NVDA",
-        "pct": -8.82
+        "ticker": "PATH",
+        "pct": -13.65
       },
       {
-        "ticker": "FORM",
-        "pct": -8.8
+        "ticker": "DNTH",
+        "pct": -13.55
       }
     ]
   },
@@ -281,66 +211,66 @@
     "days": [
       {
         "day": "Mon",
-        "date": "Nov 23",
-        "count": 57,
+        "date": "Nov 30",
+        "count": 13,
         "econ": [
-          "Flash Manufacturing PMI",
-          "Flash Services PMI",
-          "FOMC Member Williams Speaks"
+          "Chicago PMI"
         ],
-        "before": [],
+        "before": [
+          "PWRL"
+        ],
         "after": [
-          "FSCO"
+          "MOB"
         ]
       },
       {
         "day": "Tue",
-        "date": "Nov 24",
-        "count": 41,
+        "date": "Dec 01",
+        "count": 23,
         "econ": [
-          "CB Consumer Confidence",
-          "House Price Index",
-          "S&P/CS HPI Composite - 20 n.s.a.",
-          "Richmond Manufacturing Index"
+          "Atlanta Fed GDPNow",
+          "IBD/TIPP Economic Optimism",
+          "ISM Manufacturing PMI",
+          "ISM Manufacturing Prices"
         ],
         "before": [],
         "after": []
       },
       {
         "day": "Wed",
-        "date": "Nov 25",
-        "count": 25,
+        "date": "Dec 02",
+        "count": 26,
         "econ": [
-          "Atlanta Fed GDPNow",
-          "GDP",
-          "GDP Price Index",
-          "GDP Sales"
+          "ADP Nonfarm Employment Change",
+          "Crude Oil Inventories",
+          "EIA Weekly Distillates Stocks",
+          "Gasoline Inventories"
         ],
-        "before": [
-          "PSNY",
-          "OMSE"
-        ],
+        "before": [],
         "after": []
       },
       {
         "day": "Thu",
-        "date": "Nov 26",
-        "count": 0,
+        "date": "Dec 03",
+        "count": 45,
         "econ": [
-          "United States - Thanksgiving Day"
+          "Continuing Jobless Claims",
+          "Initial Jobless Claims",
+          "Durables Excluding Transport",
+          "ISM Non-Manufacturing Employment"
         ],
         "before": [],
         "after": []
       },
       {
         "day": "Fri",
-        "date": "Nov 27",
-        "count": 11,
+        "date": "Dec 04",
+        "count": 9,
         "econ": [
-          "Dallas Fed PCE",
-          "Goods Trade Balance",
-          "Fed's Balance Sheet",
-          "Reserve Balances with Federal Reserve Banks"
+          "Nonfarm Payrolls",
+          "Manufacturing Payrolls",
+          "Michigan 1-Year Inflation Expectations",
+          "Michigan 5-Year Inflation Expectations"
         ],
         "before": [],
         "after": []
