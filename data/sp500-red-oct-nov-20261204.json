@@ -1,0 +1,23 @@
+{
+  "stem": "sp500-red-oct-nov-20261204",
+  "headline": [
+    "S&P 500: Every Year Since 1943",
+    "With a Red October and November"
+  ],
+  "subtitle": "Monthly returns, and returns from the November close through January",
+  "headers": ["Year", "October", "November", "Oct + Nov", "December", "Through January"],
+  "rows": [
+    ["1943", "-1.4%", "-7.5%", "-8.8%", "+5.9%", "+7.5%"],
+    ["1946", "-0.8%", "-1.1%", "-1.9%", "+4.2%", "+6.7%"],
+    ["1951", "-1.4%", "-0.3%", "-1.6%", "+3.9%", "+5.5%"],
+    ["1971", "-4.2%", "-0.3%", "-4.4%", "+8.6%", "+10.6%"],
+    ["1973", "-0.1%", "-11.4%", "-11.5%", "+1.7%", "+0.6%"],
+    ["1976", "-2.2%", "-0.8%", "-3.0%", "+5.2%", "-0.1%"],
+    ["1984", "-0.0%", "-1.5%", "-1.5%", "+2.2%", "+9.8%"],
+    ["1987", "-21.8%", "-8.5%", "-28.4%", "+7.3%", "+11.6%"],
+    ["2000", "-0.5%", "-8.0%", "-8.5%", "+0.4%", "+3.9%"],
+    ["2008", "-16.9%", "-7.5%", "-23.2%", "+0.8%", "-7.9%"],
+    ["2026 \u2605", "-0.9%", "-3.1%", "-4.0%", "\u2014", "\u2014"]
+  ],
+  "caption": "Since 1943, the S&P 500 has fallen in both October and November of the same year just 10 times. December closed higher in all 10, averaging a 4% gain. This year October fell 0.9% and November 3.1%, setting up an 11th potential test.\n\nCTA short covering, dealers flipping net long, a $1,600B corporate buyback window opening in full, and sharply compressed tech valuations could all support a year-end rally."
+}
