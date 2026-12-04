@@ -1,0 +1,56 @@
+{
+  "stem": "nfp-preview-20261204",
+  "as_of": "Dec 4, 2026",
+  "headline": [
+    "US NOVEMBER",
+    "NONFARM PREVIEW"
+  ],
+  "release": "DEC 4 (FRI) 21:30",
+  "section": "MARKET SCENARIOS",
+  "columns": [
+    "SCENARIO",
+    "DATA MIX",
+    "ASSET IMPACT"
+  ],
+  "metrics": [
+    {
+      "label": "NONFARM PAYROLLS (SA)",
+      "expected": "90K",
+      "prior": "165K"
+    },
+    {
+      "label": "NOV. UNEMPLOYMENT RATE",
+      "expected": "4.1%",
+      "prior": "4.1%"
+    },
+    {
+      "label": "AVG. HOURLY EARNINGS (M/M)",
+      "expected": "0.3%",
+      "prior": "0.4%"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "CLEARLY WEAK",
+      "tone": "#00846D",
+      "tone_bg": "#E6F7F2",
+      "data": "Payroll gain below 50K; unemployment at 4.3% or above; monthly pay growth no higher than 0.2%.",
+      "impact": "Fed rate-hike expectations cool, Treasury yields and the dollar retreat, and gold and richly valued tech stocks benefit. If job growth approaches zero or turns negative and unemployment hits 4.5%, recession worries could weigh on US stocks, with defensive sectors and long-dated Treasuries relatively favored."
+    },
+    {
+      "name": "BROADLY IN LINE",
+      "tone": "#2E7CF6",
+      "tone_bg": "#EAF1FE",
+      "data": "Payroll gain of roughly 80K–100K; unemployment steady at 4.1%; monthly pay growth of 0.3%.",
+      "impact": "Reinforces the view that hiring is slowing but not stalling. The Dec 9 FOMC meeting is more likely to keep its forward guidance intact, leaving limited room for further rate-hike pricing. Treasury yields may hover at elevated levels, and US stocks turn their focus to AI earnings and oil."
+    },
+    {
+      "name": "CLEARLY STRONG",
+      "tone": "#D1400F",
+      "tone_bg": "#FDEDE7",
+      "data": "Payroll gain above 120K; unemployment at 4.0% or below; monthly pay growth of 0.4% or more.",
+      "impact": "Fed rate-hike expectations rise, with markets even pricing a 50bp move, so Treasury yields and the dollar strengthen and gold comes under pressure. Richly valued tech stocks, REITs and utilities—rate-sensitive sectors—are pressured; banks and cyclicals may draw support from economic resilience, but broad-market valuations cap the upside."
+    }
+  ],
+  "caption": "The big banks don't disagree on direction; they disagree on structure. Goldman Sachs argues that job gains are heavily concentrated in education, healthcare and leisure and hospitality, with limited contribution from goods-producing sectors and overall momentum easing. Bank of America sees hourly pay as the real variable: once earnings beat expectations, the pricing focus shifts to the magnitude of rate hikes rather than the timing of rate cuts. Morgan Stanley warns that a falling labor force participation rate will push unemployment higher even as wage growth stays mild. Taken together, all three point to the same conclusion: this report is more likely to confirm the existing 'hiring slows, layoffs stay low' pattern than to change the policy path. What could truly trigger a repricing is wages, not the headline jobs number."
+}
