@@ -1,0 +1,9 @@
+As of December 3, Anthropic (ANT.US) had an implied volatility (IV) of 87.556%, up further from 84.542% in the prior trading day, with historical volatility as high as 122.893%. As a high-growth AI name listed for just two weeks, its option premiums are clearly expensive - for option sellers, this is a "high volatility, thick premium" rent-collecting window.
+
+Cash Secured Put
+Sell 1 ANT 261231 95P and set aside sufficient cash for potential assignment.
+Selection logic: this put has ample out-of-the-money room and roughly an 80% chance of not being exercised. If the stock does not pull back deeply after the sale, the premium can be collected. Suitable for investors who are bullish on Anthropic (ANT.US) over the medium to long term and want to buy the dip on a pullback without an existing position.
+
+Covered Call
+While holding 100 shares of Anthropic stock, sell 1 ANT 261231 150C.
+Selection logic: this call's strike is clearly above the current price. It offers investors who already hold 100 shares and want to enhance income or lower their cost basis near record highs an opportunity, while preserving some upside.

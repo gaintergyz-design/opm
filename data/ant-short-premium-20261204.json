@@ -1,0 +1,49 @@
+{
+  "stem": "ant-short-premium-20261204",
+  "eyebrow": "OPTIONS INCOME / ANTHROPIC (ANT.US)",
+  "headline": ["High Volatility,", "Thick Premiums"],
+  "asof": "As of Dec 3, 2026 close · ANT $121.04 (+8.28%)",
+  "snapshot": [
+    { "label": "IV · DEC 3", "big": "87.56%" },
+    { "label": "HISTORICAL VOL", "big": "122.89%" },
+    { "label": "PRIOR-DAY IV", "big": "84.54%" },
+    { "label": "SPOT · +8.28%", "big": "$121.04" }
+  ],
+  "strategies": [
+    {
+      "tone": "orange",
+      "title": "CASH SECURED PUT",
+      "contract": "ANT 261231 95P",
+      "desc": "Sell 1 put · hold cash for potential assignment · 27 days to expiry",
+      "metrics": [
+        { "big": "+$222.50", "label": "PREMIUM" },
+        { "big": "31.64%", "label": "ANNUALIZED" },
+        { "big": "81.33%", "label": "PROB. OTM" },
+        { "big": "2.40%", "label": "RETURN" }
+      ],
+      "logic": [
+        "Deep out-of-the-money put; ~80% chance of not being exercised.",
+        "Keep the premium if ANT avoids a deep pullback. For bulls who",
+        "want to accumulate on a dip over the longer term."
+      ]
+    },
+    {
+      "tone": "teal",
+      "title": "COVERED CALL",
+      "contract": "ANT 261231 150C",
+      "desc": "Sell 1 call against 100 shares held · 27 days to expiry",
+      "metrics": [
+        { "big": "+$287.50", "label": "PREMIUM" },
+        { "big": "32.10%", "label": "ANNUALIZED" },
+        { "big": "83.95%", "label": "PROB. OTM" },
+        { "big": "2.43%", "label": "RETURN" }
+      ],
+      "logic": [
+        "Strike clearly above spot; keeps room for further upside.",
+        "For holders of 100 shares seeking to enhance income or cut cost",
+        "basis near record highs."
+      ]
+    }
+  ],
+  "caption": "As of December 3, Anthropic (ANT.US) had an implied volatility (IV) of 87.556%, up further from 84.542% in the prior trading day, with historical volatility as high as 122.893%. As a high-growth AI name listed for just two weeks, its option premiums are clearly expensive - for option sellers, this is a \"high volatility, thick premium\" rent-collecting window.\n\nCash Secured Put\nSell 1 ANT 261231 95P and set aside sufficient cash for potential assignment.\nSelection logic: this put has ample out-of-the-money room and roughly an 80% chance of not being exercised. If the stock does not pull back deeply after the sale, the premium can be collected. Suitable for investors who are bullish on Anthropic (ANT.US) over the medium to long term and want to buy the dip on a pullback without an existing position.\n\nCovered Call\nWhile holding 100 shares of Anthropic stock, sell 1 ANT 261231 150C.\nSelection logic: this call's strike is clearly above the current price. It offers investors who already hold 100 shares and want to enhance income or lower their cost basis near record highs an opportunity, while preserving some upside."
+}
