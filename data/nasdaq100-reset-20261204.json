@@ -1,0 +1,43 @@
+{
+  "stem": "nasdaq100-reset-20261204",
+  "as_of": "Dec 4, 2026",
+  "headline": [
+    "NASDAQ 100",
+    "YEAR-END RESET"
+  ],
+  "release": "ANNOUNCES DEC 11  ·  EFFECTIVE DEC 21",
+  "quotes": [
+    { "ticker": "ANT", "name": "Anthropic", "price": "121.040", "change": "+8.28%", "up": true },
+    { "ticker": "CRWV", "name": "CoreWeave", "price": "54.620", "change": "+4.82%", "up": true },
+    { "ticker": "NBIS", "name": "NEBIUS", "price": "114.850", "change": "+12.25%", "up": true },
+    { "ticker": "MSTR", "name": "Strategy", "price": "70.960", "change": "-15.49%", "up": false }
+  ],
+  "rules": [
+    { "label": "CADENCE", "value": "QUARTERLY", "note": "WAS ANNUAL" },
+    { "label": "ADD", "value": "TOP 75", "note": "EACH QUARTER" },
+    { "label": "REMOVE", "value": "OUTSIDE 125", "note": "EACH QUARTER" },
+    { "label": "FAST TRACK", "value": "TOP 40", "note": "NON-FINANCIAL" }
+  ],
+  "additions": [
+    { "ticker": "GM", "name": "General Motors" },
+    { "ticker": "HLT", "name": "Hilton Worldwide" },
+    { "ticker": "KMB", "name": "Kimberly-Clark" }
+  ],
+  "risks": [
+    { "ticker": "ALNY", "name": "Alnylam" },
+    { "ticker": "MCHP", "name": "Microchip" },
+    { "ticker": "DXCM", "name": "Dexcom" },
+    { "ticker": "ODFL", "name": "Old Dominion" }
+  ],
+  "strategy": {
+    "price": "$79.55",
+    "price_label": "MON CLOSE",
+    "pre": "$364",
+    "pre_label": "PRE-ADD",
+    "shares": "+75%",
+    "shares_label": "SHARE COUNT",
+    "cap": "$34B",
+    "cap_label": "MKT CAP"
+  },
+  "caption": "Who makes the next Nasdaq 100 cut? Anthropic looks near-locked for entry after the fast-track rule. CRWV needs more than a 10% jump to hold its seat, while NBIS clawed back above the line. The cutoff sits near $27.5B. Dec 11 is the big day."
+}
