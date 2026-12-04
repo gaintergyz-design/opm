@@ -1,0 +1,38 @@
+{
+  "caption": "Can BE turn a 4.3GW SpaceX order into cash? GEV booked $29.3B in Q3 orders, up 96%. Two power names, very different bets.",
+  "stem": "be-vs-gev-20261204",
+  "eyebrow": "AI POWER CHAIN",
+  "headline": ["One Power Chain,", "Two Investment Angles"],
+  "subtitle": "From BE's rebound to GEV's order growth",
+  "columns": [
+    {
+      "tone": "orange",
+      "tk": "BE",
+      "name": "Bloom Energy",
+      "rows": [
+        {"big": "$1.07B", "lines": ["Q3 product revenue, first above $1B", "86.9% of total revenue"]},
+        {"big": "3rd", "lines": ["FY guidance raise in Q3", "Q4 delivery visibility improved"]},
+        {"big": "4.3GW", "lines": ["SpaceX Starbase fuel-cell plan", "1.5x Oracle's 2.8GW deal"]},
+        {"big": "<0.01", "lines": ["NOx lb/MWh, fast-track eligible", "30-90 day permit review"]},
+        {"big": "Negative", "lines": ["Q3 operating cash flow", "contract assets & receivables up"]},
+        {"big": "High beta", "lines": ["rally leaves less margin of safety", "permits and delivery still pending"]}
+      ],
+      "focus": "ON-SITE POWER, PERMITS & DELIVERY"
+    },
+    {
+      "tone": "teal",
+      "tk": "GEV",
+      "name": "GE Vernova",
+      "rows": [
+        {"big": "$29.3B", "lines": ["Q3 orders, +96% YoY", "Q4 backlog seen above $200B"]},
+        {"big": "15.4%", "lines": ["adj. EBITDA margin in 3Q26", "up from 5.7% in 1Q25"]},
+        {"big": "21.4%", "lines": ["power equipment EBITDA margin", "+800bps YoY; wind back to positive"]},
+        {"big": "$196.7B", "lines": ["Q3 remaining performance obligations", "$104B equipment / $92.7B service"]},
+        {"big": "$16-17B", "lines": ["FY free cash flow guide, raised", "Q3 FCF $5.4B; OCF $6.1B"]},
+        {"big": "55,000", "lines": ["US substations needing upgrades", "over the next decade"]}
+      ],
+      "focus": "AI LOAD, GRID UPGRADE & SERVICES"
+    }
+  ],
+  "shared": "Both face subsidy shifts, capacity delays and cost overruns."
+}
