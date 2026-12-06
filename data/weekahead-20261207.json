@@ -1,0 +1,90 @@
+{
+  "stem": "week-ahead-20261207",
+  "eyebrow": "DEC 07 – DEC 11, 2026",
+  "headline": ["Week Ahead"],
+  "subtitle": "All times ET · day bands follow ET date",
+  "days": [
+    {
+      "day": "MON",
+      "date": "DEC 07",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "04:30", "text": "Eurozone Dec Sentix Investor Confidence" },
+          { "time": "05:00", "text": "Eurozone Q3 GDP YoY (revised)" },
+          { "time": "05:00", "text": "Eurozone Q3 Employment QoQ (prelim)" },
+          { "time": "11:00", "text": "US Nov NY Fed 1-Yr Inflation Expectations" },
+          { "time": "", "text": "China Nov official reserve assets (PBOC / SAFE)" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "04:15", "text": "BoE Gov. Andrew Bailey speaks" },
+          { "time": "22:30", "text": "RBA Interest Rate Decision" },
+          { "time": "23:30", "text": "RBA Gov. Michele Bullock press conference" },
+          { "time": "", "text": "US stocks begin 5-day, 23-hour continuous trading" },
+          { "time": "", "text": "Hang Seng Tech Index expands 30 → 50 constituents" }
+        ]}
+      ]
+    },
+    {
+      "day": "TUE",
+      "date": "DEC 08",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "06:00", "text": "US Nov NFIB Small Business Optimism" },
+          { "time": "08:15", "text": "US ADP Weekly Employment Change" },
+          { "time": "13:00", "text": "US 10-Yr Treasury Auction: yield & bid-to-cover" },
+          { "time": "20:30", "text": "China Nov PPI & CPI" },
+          { "time": "", "text": "China Nov imports & exports (Customs)" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "20:00", "text": "RBNZ Rate Decision & Monetary Policy Statement" }
+        ]}
+      ]
+    },
+    {
+      "day": "WED",
+      "date": "DEC 09",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "10:00", "text": "US Nov Existing Home Sales (SAAR)" },
+          { "time": "10:00", "text": "US Oct Wholesale Sales MoM" },
+          { "time": "10:30", "text": "US EIA Crude Inventories (wk to Dec 4)" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "04:10", "text": "ECB Pres. Christine Lagarde speaks" },
+          { "time": "09:45", "text": "BoC Interest Rate Decision" },
+          { "time": "10:00", "text": "House Intel hearing on foreign threats; Jensen Huang summoned" },
+          { "time": "10:30", "text": "BoC Gov. Macklem & Dep. Gov. Rogers press conference" },
+          { "time": "14:00", "text": "FOMC Rate Decision, SEP & Dot Plot" },
+          { "time": "14:30", "text": "Fed Chair Kevin Warsh press conference" }
+        ]}
+      ]
+    },
+    {
+      "day": "THU",
+      "date": "DEC 10",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "08:30", "text": "US Nov CPI & Core CPI" },
+          { "time": "08:30", "text": "US Initial Jobless Claims (wk to Dec 5)" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "03:30", "text": "SNB Interest Rate Decision" }
+        ]}
+      ]
+    },
+    {
+      "day": "FRI",
+      "date": "DEC 11",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "02:00", "text": "UK Oct 3-Month GDP, Manufacturing & Industrial Output" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "04:00", "text": "IEA Monthly Oil Market Report" },
+          { "time": "09:40", "text": "Chicago Fed Pres. Austan Goolsbee speaks" }
+        ]}
+      ]
+    }
+  ],
+  "caption": "Five central banks, one CPI print and a 23-hour trading day — all in one week?\nFOMC drops the dot plot Wednesday; US CPI lands Thursday.\nAll times ET."
+}
