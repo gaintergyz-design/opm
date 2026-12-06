@@ -1,0 +1,47 @@
+Nonfarm payrolls shock: Yardeni drops his 50bp Fed hike call for next week
+
+Source: Wallstreet CN (华尔街见闻), Dec 5, 2026, 08:47. Translated from the Chinese article; all figures kept as published.
+
+After November's surprise nonfarm payrolls decline, Wall Street strategist Ed Yardeni said he was "stunned" by the data, calling it the biggest downside miss he had encountered in his career. He has abandoned his forecast of a 50bp Fed hike in December and now expects a 25bp hike accompanied by a dovish signal.
+
+The formal reversal came after November nonfarm payrolls came in far below expectations. Yardeni, president and chief investment strategist at Yardeni Research, said the Labor Department's Friday figures showed payrolls fell by 6,000 in November, versus the 90,000 increase economists had expected — the biggest downside surprise of his career.
+
+Based on the latest labor data, Yardeni now expects the Fed to raise rates by 25bp at its December 9 meeting and to signal that policymakers can wait for more data before deciding on further action. That marks a sharp break from his stance just this Wednesday, when he still argued that the labor market was tight and inflation remained too high, giving the Fed reason to deliver one large move.
+
+Market pricing adjusted quickly. Short-term rate contracts show that while a 25bp hike next week is still treated as a done deal, traders have heavily cut bets on further aggressive tightening next year and now expect only two more hikes by mid-2027. The article's chart shows December 2026 rate-hike odds at 98.5 and January 2027 odds at 68.9. It also notes that most US Treasury yields are expected to stay in the 4.5%–5% range; the normalized-yield chart, dated Nov 27, 2026, lists last values of 2Y 0.0944, 5Y 0.1076, 7Y 0.0985, 10Y 0.0841 and 30Y 0.0503.
+
+A sharp reversal: from calling for "one and done" to turning dovish
+
+Before the November jobs report, Yardeni was one of Wall Street's most committed advocates of a large hike. In an Oct 30 interview and in a report published on Nov 10, the day October CPI was released, Yardeni Research backed a 50bp December hike, arguing that lifting the federal funds rate in one move from the current 3.75%–4.00% range to the neutral 4.25%–4.50% band would cool inflation expectations faster and reduce the number of later hikes.
+
+The core of that hawkish case was sticky inflation. Fueled by the AI investment boom pushing up goods prices, the Iran situation raising energy costs and the impact of tariff policy, overall US inflation was hovering around 3%, clearly above the 2% target emphasized by Fed chair Kevin Warsh.
+
+In addition, October CPI rose 0.4% month over month and core CPI rose 0.3% for a third consecutive month. Fed governor Christopher Waller had also said that a core inflation reading of about 0.3% or higher would support a 50bp hike in December.
+
+Friday's jobs report broke that logic. Yardeni expects that after Kevin Warsh announces a 25bp hike next week, he will signal to markets that policymakers can wait for more economic data before deciding the next move.
+
+Jobs data splits sharply; market pricing is reshaped
+
+November's nonfarm payrolls report showed a rare internal split, making it hard for the Fed and market participants to read directly.
+
+Establishment survey data showed payrolls fell by 6,000 in November — not only far from the median economist forecast, but below the lowest estimate of every institution surveyed. September and October payrolls were revised down by a combined 78,000, and average hourly earnings rose just 0.2% month over month.
+
+In contrast to the freeze in corporate hiring, household survey data and consumer confidence remained strong. November's unemployment rate unexpectedly fell to 4.0%, the lowest since January 2025, and full-time employment rose by 933,000. The University of Michigan consumer sentiment index subsequently jumped to 55.7, while long-term inflation expectations fell to their lowest since January 2025.
+
+The contradictory data triggered a violent cross-asset repricing. Earlier in the week, strong ISM and JOLTS data had pushed the 10-year Treasury yield above 5%, and Citigroup had even forecast consecutive Fed hikes in December and January.
+
+After Friday's nonfarm data, the bond market rallied: the 10-year yield fell back to around 5.00%, and the 2027 policy path priced by overnight index swaps (OIS) flattened noticeably. The article's Treasury chart shows the US Generic Govt 10 Yr last price at 5.0177.
+
+The policy outlook is murky; Wall Street warns of over-tightening
+
+Although a 25bp hike next week is fully priced, the combination of weakening employment and high inflation has widened disagreement on Wall Street about the Fed's reaction function and the economic outlook.
+
+Some institutions are uneasy that the Fed is still tightening as cracks appear in the data. Apollo chief economist Torsten Slok warned that the Fed is on the edge of "making a big mistake," potentially repeating the error of ECB president Jean-Claude Trichet, who tightened too early in 2011.
+
+JPMorgan economist Bruce Kasman cut the probability of a US "soft landing" to just 25%.
+
+Goldman analyst Giridhar said the FOMC's policy reaction function faces a rare challenge, and that the January rate decision has become a coin flip — a 50/50 call.
+
+Market analysis suggests that under the policy framework led by Warsh, easier financial conditions from a stock-market rebound could instead become a reason for the Fed to keep hiking. That combination — economic data softening while the central bank still raises rates — continues to weigh on risk assets including US stocks, bonds and cryptocurrencies.
+
+Original source: Wallstreet CN (华尔街见闻). The original article notes that its Chinese translation was produced by third-party software and is for information or educational purposes only.
