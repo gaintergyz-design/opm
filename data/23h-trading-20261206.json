@@ -1,0 +1,76 @@
+{
+  "stem": "us-23h-trading-20261206",
+  "eyebrow": "MARKET STRUCTURE",
+  "headline": "US stocks go 23/5",
+  "subhead": "Five U.S. exchanges add an overnight session.",
+  "clock_label": "THE CLOCK CHANGES",
+  "clock_note": "ET = U.S. Eastern · BJT = Beijing (winter)",
+  "old_hours": "16h",
+  "new_hours": "23h",
+  "new_hours_note": "PER DAY · 5 DAYS A WEEK",
+  "segments": [
+    { "key": "overnight", "label": ["NEW", "OVERNIGHT"] },
+    { "key": "pre", "label": ["PRE-MARKET"] },
+    { "key": "regular", "label": ["REGULAR"] },
+    { "key": "after", "label": ["AFTER"] },
+    { "key": "pause", "label": [] }
+  ],
+  "ticks": [
+    { "text": "9 PM", "x": 80, "anchor": "start" },
+    { "text": "4 AM", "x": 348, "anchor": "middle" },
+    { "text": "9:30 AM", "x": 559, "anchor": "middle" },
+    { "text": "4 PM", "x": 808, "anchor": "middle" },
+    { "text": "8–9 PM", "x": 1000, "anchor": "end" }
+  ],
+  "asia_band": "ASIA: 10 AM–5 PM BJT",
+  "asia_note": "Info travels while Asia is open",
+  "launch": "Launch: Sun Dec 6, 9:00 PM ET = Mon Dec 7, 10:00 AM BJT",
+  "impact_title": "WHERE THE MARKET FEELS IT",
+  "impact_note": "FIRST-WEEK WATCH",
+  "cards": [
+    {
+      "num": "01",
+      "title": "Liquidity shifts",
+      "color": "#F1541E",
+      "lines": [
+        "Top 10 names: 43% of",
+        "off-hours turnover vs",
+        "10% in regular hours.",
+        "NVDA, MU, TSLA, AMD",
+        "and SK Hynix lead.",
+        "Leveraged ETFs follow."
+      ]
+    },
+    {
+      "num": "02",
+      "title": "Pricing speeds up",
+      "color": "#00A98C",
+      "lines": [
+        "Asia trades U.S. names",
+        "during local hours.",
+        "AI chain: NVDA, TSLA,",
+        "AAPL vs TSM and",
+        "SK Hynix react faster.",
+        "Cross-listings compare",
+        "liquidity and cost."
+      ]
+    },
+    {
+      "num": "03",
+      "title": "Overnight risks",
+      "color": "#FFB01C",
+      "lines": [
+        "20% price collar;",
+        "outside orders rejected.",
+        "Clearing gets one hour.",
+        "Thin books, wider spreads.",
+        "Big banks stay cautious."
+      ]
+    }
+  ],
+  "takeaway_title": "NOT A CAPITAL FLOOD",
+  "takeaway": "Earnings growth, valuation and USD allocation still decide where money goes.",
+  "as_of": "As of Dec 6, 2026",
+  "caption": "Who trades the U.S. market at 10 a.m. Beijing time?\nFrom Dec 6, five exchanges add a 9 p.m.–4 a.m. ET session.\nTop 10 names were 43% of off-hours turnover in August vs 10% regular.\nLiquidity, pricing and risk all move with the clock.",
+  "notes": "Based on the Futu NiuNiu article in the supplied screenshot; launch timing cross-checked against Nasdaq's 23/5 Trading Information Hub. All card copy in English. The timeline foregrounds the change from 16h to 23h trading and the new 9 p.m.–4 a.m. ET overnight window; impact cards cover liquidity concentration, faster price discovery and operational risks. No Chinese copy, no source line in the footer, no diagonal watermark."
+}
