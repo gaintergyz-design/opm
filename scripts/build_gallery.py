@@ -618,7 +618,8 @@ html = f'''<!DOCTYPE html>
     border-left:3px solid var(--amber); border-radius:0 10px 10px 0;
     padding:12px 12px 10px; margin-bottom:16px; }}
   .tweet p {{ margin:0; font-size:14px; line-height:1.6; white-space:pre-wrap;
-    user-select:text; -webkit-user-select:text; }}
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:6;
+    overflow:hidden; user-select:text; -webkit-user-select:text; }}
   .tweet.empty p {{ color:var(--dim); }}
   .len {{ display:block; margin-top:6px; font-size:11px; color:var(--dim); }}
   .copy {{ position:absolute; top:-11px; right:10px; font-size:11.5px; padding:4px 10px;
@@ -630,7 +631,8 @@ html = f'''<!DOCTYPE html>
   .shot .dl.done {{ color:#12A263; border-color:#BFE9D5; background:#F1FBF6; }}
   @keyframes pop {{ 0% {{ transform:scale(1); }} 45% {{ transform:scale(1.07); }} 100% {{ transform:scale(1); }} }}
   .flash {{ animation:pop .34s ease; }}
-  .shots {{ display:flex; flex-direction:column; gap:14px; }}
+  .shots {{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px;
+    align-items:start; }}
   .shot {{ position:relative; }}
   .shot img {{ width:100%; height:auto; border-radius:12px; border:1px solid var(--line); display:block; }}
   .shot video {{ width:100%; height:auto; border-radius:12px; border:1px solid var(--line); display:block; background:#000; }}
