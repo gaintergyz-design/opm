@@ -1,0 +1,17 @@
+On December 4, the S&P 500 Index (.SPX.US) fell 1.47% to close at 7,297.07; the SPDR S&P 500 ETF Trust (SPY.US) fell 1.50% to close at $728.08.
+
+Taking SPY's daily candlestick chart as an example, the S&P 500 has lost the key support zone formed by the confluence of the 20-day moving average and the 50% Fibonacci retracement level. Recent rebound momentum has been severely stalled, and no effective trend reversal has taken shape.
+
+Based on SPY's current technical structure, investors can closely watch the following key levels:
+
+Support
+
+First support: $723.00 (38.2% Fibonacci retracement of the decline from the October high to the November low)
+
+Second support: $686.75 (November 20 swing low)
+
+Resistance
+
+First resistance: $734.00 (the broken confluence zone of the 20-day moving average and the 50% Fibonacci retracement)
+
+Second resistance: $745.38 (61.8% Fibonacci retracement level)
