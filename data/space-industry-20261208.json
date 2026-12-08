@@ -1,0 +1,61 @@
+{
+  "stem": "space-industry-20261208",
+  "headline": ["SPACE INDUSTRY", "TO POP IN 2026?"],
+  "subtitle": "These companies are worth watching.",
+  "as_of": "As of Dec 8, 2026",
+  "caption": "43 names, 5 buckets — which space stock pops in 2026?",
+  "launch": [
+    { "tk": "SPCX", "name": "SpaceX" },
+    { "tk": "RKLB", "name": "Rocket Lab" },
+    { "tk": "FLY", "name": "Firefly" },
+    { "tk": "ULA", "name": "BA / LMT" },
+    { "tk": "SPCE", "name": "Virgin Gal." },
+    { "tk": "", "name": "" }
+  ],
+  "satellites": [
+    { "tk": "AMZN", "name": "Project Kuiper" },
+    { "tk": "TSAT", "name": "Telesat" },
+    { "tk": "GSAT", "name": "Globalstar" },
+    { "tk": "IRDM", "name": "Iridium" },
+    { "tk": "VSAT", "name": "Viasat" },
+    { "tk": "SPIR", "name": "Spire Global" },
+    { "tk": "SATS", "name": "EchoStar" },
+    { "tk": "PL", "name": "Planet Labs" },
+    { "tk": "ASTS", "name": "AST SpaceMobile" },
+    { "tk": "SATL", "name": "Satellogic" },
+    { "tk": "BKSY", "name": "BlackSky" }
+  ],
+  "infra": [
+    { "tk": "LUNR", "name": "Intuitive Machines" },
+    { "tk": "VOYG", "name": "Voyager Tech." },
+    { "tk": "MNTS", "name": "Momentus" }
+  ],
+  "funds": [
+    { "tk": "ARKX", "name": "ARK Space ETF" },
+    { "tk": "DXYZ", "name": "Destiny Tech100" }
+  ],
+  "supply": [
+    { "tk": "LHX", "name": "L3Harris" },
+    { "tk": "PLTR", "name": "Palantir" },
+    { "tk": "HXL", "name": "Hexcel" },
+    { "tk": "BWXT", "name": "BWX Technologies" },
+    { "tk": "GE", "name": "GE Aerospace" },
+    { "tk": "TDY", "name": "Teledyne" },
+    { "tk": "BA", "name": "Boeing" },
+    { "tk": "HEI.A", "name": "HEICO" },
+    { "tk": "NOC", "name": "Northrop Grumman" },
+    { "tk": "ESLT", "name": "Elbit Systems" },
+    { "tk": "RTX", "name": "RTX" },
+    { "tk": "KTOS", "name": "Kratos" },
+    { "tk": "LMT", "name": "Lockheed Martin" },
+    { "tk": "SIDU", "name": "Sidus Space" },
+    { "tk": "HON", "name": "Honeywell" },
+    { "tk": "ATRO", "name": "Astronics" },
+    { "tk": "RDW", "name": "Redwire" },
+    { "tk": "LDOS", "name": "Leidos" },
+    { "tk": "TRMB", "name": "Trimble" },
+    { "tk": "KULR", "name": "KULR Technology" },
+    { "tk": "BAESY", "name": "BAE Systems" },
+    { "tk": "EADSY", "name": "Airbus ADR" }
+  ]
+}
