@@ -1,0 +1,54 @@
+{
+  "stem": "mu-ratings-split-20261207",
+  "meta": "MU close $678.15 on Dec 7, 2026 · Upside = target vs close",
+  "eyebrow": "WALL STREET SPLIT  ·  MICRON (MU)",
+  "headline": [
+    "Goldman vs. Bernstein",
+    "on Micron"
+  ],
+  "subtitle": "Four days apart. Two opposite calls on the same stock.",
+  "columns": [
+    {
+      "org": "GOLDMAN SACHS",
+      "analyst": "James Schneider · Dec 3",
+      "tone": "teal",
+      "rating": "BUY",
+      "rating_sub": "UPGRADED FROM NEUTRAL",
+      "target": "$1,100",
+      "target_sub": "from $1,250  ·  −12%",
+      "upside": "+62%",
+      "upside_sub": "vs $678 close",
+      "case": [
+        "AI server demand keeps DRAM tight through 2027",
+        "Stock ~35% below October high — valuation now attractive",
+        "Risk/reward favorable despite 2028 capacity risk"
+      ]
+    },
+    {
+      "org": "BERNSTEIN",
+      "analyst": "Mark Li · Dec 7",
+      "tone": "orange",
+      "rating": "MARKET PERFORM",
+      "rating_sub": "CUT FROM OUTPERFORM",
+      "target": "$760",
+      "target_sub": "from $1,300  ·  −42%",
+      "upside": "+12%",
+      "upside_sub": "vs $678 close",
+      "case": [
+        "NAND to peak in 6 months, DRAM in 12",
+        "In-line pricing = sell-the-news after a 10-40% rebound",
+        "Spot prices soft; bulk DRAM turns to a 2027 drag"
+      ]
+    }
+  ],
+  "compare": {
+    "label": "THE GAP",
+    "items": [
+      { "big": "$340", "small": "target gap" },
+      { "big": "50 pts", "small": "upside gap" },
+      { "big": "4 days", "small": "between calls" }
+    ]
+  },
+  "caption": "On Monday, December 7, the U.S. chip index fell nearly 4%, with memory makers SanDisk and Micron posting their steepest declines in more than a week. Micron (MU.US) fell 6.73% and SanDisk (SNDK.US) plunged 11%.\n\nThe memory supercycle thesis is being challenged by shifting supply-demand dynamics and price trends. Goldman Sachs had just upgraded Micron to Buy — but four days later, Bernstein downgraded the stock to Market Perform and sharply cut its price target.",
+  "notes": "Data cross-verified via web search (CLS/Tencent/CTEE/TradingView) on 2026-12-08. Goldman: Dec 3, James Schneider, Neutral→Buy, target $1,250→$1,100 (−12%). Bernstein: Dec 7, Mark Li, Outperform→Market Perform, target $1,300→$760 (−42%). MU Dec 7 close $678.15 (727.08×[1−0.0673], matches CNBC post-mkt $678). Upside: +62% to $1,100, +12% to $760. Card English-only; user's Chinese post translated verbatim into caption. The last line of the user's message ('compare the two and make an OPM chart') is an instruction, not post copy, so it is excluded from the caption."
+}
