@@ -1,0 +1,39 @@
+{
+  "stem": "avgo-earnings-preview-20261208",
+  "as_of": "As of Dec 8, 2026",
+  "eyebrow": "EARNINGS PREVIEW",
+  "ticker": "AVGO",
+  "company": "Broadcom",
+  "quarters": ["2026Q1", "2026Q2", "2026Q3", "2026Q4", "2027Q1"],
+  "revenue": {
+    "axis": [15, 20, 25, 30, 35, 40],
+    "min": 15,
+    "max": 40,
+    "actual": [19.311, 22.187, 29.591, null, null],
+    "estimate": [19.1395, 22.0827, 29.4345, 34.8924, 36.9453],
+    "actual_disp": ["$19.31B", "$22.19B", "$29.59B", "", ""],
+    "est_disp": ["$19.14B", "$22.08B", "$29.43B", "$34.89B", "$36.95B"]
+  },
+  "eps": {
+    "axis": [1, 1.5, 2, 2.5, 3, 3.5],
+    "min": 1,
+    "max": 3.5,
+    "actual": [1.5, 1.91, 2.68, null, null],
+    "estimate": [1.42, 1.719, 2.561, 3.174, 3.317],
+    "actual_disp": ["1.500", "1.910", "2.680", "", ""],
+    "est_disp": ["1.420", "1.719", "2.561", "3.174", "3.317"]
+  },
+  "rating": {
+    "consensus": "STRONG BUY",
+    "avg_target": "$486.35",
+    "bar": [0.9, 0.08, 0.02],
+    "bar_labels": ["Buy", "Hold", "Sell"],
+    "analysts": [
+      { "firm": "Oppenheimer", "old": "535", "new": "535", "rating": "BUY", "analyst": "Updated Dec 2, 2026" },
+      { "firm": "UBS", "old": "470", "new": "425", "rating": "BUY", "analyst": "Updated Nov 24, 2026" },
+      { "firm": "Citi", "old": "515", "new": "515", "rating": "BUY", "analyst": "Updated Dec 2, 2026" }
+    ]
+  },
+  "caption": "Can Broadcom top $34.89B in Q4 revenue? It reports Dec 9 after hours, with consensus at $3.17 EPS and a $486.35 average target. AI demand still the whole story?",
+  "notes": "Source: user-provided Chinese brokerage earnings-preview screenshot for Broadcom (AVGO), 2026-12-08. Reporting date 2026/12/09 US after-hours. Transcribed verbatim: revenue 193.110/191.395, 221.870/220.827, 295.910/294.345, 348.924, 369.453 億 USD; EPS 1.500/1.420, 1.910/1.719, 2.680/2.561, 3.174, 3.317; avg target 486.35; consensus Strong Buy; Oppenheimer 535->535 Buy (2026/12/02), UBS 470->425 Buy (2026/11/24), Citi 515->515 Buy (2026/12/02). Revenue converted from 億 to $B (e.g. 193.110億 = $19.311B, shown $19.31B). Source notes (標普/BJT) and '更多觀點明細' line not shown per OPM no-source rule. OPM rules: English only, M=60, eyebrow aligned to logo top, explicit MiSans font files, generous spacing, no horizontal rules between analyst rows, pill text vertically centered, no diagonal watermark, unified footer."
+}
