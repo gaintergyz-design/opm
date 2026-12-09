@@ -1,0 +1,70 @@
+{
+  "stem": "tsla-downgrades-20261209",
+  "meta": "TSLA close $364.70 on Dec 8, 2026 · 2-day drop 14% · Ratings & targets as reported",
+  "eyebrow": "WALL STREET DOWNGRADES  ·  TESLA (TSLA)",
+  "headline": [
+    "Who cut Tesla",
+    "after the SpaceX deal"
+  ],
+  "context": "Merger talks ended Dec 7 · Cash burn & $20B capex back in focus",
+  "cols": [
+    { "label": "FIRM / ANALYST", "x": 92 },
+    { "label": "RATING CHANGE", "x": 390 },
+    { "label": "PRICE TARGET", "x": 690 },
+    { "label": "CUT", "x": 1000, "anchor": "end" }
+  ],
+  "rows": [
+    {
+      "firm": "BNP PARIBAS EXANE",
+      "analyst": "James Picariello · Dec 8",
+      "tone": "sell",
+      "old_rating": "NEUTRAL",
+      "new_rating": "UNDERPERFORM",
+      "old_pt": "$420",
+      "new_pt": "$268",
+      "cut": "−36%"
+    },
+    {
+      "firm": "CLSA",
+      "analyst": "Dec 8",
+      "tone": "sell",
+      "old_rating": "OUTPERFORM",
+      "new_rating": "UNDERPERFORM",
+      "old_pt": "$520",
+      "new_pt": "$300",
+      "cut": "−42%"
+    },
+    {
+      "firm": "CFRA",
+      "analyst": "Garrett Nelson · Dec 7",
+      "tone": "neutral",
+      "old_rating": "BUY",
+      "new_rating": "NEUTRAL",
+      "old_pt": "$450",
+      "new_pt": "$350",
+      "cut": "−22%"
+    },
+    {
+      "firm": "BAIRD",
+      "analyst": "Ben Kallo · Dec 7",
+      "tone": "neutral",
+      "old_rating": "OUTPERFORM",
+      "new_rating": "NEUTRAL",
+      "old_pt": "$475",
+      "new_pt": "$375",
+      "cut": "−21%"
+    },
+    {
+      "firm": "JPMORGAN",
+      "analyst": "Dec 7 · rating held",
+      "tone": "held",
+      "old_rating": "NEUTRAL",
+      "new_rating": "NEUTRAL",
+      "old_pt": "$430",
+      "new_pt": "$380",
+      "cut": "−12%"
+    }
+  ],
+  "caption": "$TSLA 5 Wall Street cuts after the SpaceX deal collapsed 🔥\n\nBNP Paribas → Underperform, PT $268 (−36%)\nCLSA → Underperform, PT $300 (−42%)\nCFRA & Baird also pulled their buy calls\n\nWho else cuts next? $TSLA\nSee the chart here 👇\n\n--- reply ---\nJPMorgan's take: held Neutral, but cut PT to $380.\nUBS & Deutsche Bank stayed Neutral — they see talks resuming later.\nBNP's $268 implies 26% downside from the $364.70 close.\n\nWhich cut matters most? $TSLA",
+  "notes": "Data cross-verified 2026-12-09 via CNyes (6685553/6685402/6683972), CLS (2556017), JRJ/FX168, Tencent News (20261209A05EW200), Investing.com HK. BNP Paribas Exane: James Picariello, Dec 8, Neutral→Underperform, PT $420→$268 (−36%; 26% downside vs $364.70 close). CLSA (里昂): Dec 8, Outperform→Underperform, PT $520→$300 (−42.3%). CFRA: Garrett Nelson, Dec 7, Buy→Neutral/Hold, PT cut $100 to $350 (from $450, −22%). Baird: Ben Kallo, Dec 7, Outperform→Neutral, PT $475→$375 (−21%). JPMorgan: Dec 7, Neutral HELD, PT $430→$380 (−12%) — target cut only, not a rating downgrade; shown with a distinct 'held' tone. UBS (Joseph Spak) maintained Neutral with no PT change; Deutsche Bank (Edison Yu) kept rating and expects merger talks to resume later — both excluded from the downgrade list. SpaceX merger talks ended Dec 7 with special committees dissolved; TSLA closed $364.70 Dec 8, −14% over two days, ~$181.6B market cap wiped. Card is English-only per OPM rules."
+}
