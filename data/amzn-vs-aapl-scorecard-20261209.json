@@ -1,0 +1,32 @@
+{
+  "stem": "amzn-vs-aapl-scorecard-20261209",
+  "meta": "TTM financials through Sep 2026 · Market data as of Dec 9, 2026",
+  "eyebrow": "FINANCIAL SCORECARD  ·  AMZN vs AAPL",
+  "title": "Amazon vs Apple",
+  "columns": [
+    {
+      "tk": "AMZN",
+      "name": "Amazon.com",
+      "tone": "orange",
+      "focus": "Q3 CAPEX $77.3B · FCF -$46.9B"
+    },
+    {
+      "tk": "AAPL",
+      "name": "Apple Inc.",
+      "tone": "black",
+      "focus": "Q4 CAPEX $2.5B · FCF +$136.1B"
+    }
+  ],
+  "rows": [
+    { "label": "TTM REVENUE", "left": "$797.5B", "right": "$478.8B" },
+    { "label": "NET INCOME", "left": "$134.8B", "right": "$132.2B" },
+    { "label": "GROSS MARGIN", "left": "51.4%", "right": "48.8%" },
+    { "label": "OP MARGIN", "left": "13.1%", "right": "33.0%" },
+    { "label": "LATEST CAPEX", "left": "$77.3B", "right": "$2.5B" },
+    { "label": "TTM FCF", "left": "-$46.9B", "right": "+$136.1B" },
+    { "label": "P/E (TTM)", "left": "21.0×", "right": "39.4×" },
+    { "label": "MARKET CAP", "left": "$2.8T", "right": "$5.1T" }
+  ],
+  "caption": "$AMZN vs $AAPL: same scale, opposite cash flows 🔥\nAMZN: $797.5B revenue, AWS 38.7% op margin — FCF -$46.9B on $77.3B Q3 capex\nAAPL: $478.8B revenue, 33% op margin, FCF +$136.1B — Q1 gross margin guide 45–46%\nP/E 21.0× vs 39.4×. Which profile wins? $AMZN $AAPL\nSee the chart here 👇",
+  "notes": "Scorecard layout referencing user-provided OpenAI vs Anthropic image: metric labels in the center column, company values left/right, larger center labels. Data same as amzn-vs-aapl-financials-20261209.json, verified 2026-12-09. TTM figures through Sep 2026; market data Dec 9, 2026. CAPEX = latest reported quarter (AMZN Q3 2026, AAPL Q4 FY26). Card English only, $B convention."
+}
