@@ -9,6 +9,15 @@
   · Week Ahead   週一 08:30 HKT      → week-ahead 一張（本週前瞻）
   每則貼文自帶一則文案
 
+🔴 一則貼文可含「多條貼文」＋「多張圖片/影片」（2026-12-09 阿澤欽定）：
+   caption-*.txt 用單獨一行 --- 分隔多條貼文（相容 --- reply --- / --- tweet --- / --- post ---）：
+     主貼文
+     --- reply ---
+     回覆貼文
+   group_html 會把它們渲染成各自的 .tweet（各自「複製文案」鈕），圖片/影片仍按
+   (post, date) 分組共用一組 .shots。沒有分隔符的舊文案＝單條，輸出逐字不變，
+   因此歷史卡即使全量重建也完全一樣。
+
 顯示策略：
   · 最近 3 天（含最新一張圖那天）預設展開
   · 更早的整組折疊，圖片用 data-src 延遲載入（折疊時完全不佔流量與內存）
@@ -317,6 +326,19 @@ def esc(s):
              .replace('"', '&quot;'))
 
 
+# 🔴 一則貼文可含多條貼文：caption 用單獨一行分隔符拆條（2026-12-09 阿澤欽定）
+# 相容寫法：--- / --- reply --- / --- tweet --- / --- post ---（大小寫不拘）
+# 沒有分隔符的舊文案 → 回傳單元素 list → 渲染結果與舊版逐字一致（歷史不動）。
+REPLY_SEP = re.compile(r'^[ \t]*-{3,}(?:[ \t]+(?:reply|tweet|post))?[ \t]*(?:-{3,})?[ \t]*$', re.I | re.M)
+
+
+def split_tweets(caption):
+    """把一則 caption 拆成一或多條貼文；去掉前後空白、丟掉空條。"""
+    if not caption:
+        return []
+    return [p.strip() for p in REPLY_SEP.split(caption) if p.strip()]
+
+
 # 預計下一張圖：按 GitHub Actions 排程算下一次運行，換算北京時間顯示
 # On Deck 自 2026-11-10 起固定北京 19:00（＝UTC 11:00，北京無夏令時）；其餘仍按 ET 排程
 def next_post():
@@ -360,9 +382,13 @@ def group_html(key, imgs, idx):
     stamp = max(imgs, key=lambda i: i['mtime'])['time']
     head = (f'<div class="ghead"><b>{esc(post_name(post))}</b>'
             f'<span class="day">{stamp}</span></div>')
-    if caption:
-        block = (f'<div class="tweet"><button class="copy" data-t="{esc(caption)}">複製文案</button>'
-                 f'<p>{esc(caption)}</p><span class="len">{len(caption)} 字</span></div>')
+    tweets = split_tweets(caption)
+    if tweets:
+        # 每條貼文各自一個 .tweet（各自複製鈕、各自字數）；單條時輸出與舊版逐字一致
+        block = ''.join(
+            f'<div class="tweet"><button class="copy" data-t="{esc(tw)}">複製文案</button>'
+            f'<p>{esc(tw)}</p><span class="len">{len(tw)} 字</span></div>'
+            for tw in tweets)
     else:
         block = '<div class="tweet empty"><p>（這則還沒生成文案）</p></div>'
     shots = []
@@ -401,10 +427,42 @@ IDX = os.path.join(DOCS, 'index.html')
 FULL = '--full' in sys.argv
 INCREMENTAL = None
 N_NEW = 0
+N_UP = 0
+
+
+def tweet_block(tw):
+    """單條貼文的 HTML（與 group_html 的渲染逐字一致）。"""
+    return (f'<div class="tweet"><button class="copy" data-t="{esc(tw)}">複製文案</button>'
+            f'<p>{esc(tw)}</p><span class="len">{len(tw)} 字</span></div>')
+
+
+def upgrade_multitweet(html):
+    """增量升級：只改「文案已變成多條貼文、但頁面還渲染成舊單條」的區塊。
+    歷史卡（單條）數量一致 → 逐字不動，時間戳／折疊／src 全部保留。"""
+    cap_by_name = {i['name']: i['caption'] for i in items}
+    up = [0]
+
+    def repl(m):
+        sec = m.group(0)
+        names = re.findall(r'data-name="([^"]+\.(?:png|mp4))"', sec)
+        caption = next((cap_by_name[n] for n in names if cap_by_name.get(n)), '')
+        tweets = split_tweets(caption)
+        if not tweets:
+            return sec
+        if len(re.findall(r'<div class="tweet', sec)) == len(tweets):
+            return sec
+        s = sec.find('<div class="tweet')
+        e = sec.find('<div class="shots">')
+        if s < 0 or e <= s:
+            return sec
+        up[0] += 1
+        return sec[:s] + ''.join(tweet_block(tw) for tw in tweets) + sec[e:]
+
+    return re.sub(r'<section\b.*?</section>', repl, html, flags=re.S), up[0]
 
 
 def incremental_html():
-    global N_NEW
+    global N_NEW, N_UP
     if FULL or not os.path.exists(IDX):
         return None                      # 首次建站／顯式 --full → 走全量
     old = open(IDX, encoding='utf-8').read()
@@ -428,6 +486,11 @@ def incremental_html():
         print('增量：略過 %d 張早於頁面現況的孤立圖（--include 可強制）：%s'
               % (len(skipped), ', '.join(skipped[:4])))
     if not fresh:
+        # 沒有新圖仍要檢查「舊卡文案升級成多條貼文」——只改貼文區，其餘逐字不動
+        upgraded = upgrade_multitweet(old)
+        if upgraded[1]:
+            N_UP = upgraded[1]
+            return upgraded[0]
         return 'NOCHANGE'
     # 同一則貼文（post + 日期）的多張圖合成一組，跟全量分組規則一致
     grp = {}
@@ -445,6 +508,8 @@ def incremental_html():
             sorted(grp.items(), key=lambda kv: kv[0][1], reverse=True)]
     N_NEW = len(secs)
     out = old.replace('<main>\n', '<main>\n' + '\n'.join(secs) + '\n', 1)
+    # 舊區塊若文案已升級成多條貼文，同步改貼文區（歷史單條卡不受影響）
+    out, N_UP = upgrade_multitweet(out)
     # 頁頭「預計下一張圖」是動態文字，跟著刷新（不屬於舊卡區）
     if NEXT_POST:
         out = re.sub(r'(<div class="sub">)(.*?)(</div>)',
@@ -789,11 +854,11 @@ if INCREMENTAL is not None:
     if style_changed:
         INCREMENTAL = INCREMENTAL.replace(m_old.group(), m_new.group(), 1)
         print('gallery: 同步 <style> 樣式模板（舊卡內容不變）')
-    if not style_changed and N_NEW == 0:
-        print('gallery: 沒有新卡，docs/index.html 保持不變（只增不改）')
+    if not style_changed and N_NEW == 0 and N_UP == 0:
+        print('gallery: 沒有新卡／文案升級，docs/index.html 保持不變（只增不改）')
         sys.exit(0)
     open(IDX, 'w', encoding='utf-8').write(INCREMENTAL)
-    print(f'gallery: 增量新增 {N_NEW} 組，舊卡逐字保留 -> docs/index.html')
+    print(f'gallery: 增量新增 {N_NEW} 組，升級 {N_UP} 則多貼文，舊卡逐字保留 -> docs/index.html')
 else:
     open(IDX, 'w', encoding='utf-8').write(html)
     print(f'gallery: 全量重建 {len(ordered)} posts / {len(items)} images'
