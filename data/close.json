@@ -1,28 +1,28 @@
 {
-  "session": "2026-12-09",
-  "generated_at": "2026-12-09 21:25",
+  "session": "2026-12-10",
+  "generated_at": "2026-12-10 21:22",
   "timezone": "ET",
   "source": "Yahoo Finance · Nasdaq",
   "indexes": [
     {
       "label": "S&P 500",
-      "last": 7258.07,
-      "prev_close": 7257.08,
-      "pct": 0.01,
+      "last": 7046.57,
+      "prev_close": 7258.07,
+      "pct": -2.91,
       "src": "yahoo-chart"
     },
     {
       "label": "Nasdaq",
-      "last": 24063.38,
-      "prev_close": 24026.1,
-      "pct": 0.16,
+      "last": 23334.34,
+      "prev_close": 24063.38,
+      "pct": -3.03,
       "src": "yahoo-chart"
     },
     {
       "label": "Russell 2000",
-      "last": 2734.85,
-      "prev_close": 2716.49,
-      "pct": 0.68,
+      "last": 2653.03,
+      "prev_close": 2734.85,
+      "pct": -2.99,
       "src": "yahoo-chart"
     }
   ],
@@ -35,162 +35,162 @@
       {
         "ticker": "MU",
         "name": "Micron Technology Inc. Common Stock",
-        "last": 739.08,
-        "pct": 11.13,
-        "dollar_volume": 35787065849,
-        "volume": 48421099
+        "last": 709.77,
+        "pct": -3.97,
+        "dollar_volume": 32483551010,
+        "volume": 45766306
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation Common Stock",
-        "last": 132.82,
-        "pct": 2.28,
-        "dollar_volume": 31163008718,
-        "volume": 234625875
-      },
-      {
-        "ticker": "SPCX",
-        "name": "Space Exploration Technologies Corp. Class A Common Stock",
-        "last": 137.98,
-        "pct": 2.11,
-        "dollar_volume": 15778380579,
-        "volume": 114352664
-      },
-      {
-        "ticker": "TSLA",
-        "name": "Tesla Inc. Common Stock",
-        "last": 349.02,
-        "pct": -4.3,
-        "dollar_volume": 13127803041,
-        "volume": 37613326
-      },
-      {
-        "ticker": "MSFT",
-        "name": "Microsoft Corporation Common Stock",
-        "last": 457.89,
-        "pct": -3.98,
-        "dollar_volume": 11804792033,
-        "volume": 25780847
-      },
-      {
-        "ticker": "AAPL",
-        "name": "Apple Inc. Common Stock",
-        "last": 352.27,
-        "pct": -0.5,
-        "dollar_volume": 10629483752,
-        "volume": 30174252
-      },
-      {
-        "ticker": "SNDK",
-        "name": "Sandisk Corporation Common Stock",
-        "last": 93.42,
-        "pct": 4.26,
-        "dollar_volume": 10614896452,
-        "volume": 113625524
-      },
-      {
-        "ticker": "AMD",
-        "name": "Advanced Micro Devices Inc. Common Stock",
-        "last": 437.85,
-        "pct": 4.51,
-        "dollar_volume": 10339553218,
-        "volume": 23614373
+        "last": 125.57,
+        "pct": -5.46,
+        "dollar_volume": 32125650993,
+        "volume": 255838584
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom Inc. Common Stock",
-        "last": 316.37,
-        "pct": 1.39,
-        "dollar_volume": 9104719217,
-        "volume": 28778706
+        "last": 322.66,
+        "pct": 1.99,
+        "dollar_volume": 16965087224,
+        "volume": 52578836
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple Inc. Common Stock",
+        "last": 341.43,
+        "pct": -3.08,
+        "dollar_volume": 13069825680,
+        "volume": 38279664
+      },
+      {
+        "ticker": "SPCX",
+        "name": "Space Exploration Technologies Corp. Class A Common Stock",
+        "last": 139.22,
+        "pct": 0.9,
+        "dollar_volume": 12903065944,
+        "volume": 92681123
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla Inc. Common Stock",
+        "last": 347.87,
+        "pct": -0.33,
+        "dollar_volume": 11011472110,
+        "volume": 31653986
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation Common Stock",
+        "last": 441.6,
+        "pct": -3.56,
+        "dollar_volume": 10580974464,
+        "volume": 23960540
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices Inc. Common Stock",
+        "last": 407.45,
+        "pct": -6.94,
+        "dollar_volume": 10476943573,
+        "volume": 25713446
       },
       {
         "ticker": "ANT",
         "name": "Anthropic PBC Class A Common Stock",
-        "last": 118.47,
-        "pct": 1.43,
-        "dollar_volume": 8702499955,
-        "volume": 73457415
+        "last": 116.2,
+        "pct": -1.92,
+        "dollar_volume": 9540265298,
+        "volume": 82102111
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc. Class A Common Stock",
-        "last": 282.54,
-        "pct": -0.71,
-        "dollar_volume": 8373330576,
-        "volume": 29635912
-      },
-      {
-        "ticker": "MOD",
-        "name": "Modexus Solutions Inc. Common Stock",
-        "last": 251.0,
-        "pct": 22.7,
-        "dollar_volume": 7750937981,
-        "volume": 30880231
+        "last": 271.98,
+        "pct": -3.74,
+        "dollar_volume": 8808211282,
+        "volume": 32385511
       },
       {
         "ticker": "AMZN",
         "name": "Amazon.com Inc. Common Stock",
-        "last": 257.55,
-        "pct": -0.72,
-        "dollar_volume": 7122004137,
-        "volume": 27652899
+        "last": 249.89,
+        "pct": -2.97,
+        "dollar_volume": 8374069537,
+        "volume": 33511023
       },
       {
-        "ticker": "GOOG",
-        "name": "Alphabet Inc. Class C Capital Stock",
-        "last": 278.59,
-        "pct": -0.52,
-        "dollar_volume": 5069511981,
-        "volume": 18197035
+        "ticker": "SNDK",
+        "name": "Sandisk Corporation Common Stock",
+        "last": 85.43,
+        "pct": -8.55,
+        "dollar_volume": 8158837778,
+        "volume": 95503193
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
-        "last": 341.43,
-        "pct": 1.12,
-        "dollar_volume": 4999241619,
-        "volume": 14642069
+        "last": 324.26,
+        "pct": -4.73,
+        "dollar_volume": 7051562244,
+        "volume": 21746630
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet Inc. Class C Capital Stock",
+        "last": 268.34,
+        "pct": -3.68,
+        "dollar_volume": 5582625594,
+        "volume": 20804299
       },
       {
         "ticker": "INTC",
         "name": "Intel Corporation Common Stock",
-        "last": 57.55,
-        "pct": 3.97,
-        "dollar_volume": 4581182173,
-        "volume": 79603513
+        "last": 53.28,
+        "pct": -7.42,
+        "dollar_volume": 4782669663,
+        "volume": 89764821
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation Common Stock",
+        "last": 96.76,
+        "pct": -2.61,
+        "dollar_volume": 3316275026,
+        "volume": 34273202
       },
       {
         "ticker": "CSCO",
         "name": "Cisco Systems Inc. Common Stock (DE)",
-        "last": 120.57,
-        "pct": 3.04,
-        "dollar_volume": 3445902898,
-        "volume": 28580102
+        "last": 116.08,
+        "pct": -3.72,
+        "dollar_volume": 3179619366,
+        "volume": 27391621
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe Inc. Common Stock",
+        "last": 204.01,
+        "pct": -1.96,
+        "dollar_volume": 3157400201,
+        "volume": 15476314
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc. Class A Common Stock",
-        "last": 188.41,
-        "pct": 2.16,
-        "dollar_volume": 3180041822,
-        "volume": 16878307
-      },
-      {
-        "ticker": "MSTR",
-        "name": "Strategy Inc Common Stock Class A",
-        "last": 70.1,
-        "pct": 8.85,
-        "dollar_volume": 3154812085,
-        "volume": 45004452
+        "last": 180.87,
+        "pct": -4.0,
+        "dollar_volume": 3152959120,
+        "volume": 17432184
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology Inc. Common Stock",
-        "last": 153.88,
-        "pct": 4.83,
-        "dollar_volume": 2726105765,
-        "volume": 17715790
+        "last": 145.17,
+        "pct": -5.66,
+        "dollar_volume": 3083655121,
+        "volume": 21241683
       }
     ]
   },
