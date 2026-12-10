@@ -1,0 +1,45 @@
+{
+  "stem": "nvda-ai-money-map-20261210",
+  "stamp": "20261210",
+  "eyebrow": "NVIDIA · AI INFRASTRUCTURE",
+  "headline": [
+    "NVIDIA's AI Money Map"
+  ],
+  "as_of": "Data as of Oct 25, 2026",
+  "groups": [
+    {
+      "kind": "bars",
+      "pill": "FUTURE STRATEGIC COMMITMENTS",
+      "big": "$518B",
+      "bars": [
+        { "label": "Supply & capacity", "value": 390, "amount": "$390B" },
+        { "label": "Unleased data center leases", "value": 74, "amount": "$74B" },
+        { "label": "Cloud service agreements", "value": 28, "amount": "$28B" },
+        { "label": "Equity investment commitments", "value": 20, "amount": "$20B" },
+        { "label": "Capex", "value": 6, "amount": "$6B" }
+      ],
+      "note": "FY2028 commitments: $222B  |  Additional Neocloud conditional commitments: $32B"
+    },
+    {
+      "kind": "twobig",
+      "pill": "EQUITY INVESTMENTS",
+      "bigs": [
+        { "big": "$114B", "sub": "as of Oct 25, 2026" },
+        { "big": "$11B", "sub": "added from quarter-end to Dec 7" }
+      ],
+      "note": "$20B of quarter-end equity investment commitments already included in the $518B above"
+    },
+    {
+      "kind": "bars",
+      "pill": "GUARANTEE EXPOSURE",
+      "big": "$118B",
+      "bars": [
+        { "label": "SB Energy / OpenAI projects", "value": 105, "amount": "$105B" },
+        { "label": "Power & system credit support", "value": 9.5, "amount": "$9.5B" },
+        { "label": "Emerging cloud providers' land, power & facilities", "value": 3.5, "amount": "$3.5B" }
+      ],
+      "note": "Ohio 4.25GW project  |  20-year lease  |  Phase 1 originally slated for FY2029; guarantees phase in as leases start"
+    }
+  ],
+  "caption": "$NVDA AI money map just dropped 🔥\n$518B in future commitments, $118B in guarantees — supply & capacity alone is $390B\nWhich figure says more about the AI buildout?\nSee the chart here 👇"
+}
