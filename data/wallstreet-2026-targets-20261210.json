@@ -1,0 +1,85 @@
+{
+  "stem": "wallstreet-2026-targets-20261210",
+  "as_of": "As of Dec 9, 2026 · SPX 7,258 · upside vs 2025 close 6,845.5",
+  "eyebrow": "2025 CALLS  ·  S&P 500 END-2026 TARGETS",
+  "headline": [
+    "2025's S&P 500 forecasts",
+    "Who's nailed it so far?"
+  ],
+  "banks": [
+    {
+      "firm": "Deutsche Bank",
+      "strategist": "Binky Chadha",
+      "target": 8000,
+      "upside": 16.9,
+      "tier": "high",
+      "note": "EPS $320 · earnings broaden beyond Mag 7"
+    },
+    {
+      "firm": "Morgan Stanley",
+      "strategist": "Michael Wilson",
+      "target": 7800,
+      "upside": 13.9,
+      "tier": "high",
+      "note": "EPS +17% · rolling recovery"
+    },
+    {
+      "firm": "Citi",
+      "strategist": "U.S. equity strategy team",
+      "target": 7700,
+      "upside": 12.5,
+      "tier": "high",
+      "note": "EPS $320 · bull 8,300 / bear 5,700"
+    },
+    {
+      "firm": "Goldman Sachs",
+      "strategist": "Ben Snider",
+      "target": 7600,
+      "upside": 11.0,
+      "tier": "mid",
+      "note": "EPS +12% · big tech still leads"
+    },
+    {
+      "firm": "JPMorgan",
+      "strategist": "Dubravko Lakos-Bujas",
+      "target": 7500,
+      "upside": 9.6,
+      "tier": "mid",
+      "note": "Bull case 8,000 if Fed cuts more"
+    },
+    {
+      "firm": "UBS",
+      "strategist": "Mike Ryan",
+      "target": 7500,
+      "upside": 9.6,
+      "tier": "mid",
+      "note": "AI-led earnings stay resilient"
+    },
+    {
+      "firm": "HSBC",
+      "strategist": "Nicole Inui",
+      "target": 7500,
+      "upside": 9.6,
+      "tier": "mid",
+      "note": "EPS +12% · AI capex support"
+    },
+    {
+      "firm": "Barclays",
+      "strategist": "Venu Krishna",
+      "target": 7400,
+      "upside": 8.1,
+      "tier": "lead",
+      "note": "Closest so far · tech strong, macro soft"
+    },
+    {
+      "firm": "BofA",
+      "strategist": "Savita Subramanian",
+      "target": 7100,
+      "upside": 3.7,
+      "tier": "lead",
+      "note": "Closest so far · Street low"
+    }
+  ],
+  "caption": "$SPY 15 trading days left to settle the 2025 calls ⏳\nBarclays (7,400) and BofA (7,100) are closest to 7,258 right now\nEvery other bank called higher — who finishes closest? $SPY\nSee the chart here 👇",
+  "notes": "2026-12-10 revision: headline changed to '2025's S&P 500 forecasts / Who's nailed it so far?' per user; Barclays and BofA marked as 'Closest so far' (SPX 7,258 as of Dec 9, 2026) and JPMorgan highlight removed; caption rewritten to native FinTwit English. Targets are year-end 2026 S&P 500 forecasts published during 2025 (mostly Nov-Dec 2025), cross-checked against Investing.com / Tencent Finance / Caixin reported summaries of each bank's 2026 outlook. Upside computed against the 2025 close of 6,845.5. JPMorgan base 7,500 with an 8,000 bull case if the Fed eases further; Citi base 7,700 with 8,300 bull / 5,700 bear; BofA base 7,100 with 8,500 bull / 5,500 bear. Goldman target reaffirmed by Ben Snider's team in Dec 2025 (Snider succeeded David Kostin as chief U.S. equity strategist). Citi's named strategist not stated in the source, so the card uses 'U.S. equity strategy team'. OPM rules: English only, M=60, no diagonal watermark, eyebrow aligned with OPM logo top, explicit MiSans font files, no horizontal rules between rows, footer from lib/disclaimer."
+}
