@@ -1,0 +1,56 @@
+{
+  "stem": "cpi-preview-20261210",
+  "as_of": "Dec 10, 2026",
+  "headline": [
+    "US NOVEMBER",
+    "CPI PREVIEW"
+  ],
+  "release": "DEC 10 (THU) 21:30",
+  "section": "MARKET SCENARIOS",
+  "columns": [
+    "SCENARIO",
+    "DATA MIX",
+    "ASSET IMPACT"
+  ],
+  "metrics": [
+    {
+      "label": "US NOV. CPI (Y/Y)",
+      "expected": "3.7%",
+      "prior": "-"
+    },
+    {
+      "label": "CORE CPI (Y/Y)",
+      "expected": "2.9%",
+      "prior": "-"
+    },
+    {
+      "label": "CORE CPI (M/M)",
+      "expected": "0.2%",
+      "prior": "0.3%"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "CLEARLY WEAK",
+      "tone": "#00846D",
+      "tone_bg": "#E6F7F2",
+      "data": "Core CPI (M/M) below 0.2%.",
+      "impact": "Supports stocks; Treasury yields fall and the dollar weakens."
+    },
+    {
+      "name": "BROADLY IN LINE",
+      "tone": "#2E7CF6",
+      "tone_bg": "#EAF1FE",
+      "data": "Core CPI (M/M) at 0.2%.",
+      "impact": "Stocks rise modestly; Treasuries and the dollar stay broadly stable."
+    },
+    {
+      "name": "CLEARLY STRONG",
+      "tone": "#D1400F",
+      "tone_bg": "#FDEDE7",
+      "data": "Core CPI (M/M) above 0.2%.",
+      "impact": "Stocks come under clear pressure; Treasury yields rise and the dollar strengthens."
+    }
+  ],
+  "caption": "$SPY 3 straight hot CPI prints 🔥\n\nThu 21:30 — headline 3.7% y/y, core 2.9%, core m/m 0.2% (prior 0.3%).\nGas may drag the headline lower, but core at 0.3% keeps the stickiness fear alive.\n\nDoes core finally cool below 0.2%? $SPY $TLT $DXY\nSee the scenarios here 👇"
+}
