@@ -1,0 +1,74 @@
+{
+  "ticker": "AVGO",
+  "company": "Broadcom",
+  "quarter": "Q4 FY2026",
+  "period_end": "Nov 1, 2026",
+  "reported": "Dec 9, 2026 · after US close",
+  "brand": {
+    "deep": "#A30C1F",
+    "primary": "#CC0000",
+    "mid": "#E23A2E",
+    "teal": "#F0A426",
+    "pos": "#028948"
+  },
+  "strip": "Record quarter · Revenue $35.4B +97% · AI semis $22.3B +245% · FY27 AI guide to $125B · $20B buyback",
+  "kpi": {
+    "revenue": {
+      "label": "Revenue (US$)",
+      "actual": 35442,
+      "actual_disp": "$35.4B",
+      "est_disp": "$34.9B",
+      "surprise": 1.5,
+      "prior": 18015,
+      "prior_txt": "4Q25",
+      "cur_txt": "4Q26",
+      "yoy": 97
+    },
+    "eps": {
+      "label": "EPS (non-GAAP)",
+      "actual": 3.91,
+      "actual_disp": "$3.91",
+      "est_disp": "$3.85",
+      "surprise": 1.6,
+      "prior": 1.95,
+      "prior_txt": "4Q25",
+      "cur_txt": "4Q26",
+      "yoy": 101
+    }
+  },
+  "layout": {
+    "margin": 60,
+    "marginMax": 80,
+    "marginStep": 20
+  },
+  "quarters": ["4Q25", "1Q26", "2Q26", "3Q26", "4Q26"],
+  "margin_title": "Profitability",
+  "gross_margin": [65.2, 65.6, 67.2, 67.5, 67.7],
+  "op_margin": [42.5, 44.9, 49.0, 54.3, 54.8],
+  "ocf": [7703, 8260, 10493, 14197, 14289],
+  "ocf_fmt": {
+    "unit": "US$B",
+    "div": 1000,
+    "dec": 1,
+    "step": 4
+  },
+  "mix_title": "Q4 revenue mix",
+  "mix_center": "AI semis",
+  "mix_colors": ["#CC0000", "#F0A426", "#98A2B3"],
+  "mix": [
+    { "name": "AI semiconductors", "pct": 63, "value": "$22.3B" },
+    { "name": "Infra software", "pct": 25, "value": "$8.9B" },
+    { "name": "Other semis", "pct": 12, "value": "$4.3B" }
+  ],
+  "outlook": {
+    "title": "Q1 FY27 guide · above Street",
+    "items": [
+      { "k": "Revenue", "v": "~$38.7B", "note": "Street ~$37.2B · +100% Y/Y" },
+      { "k": "AI semis", "v": "$26.0B", "note": "+209% Y/Y · +16% Q/Q" },
+      { "k": "Infra software", "v": "~$8.6B", "note": "+27% Y/Y" },
+      { "k": "Non-GAAP op margin", "v": "~66%", "note": "gross margin ~71%" },
+      { "k": "FY27 AI target", "v": "$125B", "note": "raised from $115B" }
+    ]
+  },
+  "notes": "口徑：Broadcom Q4 FY2026 官方新聞稿／8-K（investors.broadcom.com，2026-12-09 美東盤後；財季截至 2026-11-01）＋ FY26 Q3/Q2/Q1 與 FY25 Q4 官方新聞稿及 10-Q（westock／NEODATA 結構化財報庫交叉核對）。營收 $35,442M（354.42 億美元，+97% Y/Y、約 +20% Q/Q），創單季新高、近十年最高增速，高於公司指引約 $34.8B 與彭博共識 $34.91B → +1.5%；GAAP 淨利 $15,719M（+85%）、GAAP 攤薄 EPS $3.22（上年同期 $1.74）；non-GAAP 淨利 $19,272M（+98%）、non-GAAP 攤薄 EPS $3.91（上年同期 $1.95，+101%），高於共識約 $3.85 → +1.6%。GAAP 毛利率 67.7%、GAAP 營業利潤率 54.8%（營業利潤 $19,436M，上年同期 41.7%）；non-GAAP 毛利率 72.6%（上年同期 77.9%、上季 75.0%）、non-GAAP 營業利潤率 66.4%（$23,551M）。折線採 GAAP 口徑五季（10-Q／10-K 結構化、可比性佳）：毛利率 4Q25 65.2／1Q26 65.6／2Q26 67.2／3Q26 67.5／4Q26 67.7；營業利潤率 4Q25 42.5／1Q26 44.9／2Q26 49.0／3Q26 54.3／4Q26 54.8。KPI 的 EPS 用 non-GAAP 口徑（市場比較共識用此口徑）。OCF（US$M，GAAP）：4Q25 7,703／1Q26 8,260／2Q26 10,493／3Q26 14,197／4Q26 14,289；本季 FCF $13,344M（+79%，佔營收 38%），資本開支 $945M。營收構成（Q4 分部）：半導體解決方案 $26,534M（75%，+140% Y/Y），其中 AI 半導體 $22.3B（+245%，佔總營收約 63%、佔半導體約 84%，XPU 佔 AI 約 75%、+270%）；非 AI 半導體約 $4.3B（環比 +3%）；基礎設施軟體 $8,908M（25%，+28%，營業利潤率 83%）。環圖作 Q4 營收構成：AI semis 63%／Infra software 25%／Other semis 12%。全年 FY26：營收 $106,531M（+67%，首破千億）、GAAP 淨利 $45,466M（+97%）、non-GAAP EPS $11.72（+72%）、AI 半導體約 $58B（+188%）、FCF $45.3B、返還股東 $22.7B。指引 Q1 FY27：營收約 $38.7B（+100% Y/Y，高於共識約 $37.2B）、AI 半導體 $26.0B（+209% Y/Y、環比 +16%）、基礎設施軟體約 $8.6B（+27%）、合併毛利率約 71%（XPU 記憶體成本拖累）、non-GAAP 營業利潤率約 66%；管理層將 FY27 全年 AI 收入指引由 $115B 上調至 $125B。股東回報：季度股息 $0.65 → $0.72（+11%），新授權最高 $20B 回購（至 2027 年底）。股價 12/9 收漲約 1.4%、盤後一度 +4%。"
+}
