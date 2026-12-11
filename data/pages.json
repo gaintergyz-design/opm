@@ -2,208 +2,229 @@
   "handle": "@onepagemarket",
   "disclaimer": "For informational purposes only. Not investment advice. The relevant data and content are obtained from public sources and for reference only. All third-party trademarks, brand names and logos displayed are for identification purposes only and remain the property of their respective owners.",
   "source": "Nasdaq official calendar & screener",
-  "generated_at": "2026-12-04 21:34",
-  "week_label": "Nov 30 – Dec 04",
+  "generated_at": "2026-12-11 21:36",
+  "week_label": "Dec 07 – Dec 11",
   "ondeck": {
-    "session": "2026-12-07",
+    "session": "2026-12-14",
     "slot": "next session",
     "prev_close": [
       {
         "label": "S&P 500",
-        "pct": -1.47
+        "pct": 0.28
       },
       {
         "label": "Nasdaq",
-        "pct": -2.37
+        "pct": 1.09
       },
       {
         "label": "Russell 2000",
-        "pct": -0.21
+        "pct": -0.26
       }
     ],
     "econ": [
       {
-        "time": "11:00",
-        "event": "NY Fed 1-Year Consumer Inflation Expectations",
+        "time": "05:00",
+        "event": "OPEC Monthly Report",
         "consensus": "",
-        "previous": "3.9%",
-        "impact": ""
-      },
-      {
-        "time": "10:00",
-        "event": "CB Employment Trends Index",
-        "consensus": "",
-        "previous": "108.36",
-        "impact": ""
-      },
-      {
-        "time": "15:00",
-        "event": "Consumer Credit",
-        "consensus": "",
-        "previous": "27.84B",
+        "previous": "",
         "impact": ""
       },
       {
         "time": "11:30",
         "event": "3-Month Bill Auction",
         "consensus": "4.211%",
-        "previous": "4.220%",
+        "previous": "4.255%",
         "impact": ""
       },
       {
         "time": "11:30",
         "event": "6-Month Bill Auction",
         "consensus": "",
-        "previous": "4.370%",
-        "impact": ""
-      },
-      {
-        "time": "13:00",
-        "event": "3-Year Note Auction",
-        "consensus": "",
-        "previous": "4.627%",
+        "previous": "4.390%",
         "impact": ""
       }
     ],
-    "econ_all": 6,
+    "econ_all": 3,
     "earnings": {
       "before": [
-        "MOMO"
+        "ZDGE"
       ],
       "after": [
-        "TOL",
-        "ODC"
+        "ORCL",
+        "ABVX",
+        "KMTS",
+        "PLAY",
+        "ELVA",
+        "CSBR",
+        "HYFT",
+        "ARKR"
       ],
       "before_n": 1,
-      "after_n": 2,
-      "total": 11,
+      "after_n": 8,
+      "total": 17,
       "top": [
         {
-          "ticker": "CBAT",
-          "name": "CBAK Energy Technology Limited",
-          "cap": 90418752,
-          "growth": 265.2,
-          "eps": -0.16,
-          "surprise": 25.0,
+          "ticker": "LOT",
+          "name": "Lotus Technology",
+          "cap": 121997072,
+          "growth": 67.8,
+          "eps": -0.31,
+          "surprise": 14.7,
           "time": ""
+        },
+        {
+          "ticker": "KMTS",
+          "name": "Kestra Medical Technologies",
+          "cap": 1583748100,
+          "growth": 42.2,
+          "eps": -0.6,
+          "surprise": 19.8,
+          "time": "AMC"
+        },
+        {
+          "ticker": "ORCL",
+          "name": "Oracle",
+          "cap": 292576690000,
+          "growth": 32.7,
+          "eps": 1.89,
+          "surprise": 38.0,
+          "time": "AMC"
         },
         {
           "ticker": "GDEV",
           "name": "GDEV",
-          "cap": 127053424,
+          "cap": 133406096,
           "growth": 5.6,
           "eps": 0.78,
           "surprise": -3.8,
           "time": ""
         },
         {
-          "ticker": "TOL",
-          "name": "Toll Brothers",
-          "cap": 13265481700,
-          "growth": 2.7,
-          "eps": 4.87,
-          "surprise": -6.4,
+          "ticker": "HYFT",
+          "name": "MindWalk Holdings",
+          "cap": 25813930,
+          "growth": 4.0,
+          "eps": -0.06,
+          "surprise": -238.5,
           "time": "AMC"
         },
         {
-          "ticker": "MOMO",
-          "name": "Hello Group",
-          "cap": 593944580,
-          "growth": -7.8,
-          "eps": 1.34,
-          "surprise": 14.2,
+          "ticker": "ZDGE",
+          "name": "Zedge",
+          "cap": 38341288,
+          "growth": 0.9,
+          "eps": 0.02,
+          "surprise": 250.0,
           "time": "BMO"
+        },
+        {
+          "ticker": "PLAY",
+          "name": "Dave & Buster's Entertainment",
+          "cap": 203410960,
+          "growth": 0.1,
+          "eps": -1.46,
+          "surprise": -9.3,
+          "time": "AMC"
+        },
+        {
+          "ticker": "ELVA",
+          "name": "Electrovaya",
+          "cap": 164480896,
+          "growth": -7.2,
+          "eps": 0.01,
+          "surprise": -4.8,
+          "time": "AMC"
         }
       ]
     }
   },
   "winners": {
-    "from": "2026-11-30",
-    "to": "2026-12-04",
-    "universe": 1826,
+    "from": "2026-12-07",
+    "to": "2026-12-11",
+    "universe": 1794,
     "is_demo": false,
     "gainers": [
       {
-        "ticker": "SMMT",
-        "pct": 42.33
+        "ticker": "AVAV",
+        "pct": 36.38
       },
       {
-        "ticker": "QNT",
-        "pct": 39.43
+        "ticker": "MBX",
+        "pct": 35.89
       },
       {
-        "ticker": "MAAS",
-        "pct": 39.19
+        "ticker": "IEP",
+        "pct": 35.29
       },
       {
-        "ticker": "NTSK",
-        "pct": 28.88
+        "ticker": "MOD",
+        "pct": 33.82
       },
       {
-        "ticker": "INFQ",
-        "pct": 26.24
+        "ticker": "CHWY",
+        "pct": 30.98
       },
       {
-        "ticker": "LSCC",
-        "pct": 25.89
+        "ticker": "FRHC",
+        "pct": 28.84
       },
       {
-        "ticker": "SLS",
-        "pct": 24.18
+        "ticker": "MGRT",
+        "pct": 24.53
       },
       {
-        "ticker": "FTNT",
-        "pct": 23.42
+        "ticker": "VKTX",
+        "pct": 19.11
       },
       {
-        "ticker": "S",
-        "pct": 23.17
+        "ticker": "DNTH",
+        "pct": 18.73
       },
       {
-        "ticker": "LYCA",
-        "pct": 23.1
+        "ticker": "AGLT",
+        "pct": 17.42
       }
     ],
     "losers": [
       {
-        "ticker": "VSXY",
-        "pct": -26.35
+        "ticker": "COGT",
+        "pct": -35.27
       },
       {
-        "ticker": "FRHC",
-        "pct": -22.45
+        "ticker": "BIRK",
+        "pct": -22.75
       },
       {
-        "ticker": "MDB",
-        "pct": -20.68
+        "ticker": "APLD",
+        "pct": -19.08
       },
       {
-        "ticker": "PCVX",
-        "pct": -19.36
+        "ticker": "GME",
+        "pct": -19.07
       },
       {
-        "ticker": "MSTR",
-        "pct": -19.04
+        "ticker": "COTY",
+        "pct": -18.39
       },
       {
-        "ticker": "XXI",
-        "pct": -18.76
+        "ticker": "CYTK",
+        "pct": -17.58
       },
       {
-        "ticker": "M",
-        "pct": -17.52
+        "ticker": "PFG",
+        "pct": -16.37
       },
       {
-        "ticker": "CRDO",
-        "pct": -15.1
+        "ticker": "SMMT",
+        "pct": -15.9
       },
       {
-        "ticker": "PATH",
-        "pct": -13.65
+        "ticker": "PTEN",
+        "pct": -15.0
       },
       {
-        "ticker": "DNTH",
-        "pct": -13.55
+        "ticker": "MUR",
+        "pct": -14.91
       }
     ]
   },
@@ -211,68 +232,66 @@
     "days": [
       {
         "day": "Mon",
-        "date": "Nov 30",
-        "count": 13,
+        "date": "Dec 07",
+        "count": 7,
         "econ": [
-          "Chicago PMI"
+          "Consumer Credit m/m"
         ],
-        "before": [
-          "PWRL"
-        ],
-        "after": [
-          "MOB"
-        ]
+        "before": [],
+        "after": []
       },
       {
         "day": "Tue",
-        "date": "Dec 01",
-        "count": 23,
+        "date": "Dec 08",
+        "count": 33,
         "econ": [
           "Atlanta Fed GDPNow",
-          "IBD/TIPP Economic Optimism",
-          "ISM Manufacturing PMI",
-          "ISM Manufacturing Prices"
+          "NFIB Small Business Optimism",
+          "Nonfarm Productivity",
+          "Trade Balance"
         ],
         "before": [],
         "after": []
       },
       {
         "day": "Wed",
-        "date": "Dec 02",
+        "date": "Dec 09",
         "count": 26,
         "econ": [
-          "ADP Nonfarm Employment Change",
-          "Crude Oil Inventories",
-          "EIA Weekly Distillates Stocks",
-          "Gasoline Inventories"
+          "Existing Home Sales",
+          "Fed Interest Rate Decision",
+          "FOMC Economic Projections",
+          "FOMC Statement"
         ],
         "before": [],
         "after": []
       },
       {
         "day": "Thu",
-        "date": "Dec 03",
-        "count": 45,
+        "date": "Dec 10",
+        "count": 31,
         "econ": [
           "Continuing Jobless Claims",
-          "Initial Jobless Claims",
-          "Durables Excluding Transport",
-          "ISM Non-Manufacturing Employment"
+          "Core CPI",
+          "CPI Index, n.s.a.",
+          "Initial Jobless Claims"
         ],
         "before": [],
         "after": []
       },
       {
         "day": "Fri",
-        "date": "Dec 04",
-        "count": 9,
+        "date": "Dec 11",
+        "count": 13,
         "econ": [
-          "Nonfarm Payrolls",
-          "Manufacturing Payrolls",
-          "Michigan 1-Year Inflation Expectations",
-          "Michigan 5-Year Inflation Expectations"
+          "Fed Goolsbee Speaks",
+          "FOMC Member Barkin Speaks",
+          "Fed Governor Cook Speaks",
+          "Fed Waller Speaks"
         ],
-        "before": [],
+        "before": [
+          "JOUT"
+        ],
         "after": []
       }
     ],
