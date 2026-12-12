@@ -1,0 +1,39 @@
+{
+ "stem": "liquidity-red-flag-20261211",
+ "eyebrow": "US MARKETS · LIQUIDITY WATCH",
+ "headline": [
+  "Liquidity red flag",
+  "Sell-off spreads beyond AI"
+ ],
+ "sub": "S&P 500 sectors all fell over 1% in a single day for the first time since April 2025",
+ "as_of": "As of Dec 11, 2026 (ET)",
+ "items": [
+  {
+   "n": "01",
+   "title": "Broadest sell-off in over a year",
+   "body": "Goldman: every S&P 500 sector dropped more than 1% on the day — the first such all-sector slide since April 2025."
+  },
+  {
+   "n": "02",
+   "title": "Nvidia breaks key support",
+   "body": "NVDA fell below the low set before Huang's CEO return. CDS spreads widened as bond traders' unease grew."
+  },
+  {
+   "n": "03",
+   "title": "Liquidity is thin",
+   "body": "ETFs made up 38.5% of turnover while top-of-book depth was just ~$3M — little cushion to absorb large orders."
+  },
+  {
+   "n": "04",
+   "title": "AI financing cracks",
+   "body": "Nscale delayed buildout on Nvidia credit backing; NVDA guarantee exposure may reach $118B, per Goldman."
+  },
+  {
+   "n": "05",
+   "title": "Gold eyes breakout",
+   "body": "Gold held firm near $3,800 — the key trigger. A close above could open the path to $4,000 as CTA positioning stays light."
+  }
+ ],
+ "takeaway": "Stress is no longer confined to AI — credit, liquidity and breadth are all flashing at once.",
+ "caption": "$NVDA Liquidity is flashing red 🚨\nEvery S&P 500 sector fell over 1% — first all-sector drop since Apr 2025.\nNVDA broke support; ETFs now 38.5% of volume with just ~$3M book depth.\nIs the AI trade cracking, or is this a broader liquidity problem?\nSee the chart here 👇"
+}
