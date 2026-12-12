@@ -91,6 +91,10 @@ POST_OF = {
     # 2026-11-27：折線圖＋成分股兩張共用同一則文案 → 同一 post 組
     'gpu-capex-outlook': 'gpu-capex-sox',
     'sox-drawdown': 'gpu-capex-sox',
+    # 2026-12-12：摩根大通全球存儲報告 3 張卡共用一則 thread → 同一 post 組
+    'memory-cycle': 'memory-report',
+    'memory-cashflow': 'memory-report',
+    'memory-stocks': 'memory-report',
 }
 POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'nvda-watch': 'Nvidia Under Watch',
@@ -146,8 +150,9 @@ POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'only-dollar-up': 'Only the dollar was up',
              'bear2000-rallies': 'Beware the bounce',
              'burry-shorts': "Michael Burry's 10 Blue-Chip Shorts",
-             'gpu-capex-sox': 'GPU Capex Cut & SOX Drawdown', 'ai-rebound-sox-vix': 'AI Rebound: SOX vs VIX',
-             'berkshire-vs-sp500': 'Berkshire vs S&P 500 · Annual Returns'}
+    'gpu-capex-sox': 'GPU Capex Cut & SOX Drawdown', 'ai-rebound-sox-vix': 'AI Rebound: SOX vs VIX',
+    'berkshire-vs-sp500': 'Berkshire vs S&P 500 · Annual Returns',
+    'memory-report': 'JPMorgan: Global Memory Report (3 cards)'}
 ORDER = ['on-deck', 'winners-losers', 'week-ahead', 'the-close',
          'who-owns-nvda', 'who-owns-spcx', 'who-owns-meta', 'who-owns-aapl',
          'who-owns-msft', 'etf-omah', 'anthropic-s1', 'cpi',
