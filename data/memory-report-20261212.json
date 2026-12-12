@@ -1,0 +1,58 @@
+{
+  "as_of": "J.P. Morgan report · Dec 2026",
+  "cycle": {
+    "stem": "memory-cycle-20261212",
+    "eyebrow": "J.P. MORGAN · GLOBAL MEMORY",
+    "headline": "Memory prices peak in H1 2027",
+    "call": [
+      { "period": "2027 H1", "l1": "DRAM & NAND", "l2": "prices peak" },
+      { "period": "2027 H2", "l1": "NAND weakens", "l2": "before DRAM" },
+      { "period": "2028", "l1": "supply meets", "l2": "demand" }
+    ],
+    "asp": [
+      { "product": "DRAM", "sub": "conventional", "y27": "+38%", "y28": "-10%", "up28": false },
+      { "product": "HBM", "sub": "high bandwidth", "y27": "+96%", "y28": "+15%", "up28": true },
+      { "product": "NAND", "sub": "flash", "y27": "+24%", "y28": "-23%", "up28": false }
+    ],
+    "supports": [
+      { "big": ">70%", "label": "Samsung & SK Hynix\n2027 HBM op margin" },
+      { "big": "14% vs 31%", "label": "2028 NAND price drop\nLTA vs non-LTA" }
+    ],
+    "takeaway": "Price peak does not mean margin peak. LTAs cover >50% of DRAM and >40% of NAND bits; HBM and server demand lift the profit floor through the downturn.",
+    "caption": "$MU Memory prices peak in H1 2027 \uD83D\uDCC8\n2027E ASP: DRAM +38% / HBM +96% / NAND +24%\n2028E: DRAM -10% / NAND -23% / HBM still +15%\nPrice peak \u2260 margin peak \u2014 is the Street ready?\nSee the chart here \uD83D\uDC47"
+  },
+  "cash": {
+    "stem": "memory-cashflow-20261212",
+    "eyebrow": "J.P. MORGAN · GLOBAL MEMORY",
+    "headline": "A $1.5T cash wave",
+    "sub": "Samsung · SK Hynix · Micron · Kioxia · SanDisk",
+    "flow": [
+      { "big": "$1.5T", "label": "cumulative FCF", "sub": "2027\u20132028, five makers" },
+      { "big": "$900B", "label": "back to shareholders", "sub": "dividends + buybacks" }
+    ],
+    "metrics": [
+      { "big": "~60%", "label": "payout ratio", "sub": "vs ~40% in 2024\u201326" },
+      { "big": ">40%", "label": "cumulative TSR", "sub": "2027\u20132028" },
+      { "big": "<3x", "label": "2027E P/E", "sub": "for some makers" }
+    ],
+    "takeaway": "Valuation logic may shift from pure P/E to net-asset value and long-term profitability. Dividends and buybacks support, but LTAs holding up revenue in a downturn are the real re-rating trigger.",
+    "caption": "$MU Memory's $1.5T cash wave \uD83D\uDCB0\n$900B back to shareholders, payout ~60% (vs 40%)\nSome 2027E P/E under 3x \u2014 still priced as cyclicals\nIs the re-rating finally coming?\nSee the chart here \uD83D\uDC47"
+  },
+  "stocks": {
+    "stem": "memory-stocks-20261212",
+    "eyebrow": "J.P. MORGAN · GLOBAL MEMORY",
+    "headline": "Memory stocks, year to date",
+    "sub": "Share price performance · YTD",
+    "bars": [
+      { "name": "SanDisk", "ticker": "SNDK", "ytd": 188 },
+      { "name": "Kioxia", "ticker": "KIOXIA", "ytd": 174 },
+      { "name": "Micron", "ticker": "MU", "ytd": 149 },
+      { "name": "SK Hynix", "ticker": "SK HYNIX", "ytd": 82 },
+      { "name": "Nanya Tech", "ticker": "NYT", "ytd": 68 },
+      { "name": "Samsung", "ticker": "SEC", "ytd": 48 },
+      { "name": "SOX Index", "ticker": "SOX", "ytd": 24 }
+    ],
+    "note": "Memory names have far outpaced the SOX index this year, even as prices approach a 2027 peak.",
+    "caption": "Memory stocks are running \uD83D\uDE80\n$SNDK +188% / Kioxia +174% / $MU +149% YTD\n$SOX only +24% over the same stretch\nDoes this price in the 2027 peak already?\nSee the chart here \uD83D\uDC47"
+  }
+}
