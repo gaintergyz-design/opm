@@ -1,0 +1,39 @@
+{
+  "stem": "nvda-congress-20261210",
+  "eyebrow": "NVDA  ·  JENSEN HUANG  ·  CONGRESS",
+  "headline": [
+    "Huang's third congressional",
+    "grilling in 10 days"
+  ],
+  "subhead": "Nvidia to tighten overseas AI compute controls",
+  "points": [
+    {
+      "n": "01",
+      "title": "Third hearing in 10 days",
+      "body": "After a ~12-hour House closed-door session on Dec 1 and a Senate Banking hearing on Dec 3, this is his third in 10 days."
+    },
+    {
+      "n": "02",
+      "title": "Tighter overseas AI compute controls",
+      "body": "Retains system ownership, tracks end users and adds monitoring — starting with the latest Vera Rubin AI servers."
+    },
+    {
+      "n": "03",
+      "title": "Megaspeed: no business with bad actors",
+      "body": "Huang says Nvidia won't do business with bad actors, addressing the chip-diversion case and oversight gaps."
+    },
+    {
+      "n": "04",
+      "title": "A 'serious personal mistake'",
+      "body": "Calls a past relationship with a former Megaspeed executive a serious personal mistake, admits a security lapse."
+    },
+    {
+      "n": "05",
+      "title": "Delayed Q3 10-Q flags control gaps",
+      "body": "The delayed filing, a day before the hearing, flags unresolved internal-control weaknesses; probe still ongoing."
+    }
+  ],
+  "as_of": "As of Dec 10, 2026 ET",
+  "caption": "$NVDA Third congressional grilling in 10 days 🔥\nNvidia to keep ownership, track end users and add monitoring — starting with Vera Rubin.\nA delayed Q3 10-Q also flagged internal-control gaps.\nIs regulatory pressure mounting?\nSee the chart here 👇",
+  "notes": "來源：華爾街見聞 2026-12-11 05:18（北京時間）關於黃仁勳／NVDA 的新聞，卡面全英文。時間處理（OPM ET 規則）：文中 Dec 1（眾議院兩委員會約12小時閉門問詢）、Dec 3（參議院銀行委員會公開聽證）為美國事件日期、本身即 ET；文章發布時間北京 12/11 05:18 換算為 ET 12/10 16:18（冬令時 ET+13h），故 as_of 寫 Dec 10, 2026 ET，不照抄北京時間。5 個要點逐項英譯，保留精確數字（10 days、~12-hour、Dec 1/3、Q3 10-Q、Vera Rubin）。未上卡股價行情——截圖中報價為富途頁面關聯標的展示、非新聞核心，故不添加。"
+}
