@@ -1,0 +1,26 @@
+{
+  "stem": "dario-amodei-timeline-20261213",
+  "eyebrow": "TIME PERSON OF THE YEAR  ·  CAREER TIMELINE",
+  "headline": "Dario Amodei",
+  "subhead": "From a 'strange resume' to the top of AI",
+  "panel_title": "BAIDU  →  OPENAI  →  ANTHROPIC",
+  "legend": [
+    { "label": "Baidu", "color": "#F1541E", "cat": "baidu" },
+    { "label": "OpenAI", "color": "#00A98C", "cat": "openai" },
+    { "label": "Anthropic", "color": "#FFB01C", "cat": "anthropic" }
+  ],
+  "rows": [
+    { "date": "2014", "cat": "baidu", "event": "The 'strange resume'", "note": "Nearly rejected — no relevant experience, a physics → biophysics → AI path." },
+    { "date": "2014", "cat": "baidu", "event": "One question got him hired", "note": "\"Is anyone at Baidu thinking past AGI?\" — the question that got him in." },
+    { "date": "2014–15", "cat": "baidu", "event": "Scaling laws, in a notebook", "note": "Plotted error rate vs. scale: steady gains as data and compute grew." },
+    { "date": "2015", "cat": "baidu", "event": "The first-author fight", "note": "Insisted on first author on a 34-author paper; colleagues were angered." },
+    { "date": "2015", "cat": "baidu", "event": "Split with Andrew Ng", "note": "Ng wanted products; he wanted basic research. An email announced his exit." },
+    { "date": "SUMMER 2015", "cat": "openai", "event": "The Rosewood dinner", "note": "At the dinner that seeded OpenAI, he met Altman and Musk." },
+    { "date": "2016–20", "cat": "openai", "event": "GPT-2, GPT-3 — and doubt", "note": "Led the safety team and pushed scaling laws; distrust of power grew." },
+    { "date": "2021", "cat": "anthropic", "event": "Out with six cofounders", "note": "Founded Anthropic — from Greek 'anthropos,' meaning human." },
+    { "date": "2026", "cat": "anthropic", "event": "TIME Person of the Year", "note": "\"If we don't do it, others will — and just as fast.\"" }
+  ],
+  "as_of": "As of Dec 12, 2026",
+  "caption": "$ANT Dario Amodei: rejected resume → TIME Person of the Year 🔥\nBaidu: sketched scaling laws, fought for first author on a 34-author paper.\n2021: left OpenAI with six, founded Anthropic.\nWould AI look different if Baidu had kept him? See the timeline 👇",
+  "notes": "OPM rebuild of a Wallstreet CN article (published Dec 12, 2026) on TIME Person of the Year Dario Amodei. Source is a narrative profile, not market data, so the card uses the existing career-timeline format (cf. anthropic-timeline-20261121). Nine milestones covering the Baidu years (rejected resume, hiring question, early scaling laws, 34-author first-author dispute, split with Andrew Ng), the OpenAI years (Rosewood dinner, GPT-2/GPT-3), and Anthropic (2021 exit with six cofounders, 2026 TIME Person of the Year). All Chinese translated to English; $B convention not applicable (no monetary figures retained). Deliberately omitted the article's pre-IPO valuation figure ('several trillion dollars') as an unverified mistranslation — OPM rule requires financial data be verified before use. Omitted the embedded Futu stock quotes and the TIME cover portrait (not part of the career-timeline format). OPM rules applied: 1080×1350, English only, M=60, eyebrow top-aligned with OPM wordmark, explicit MiSans font files, no diagonal watermark, OPM wordmark top right, unified footer, generous spacing, no horizontal rules between rows, category-coded rail dots (orange=Baidu, teal=OpenAI, gold=Anthropic)."
+}
