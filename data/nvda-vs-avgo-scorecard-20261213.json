@@ -1,0 +1,32 @@
+{
+  "stem": "nvda-vs-avgo-scorecard-20261213",
+  "meta": "TTM financials through Q3 FY27 (NVDA) / Q4 FY26 (AVGO) · Market data as of Dec 11, 2026",
+  "eyebrow": "FINANCIAL SCORECARD  ·  NVDA vs AVGO",
+  "title": "NVIDIA vs Broadcom",
+  "columns": [
+    {
+      "tk": "NVDA",
+      "name": "NVIDIA Corp.",
+      "tone": "nvda",
+      "focus": "Q3 FY27 CAPEX $4.4B · FCF +$43.8B"
+    },
+    {
+      "tk": "AVGO",
+      "name": "Broadcom Inc.",
+      "tone": "avgo",
+      "focus": "Q4 FY26 CAPEX $0.9B · FCF +$13.3B"
+    }
+  ],
+  "rows": [
+    { "label": "TTM REVENUE", "left": "$361.8B", "right": "$106.5B" },
+    { "label": "NET INCOME", "left": "$226.3B", "right": "$45.5B" },
+    { "label": "GROSS MARGIN", "left": "74.8%", "right": "67.7%" },
+    { "label": "OP MARGIN", "left": "66.9%", "right": "54.8%" },
+    { "label": "LATEST CAPEX", "left": "$4.4B", "right": "$0.9B" },
+    { "label": "TTM FCF", "left": "+$148.7B", "right": "+$45.3B" },
+    { "label": "P/E (TTM)", "left": "13.7×", "right": "37.7×" },
+    { "label": "MARKET CAP", "left": "$3.1T", "right": "$1.7T" }
+  ],
+  "caption": "$NVDA vs $AVGO: two AI winners, very different prices 🔥\nNVDA: $361.8B TTM revenue, 74.8% gross margin — but a 13.7× P/E\nAVGO: $45.5B net income, 54.8% op margin, 37.7× P/E\nBoth printing cash: $148.7B vs $45.3B TTM FCF. Which would you rather own? $NVDA $AVGO\nSee the chart here 👇",
+  "notes": "Scorecard layout cloned from build_amzn_vs_aapl_scorecard.js (user ref image). Data verified 2026-12-13 via westock finance/quote +产线 earnings-nvda.json (Q3 FY27) / earnings-avgo.json (Q4 FY26). TTM = sum of latest 4 reported quarters. NVDA (Q3 FY27, ended Oct 25 2026): revenue 57,006+68,127+81,615+96,221+115,844 → TTM last4 = 68,127+81,615+96,221+115,844 = 361,807 = $361.8B; GAAP net income TTM last4 = 42,960+58,321+59,688+65,287 = 226,256 = $226.3B; gross margin latest Q GAAP 74.8%; op margin latest Q GAAP 77,520/115,844 = 66.9%; capex latest Q $4,422M = $4.4B; FCF TTM last4 = 34,904+48,587+21,400+43,832 = 148,723 = $148.7B. AVGO (Q4 FY26, ended Nov 1 2026): revenue TTM last4 = 19,311+22,187+29,591+35,442 = 106,531 = $106.5B; GAAP net income TTM last4 = 7,349+9,310+13,088+15,719 = 45,466 = $45.5B; gross margin latest Q ~67.7% (official press release; westock quarter 66.3%); op margin latest Q GAAP 54.8%; capex latest Q $945M = $0.9B; FCF TTM last4 = 8,010+10,262+13,665+13,344 = 45,281 = $45.3B. Valuation (westock quote as of 2026-12-11 close): NVDA P/E 13.7x, mkt cap $3,060.7B → $3.1T; AVGO P/E 37.68x → 37.7x, mkt cap $1,674.6B → $1.7T. NVDA P/E cross-check: price $127.53 / TTM EPS (2.6994+2.4578+2.3911+1.7584=9.31) = 13.7x OK. Logo: brand-color circular/square badges from data/logos.json, placed on light panels. Left tone NVDA green (#76B900→deep #3E6B00), right tone AVGO red (#CC0000→deep #A30C1F). Card English only, $B convention, no source line in footer per OPM rule. No posting requested; draft for user confirmation."
+}
