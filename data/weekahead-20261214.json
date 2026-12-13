@@ -1,0 +1,88 @@
+{
+  "stem": "week-ahead-20261214",
+  "eyebrow": "DEC 14 – DEC 18, 2026",
+  "headline": ["Week Ahead"],
+  "subtitle": "All times ET · day bands follow ET date",
+  "days": [
+    {
+      "day": "MON",
+      "date": "DEC 14",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "20:30", "text": "China Nov 70-city home prices" },
+          { "time": "21:00", "text": "China Nov industrial output, retail sales & FAI" },
+          { "time": "", "text": "Canada Nov CPI" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "", "text": "G20 Leaders' Summit · Miami (Dec 14–15)" },
+          { "time": "08:00", "text": "White House hearing on Fed Gov. Cook" },
+          { "time": "", "text": "OPEC Monthly Oil Market Report" },
+          { "time": "17:00", "text": "Oracle Q2 FY27 earnings call" },
+          { "time": "", "text": "Anthropic IPO quiet period ends" }
+        ]}
+      ]
+    },
+    {
+      "day": "TUE",
+      "date": "DEC 15",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "08:30", "text": "US Nov PPI" },
+          { "time": "08:30", "text": "US Dec NY Fed Manufacturing Index" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "13:15", "text": "NY Fed Pres. Williams speaks" },
+          { "time": "", "text": "AI innovation conference · Beijing (Hygon DCU-4G)" },
+          { "time": "21:00", "text": "Volcano Engine FORCE · Doubao model" }
+        ]}
+      ]
+    },
+    {
+      "day": "WED",
+      "date": "DEC 16",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "02:00", "text": "UK Nov CPI" },
+          { "time": "08:30", "text": "US Nov Retail Sales" },
+          { "time": "09:45", "text": "US Dec S&P Global Mfg & Services PMI (prelim)" }
+        ]}
+      ]
+    },
+    {
+      "day": "THU",
+      "date": "DEC 17",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "05:00", "text": "Eurozone Nov CPI (final)" },
+          { "time": "08:30", "text": "US initial jobless claims (wk to Dec 12)" },
+          { "time": "08:30", "text": "US Nov housing starts & building permits" },
+          { "time": "08:30", "text": "Dec Philly Fed Manufacturing Index" },
+          { "time": "18:30", "text": "Japan Nov CPI" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "07:00", "text": "BoE Interest Rate Decision & minutes" },
+          { "time": "08:15", "text": "ECB Interest Rate Decision" },
+          { "time": "08:45", "text": "ECB Pres. Lagarde press conference" },
+          { "time": "10:00", "text": "Commerce Sec. Lutnick on Nvidia chip exports · Senate" },
+          { "time": "16:30", "text": "Micron Q1 FY27 earnings call" }
+        ]}
+      ]
+    },
+    {
+      "day": "FRI",
+      "date": "DEC 18",
+      "groups": [
+        { "kind": "DATA", "items": [
+          { "time": "10:00", "text": "US Dec UMich Sentiment (final) & 1-yr inflation expectations" }
+        ]},
+        { "kind": "EVENTS", "items": [
+          { "time": "01:30", "text": "BoJ Rate Decision & Gov. Ueda press conference" },
+          { "time": "", "text": "Quad witching (year's last) · Nasdaq-100 rebalance" },
+          { "time": "", "text": "Anthropic, GM, HLT join Nasdaq-100 · Dec 21" },
+          { "time": "", "text": "US Senate recess · MATCH chip bill watch" }
+        ]}
+      ]
+    }
+  ],
+  "caption": "$SPY Three central banks in two days 🔥\nBoE + ECB Thursday, BoJ Friday. US PPI Tue, retail sales Wed.\nOracle & Micron earnings test the AI trade; quad witching closes it out.\nWhich print moves markets most?"
+}
