@@ -1,0 +1,32 @@
+{
+  "kicker": "FINANCIAL SCORECARD · AAPL vs GOOGL",
+  "title": "Apple vs Google",
+  "meta": "TTM financials through Sep 2026 · Market data as of early Dec 2026",
+  "note": "GOOGL TTM net income includes a one-time $98B unrealized gain on equity securities (Q2 '26); its trailing P/E is distorted.",
+  "left": {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "color": "#1D1D1F",
+    "cardBg": "#F5F5F7"
+  },
+  "right": {
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "color": "#1A73E8",
+    "cardBg": "#EAF1FE"
+  },
+  "rows": [
+    { "label": "TTM REVENUE", "left": "$478.8B", "right": "$471.1B" },
+    { "label": "NET INCOME", "left": "$132.2B", "right": "$235.7B" },
+    { "label": "GROSS MARGIN", "left": "48.8%", "right": "60.9%" },
+    { "label": "OP MARGIN", "left": "33.0%", "right": "33.3%" },
+    { "label": "LATEST CAPEX", "left": "$2.5B", "right": "$51.4B" },
+    { "label": "TTM FCF", "left": "+$136.1B", "right": "+$19.7B" },
+    { "label": "P/E (TTM)", "left": "39.4×", "right": "14.2×" },
+    { "label": "MARKET CAP", "left": "$5.1T", "right": "$3.3T" }
+  ],
+  "focus": {
+    "left": "Q4 CAPEX $2.5B · FCF +$136.1B",
+    "right": "Q3 CAPEX $51.4B · FCF +$19.7B"
+  }
+}
