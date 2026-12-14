@@ -97,6 +97,7 @@ POST_OF = {
     'memory-stocks': 'memory-report',
 }
 POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
+             'financial-scorecard-aapl-googl': 'Apple vs Google',
              'nvda-watch': 'Nvidia Under Watch',
              'nasdaq-deepv': 'Nasdaq Deepv',
              'nvda-huang-bounce': 'Nvda Huang Bounce',
