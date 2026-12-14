@@ -1,0 +1,32 @@
+{
+  "stem": "nasdaq100-reconst-20261214",
+  "as_of": "Results announced Dec 11, 2026",
+  "eyebrow": "2026 ANNUAL RECONSTITUTION",
+  "headline": [
+    "NASDAQ 100",
+    "ANNUAL RESET"
+  ],
+  "release": "EFFECTIVE DEC 21 (MON) · BEFORE THE OPEN ET",
+  "hero": {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "value": "$12.7B",
+    "value_label": "EST. PASSIVE BUYING",
+    "note": "JPMORGAN ESTIMATE"
+  },
+  "added": [
+    { "ticker": "ANT", "name": "Anthropic" },
+    { "ticker": "GM", "name": "General Motors" },
+    { "ticker": "HLT", "name": "Hilton Worldwide" },
+    { "ticker": "KMB", "name": "Kimberly-Clark" },
+    { "ticker": "MDLN", "name": "Medline" }
+  ],
+  "removed": [
+    { "ticker": "ALNY", "name": "Alnylam Pharma" },
+    { "ticker": "CRWV", "name": "CoreWeave" },
+    { "ticker": "DXCM", "name": "DexCom" },
+    { "ticker": "MCHP", "name": "Microchip Tech" },
+    { "ticker": "ODFL", "name": "Old Dominion" }
+  ],
+  "caption": "$ANT joins the Nasdaq 100 before the Dec 21 open (ET) 🔥\n5 in: $ANT $GM $HLT $KMB $MDLN. 5 out: $CRWV $ALNY $DXCM $MCHP $ODFL.\nJPMorgan sees ~$12.7B of passive buying into $ANT.\nWhich addition looks strongest to you?\nSee the chart here 👇"
+}
