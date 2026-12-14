@@ -1,0 +1,21 @@
+{
+  "stem": "year2026-review-20261214",
+  "eyebrow": "2026 YEAR IN REVIEW",
+  "title": ["WITNESS HISTORY!", "WHAT SHOOK THE MARKETS?"],
+  "chartLabel": "S&P 500 INDEX",
+  "as_of": "Chart: S&P 500, Jan–Dec 2026  ·  Event dates as reported",
+  "events": [
+    { "date": "JAN 29", "portrait": null, "badge": ["GOLD"], "text": "Gold hits a $5,600 record — safe-haven assets on a rollercoaster", "anchor": "2026-01-29" },
+    { "date": "FEB 28", "portrait": "trump", "text": "US & Israel strike Iran; oil shock hits the global supply chain", "anchor": "2026-02-27" },
+    { "date": "MAY 22", "portrait": "warsh", "text": "Warsh takes over the Fed — the 'Powell era' comes to an end", "anchor": "2026-05-22" },
+    { "date": "JUN 12", "portrait": "musk", "text": "SpaceX IPO — Musk's net worth briefly tops $1T", "anchor": "2026-06-12" },
+    { "date": "SEP 17 – OCT 08", "portrait": null, "badge": ["RATE", "HIKE"], "text": "Fed restarts rate hikes after 3 years; long-bond yields hit a 24-year high", "anchor": "2026-10-08" },
+    { "date": "NOV 04", "portrait": null, "badge": ["MID", "TERMS"], "text": "Democrats sweep the midterms — AI regulation fears escalate", "anchor": "2026-11-04" },
+    { "date": "NOV 09 – NOV 24", "portrait": "huang", "text": "Huang resigns, then returns at light speed — Nvidia roiled", "anchor": "2026-11-09" },
+    { "date": "NOV 19", "portrait": "dario", "text": "Anthropic: first big-model stock, largest IPO ever", "anchor": "2026-11-19" },
+    { "date": "DEC 02", "portrait": "buffett", "text": "'Oracle of Omaha' exits — Buffett dies at 96", "anchor": "2026-12-02" },
+    { "date": "DEC 05", "portrait": null, "badge": ["BIT", "COIN"], "text": "AI hits crypto security — Bitcoin falls below $41K", "anchor": "2026-12-04" }
+  ],
+  "caption": "$SPY 2026 was anything but boring 🔥\nGold $5,600. SpaceX + Anthropic IPOs. Warsh at the Fed. Buffett gone at 96.\nThe S&P 500 rode a $6,300–$7,800 rollercoaster.\nWhich event moved markets most? See the chart 👇",
+  "notes": "OPM rebuild of a Futu (富途牛牛) 2026 year-in-review infographic supplied by A-Ze (2026-12-14). All Chinese translated to English; timezone footnote (Beijing time) deliberately omitted — dates are event calendar dates with no clock time, so no ET conversion applies; no Chinese on card. Six portraits fetched from Wikipedia/Wikimedia Commons, matted to transparent background, then cropped to head-and-shoulders-centered squares (assets/year2026/matted/square/) so faces stay centered inside the round badges. Trump matte done locally (service content filter blocked political figure) via flood-fill on the dark-gradient official portrait. Events numbered 1-10; the same numbered dot appears both on the S&P 500 chart and on each event card for one-to-one matching. Four events with no portrait use same-size round badges with English keyword labels (GOLD / RATE HIKE / MIDTERMS / BITCOIN). S&P 500 daily closes are real Yahoo ^GSPC data (Jan 2 – Dec 11, 2026) in data/sp500-2026-daily.json; chart line and marker dots derived from that data, never hand-edited. OPM rules: 1080x1350, M=60, English only, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, explicit MiSans font files, unified footer, large text, generous spacing, no added modules."
+}
