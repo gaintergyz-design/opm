@@ -1,0 +1,37 @@
+{
+  "stem": "asset-return-ranking-20261215",
+  "eyebrow": "2026 YEAR IN REVIEW",
+  "title": [
+    "2026 ASSET RETURN RANKINGS",
+    "OIL SURGES 36% TO TOP",
+    "JAPAN & KOREA BEAT GLOBAL STOCKS,",
+    "BITCOIN & SILVER LEAD LOSSES"
+  ],
+  "as_of": "Returns Jan 1 – Dec 12, 2026",
+  "gainers": {
+    "main": [
+      { "label": "ICE BRENT CRUDE", "value": "36.00%", "size": "xl" },
+      { "label": "KOSPI", "value": "20.17%", "size": "lg" },
+      { "label": "NIKKEI 225", "value": "14.35%", "size": "lg" },
+      { "label": "US DOLLAR INDEX", "value": "7.34%", "size": "md" },
+      { "label": "S&P 500", "value": "3.22%", "size": "md" }
+    ],
+    "strip": [
+      { "label": "DOW JONES", "value": "1.92%" },
+      { "label": "NASDAQ", "value": "1.49%" },
+      { "label": "FTSE STI", "value": "0.75%" }
+    ]
+  },
+  "losers": [
+    { "label": "BITCOIN", "value": "-46.86%", "size": "xl" },
+    { "label": "COMEX SILVER", "value": "-37.84%", "size": "xl" },
+    { "label": "HANG SENG TECH", "value": "-35.46%", "size": "lg" },
+    { "label": "FTSE CHINA A50", "value": "-16.66%", "size": "lg" },
+    { "label": "COMEX GOLD", "value": "-13.54%", "size": "md" },
+    { "label": "HANG SENG INDEX", "value": "-13.28%", "size": "md" },
+    { "label": "US 10Y FUTURES", "value": "-5.02%", "size": "sm" },
+    { "label": "COMEX COPPER", "value": "-3.41%", "size": "sm" }
+  ],
+  "caption": "$BZ 2026 asset scoreboard \ud83d\udd25\nBrent +36% topped everything. KOSPI +20% and Nikkei +14% beat the S&P 500's +3.2%.\n$BTC -47% and COMEX silver -38% led the losers.\nWhich asset wins 2027? See the board \ud83d\udc47",
+  "notes": "OPM rebuild of a Futu (富途牛牛) 2026 asset-return ranking infographic supplied by A-Ze (2026-12-15). All Chinese translated to English; no Chinese on card. No clock times anywhere in the source, so no ET conversion applies. Return period Jan 1 - Dec 12, 2026 shown as meta line only (no Source line per disclaimer lib). Mosaic recreates only cells present in the reference: 5 large gain cells + 3 thin gain strip cells (Dow / Nasdaq / FTSE Straits Times) + 8 loss cells, including the two tiny -5.02% / -3.41% cells whose labels sat below the grid in the source (shortened to fit inside: US 10Y FUTURES / COMEX COPPER). No added modules, no QR code, no Futu logo. OPM rules: 1080x1350, M=60, English only, no diagonal watermark, OPM wordmark top-right at y=42, eyebrow top-aligned, explicit MiSans font files, unified footer, large text, generous spacing, white gutters between colored tiles."
+}
