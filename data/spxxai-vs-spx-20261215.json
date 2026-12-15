@@ -1,0 +1,24 @@
+{
+  "stem": "spxxai-vs-spx-20261215",
+  "eyebrow": "MARKET STRUCTURE",
+  "headline": [
+    "SPXXAI vs S&P 500",
+    "Cumulative Return Since Oct 2026 (%)"
+  ],
+  "legend": [
+    { "label": "S&P 500 Ex-AI Index (SPXXAI)", "color": "#3364F0" },
+    { "label": "S&P 500 Index (SPX)", "color": "#DE7400" }
+  ],
+  "y_ticks": [12, 10, 8, 6, 4, 2, 0, -2, -4, -6, -8, -10, -12],
+  "x_labels": ["10/04", "10/11", "10/18", "10/25", "11/01", "11/08", "11/15", "11/22", "11/29", "12/06", "12/13", "12/20", "12/27"],
+  "annot": [
+    { "series": "spxxai", "f": 0.470, "v": 10.49, "lf": 0.470, "lv": 11.4, "label": "High (+10.49%)", "elbow": "v" },
+    { "series": "spxxai", "f": 1.000, "v": 3.68, "lf": 0.888, "lv": 1.5, "label": "Latest (+3.68%)", "elbow": "hv" },
+    { "series": "spx", "f": 0.087, "v": 1.99, "lf": 0.087, "lv": 6.5, "label": "High (+1.99%)", "elbow": "v" },
+    { "series": "spx", "f": 0.681, "v": -9.86, "lf": 0.615, "lv": -11.5, "label": "Low (-9.86%)", "elbow": "vh" },
+    { "series": "spx", "f": 1.000, "v": -8.89, "lf": 0.865, "lv": -11.5, "label": "Latest (-8.89%)", "elbow": "hv" }
+  ],
+  "as_of": "Data as of Dec 14, 2026 · Base: Oct 1, 2026 close = 0%",
+  "series_file": "spxxai-vs-spx-series.json",
+  "caption": "$SPY AI is the only thing dragging this market 🔥\nSince Oct 1: ex-AI S&P +3.68%, the real S&P -8.89%.\nEx-AI peaked at +10.49% while the S&P bottomed at -9.86%.\nIs this just rotation, not a growth panic?\nSee the chart here 👇"
+}
