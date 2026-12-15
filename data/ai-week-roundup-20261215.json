@@ -1,0 +1,116 @@
+{
+  "stem": "ai-week-roundup-20261215",
+  "as_of": "Week of Dec 8–15, 2026  ·  ET",
+  "eyebrow": "THE AI WEEK  ·  DEC 8–15, 2026",
+  "headline": "Big Tech's AI blitz",
+  "items": [
+    {
+      "company": "OpenAI",
+      "logo": "openai",
+      "color": "#0E9F7E",
+      "product": "Skydive",
+      "tag": "AGENT",
+      "desc": [
+        "Voice-control your PC at 17–26× speed;",
+        "a 11-min task now takes ~2 min"
+      ]
+    },
+    {
+      "company": "Google",
+      "logo": "google",
+      "color": "#2E7CF6",
+      "product": "Gemini Agent",
+      "tag": "AGENT",
+      "desc": [
+        "Personal agent that calls, shops & books;",
+        "free in US / CA / AU / KR"
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "logo": "openai",
+      "color": "#0E9F7E",
+      "product": "GPT-6.3 Astra",
+      "tag": "MODEL",
+      "desc": [
+        "Flagship model with native audio + video;",
+        "can work autonomously 24h+"
+      ]
+    },
+    {
+      "company": "Apple",
+      "logo": "apple",
+      "color": "#3C4757",
+      "product": "Apple Intelligence",
+      "tag": "SOFTWARE",
+      "desc": [
+        "China launch via Siri;",
+        "iPhone / iPad / Mac now run Alibaba's Qwen"
+      ]
+    },
+    {
+      "company": "Google",
+      "logo": "google",
+      "color": "#2E7CF6",
+      "product": "Gemini Glasses",
+      "tag": "DEVICE",
+      "desc": [
+        "Screenless AI glasses from $395;",
+        "70+ languages, 9-hour battery"
+      ]
+    },
+    {
+      "company": "Anthropic",
+      "logo": "anthropic",
+      "color": "#C96A48",
+      "product": "Claude Duet",
+      "tag": "AGENT",
+      "desc": [
+        "Proactive work agent goes fully GA;",
+        "150+ countries, on Opus 5.5"
+      ]
+    },
+    {
+      "company": "Midjourney",
+      "logo": "midjourney",
+      "color": "#2B3245",
+      "product": "V9",
+      "tag": "MODEL",
+      "desc": [
+        "New image model: 4K upscaler,",
+        "Thinking mode, live prompt preview"
+      ]
+    },
+    {
+      "company": "DeepSeek",
+      "logo": "deepseek",
+      "color": "#4D6BFE",
+      "product": "V4.1 Flash",
+      "tag": "MODEL",
+      "desc": [
+        "Co-trained on Nvidia +",
+        "Ascend 950DT chips"
+      ]
+    }
+  ],
+  "caption": "10 AI launches in 7 days 🔥\nGoogle's Gemini agent calls, shops & books.\nOpenAI's Skydive drives your PC by voice at 26× speed.\nApple Intelligence hits China via Qwen.\nWhich one actually changes your workflow? $GOOGL $AAPL\nSee the chart here 👇",
+  "notes": "Roundup card, no reference image. Facts verified via WebSearch 2026-12-15. v2 per Aze 6-point feedback: removed Xiaomi & Alibaba (8 items), real company logos (no letter badges), logo/name aligned, larger small text, single-line headline no subtitle, full-height even spacing. Logos from Wikimedia/Simple Icons/gilbarbara, normalized to assets/ai-week-logos/badges/ (transparent, alpha-bbox centered). $口径: prices in USD. Dates are calendar week Dec 8–15 ET; no event clock time. Caption keeps '10 launches' as weekly hook while card shows top 8. v4: tag pill color now keyed by category (TAG_COLORS) not per-company, so same tag shares one color; company color still drives left bar + product name.",
+  "tag_colors": {
+    "AGENT": {
+      "color": "#2E7CF6",
+      "soft": "#EAF2FF"
+    },
+    "MODEL": {
+      "color": "#00A98C",
+      "soft": "#E7F6F1"
+    },
+    "DEVICE": {
+      "color": "#F1541E",
+      "soft": "#FEEDE7"
+    },
+    "SOFTWARE": {
+      "color": "#7A5AF8",
+      "soft": "#F0EBFF"
+    }
+  }
+}
