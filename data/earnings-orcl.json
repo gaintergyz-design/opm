@@ -1,0 +1,75 @@
+{
+  "ticker": "ORCL",
+  "company": "Oracle",
+  "quarter": "Q2 FY2027",
+  "period_end": "Nov 30, 2026",
+  "reported": "Dec 14, 2026 · after close ET",
+  "brand": {
+    "deep": "#9F241B",
+    "primary": "#C74634",
+    "mid": "#E05A45",
+    "teal": "#718096",
+    "pos": "#028948"
+  },
+  "strip": "IaaS $10.0B +146% · RPO $638B · New cloud contracts $42B · FCF −$24.4B",
+  "kpi": {
+    "revenue": {
+      "label": "Revenue (US$)",
+      "actual": 22089,
+      "actual_disp": "$22.1B",
+      "est_disp": "$21.3B",
+      "surprise": 3.6,
+      "prior": 16058,
+      "prior_txt": "2Q26",
+      "cur_txt": "2Q27",
+      "yoy": 38
+    },
+    "eps": {
+      "label": "EPS (non-GAAP)",
+      "actual": 2.04,
+      "actual_disp": "$2.04",
+      "est_disp": "$1.89",
+      "surprise": 7.9,
+      "prior": 2.26,
+      "prior_txt": "2Q26",
+      "cur_txt": "2Q27",
+      "yoy": 33,
+      "yoy_disp": "+33% ex-gain"
+    }
+  },
+  "layout": {
+    "margin": 60,
+    "marginMax": 50,
+    "marginStep": 10
+  },
+  "quarters": ["2Q26", "3Q26", "4Q26", "1Q27", "2Q27"],
+  "margin_title": "Operating margin",
+  "op_margin": [29.5, 31.8, 32.0, 34.8, 33.6],
+  "ocf": [2066, 7151, 14620, 23103, 6400],
+  "ocf_fmt": {
+    "unit": "US$B",
+    "div": 1000,
+    "dec": 1,
+    "step": 4
+  },
+  "mix_title": "Q2 revenue mix",
+  "mix_center": "Cloud",
+  "mix_colors": ["#C74634", "#E05A45", "#F2A297", "#98A2B3"],
+  "mix": [
+    { "name": "Cloud", "pct": 65, "value": "$14.3B" },
+    { "name": "Software", "pct": 26, "value": "$5.6B" },
+    { "name": "Services", "pct": 6, "value": "$1.4B" },
+    { "name": "Hardware", "pct": 3, "value": "$0.7B" }
+  ],
+  "outlook": {
+    "title": "Q3 FY27 guide · above Street",
+    "items": [
+      { "k": "Revenue", "v": "~$23.7B", "note": "+36–40% Y/Y · Street ~$23.4B" },
+      { "k": "Non-GAAP EPS", "v": "$2.03–2.11", "note": "Street ~$2.03" },
+      { "k": "Cloud revenue", "v": "+75–81%", "note": "Y/Y in USD" },
+      { "k": "FY27 capex", "v": "$90–95B", "note": "reaffirmed" },
+      { "k": "2H FY27 FCF", "v": "~−$5B", "note": "vs −$24.4B in Q2" }
+    ]
+  },
+  "notes": "口径：Oracle Q2 FY2027 官方新闻稿／8-K（SEC EX-99.1，2026-12-14 美东盘后；财季截至 2026-11-30）。营收 $22,089M（+38% Y/Y），高于 LSEG 共识约 $21.32B（+3.6%）；GAAP 净利 $4,958M（−19%）、GAAP 摊薄 EPS $1.58（上年同期 $2.10）；non-GAAP 摊薄 EPS $2.04，高于共识 $1.89（+7.9%）。上年同期 non-GAAP EPS $2.26 含 Ampere 出售 $2.7B 税前收益，剔除后本季 +33%。业务：Cloud $14,328M（+80%），其中 IaaS 约 $10.0B（+146%）、SaaS $4.3B（+10%）；Software $5,637M（−4%）、Hardware $723M（−7%）、Services $1,401M（−2%）。GAAP 营业利润 $7,430M（+57%），营业利润率 33.6%；non-GAAP 营业利润 $9,272M（+39%），利润率约 42%。OCF $6.4B（+210%），capex 提前导致 FCF −$24.4B；FY27 capex 指引 $90–95B、净现金 capex 约 $70B，2H FY27 FCF 约 −$5B。RPO $638B（+115B Y/Y），本季新增云基础设施合同 $42B。五季 GAAP 营业利润率由 SEC companyfacts／官方季度报表计算：2Q26 29.5%、3Q26 31.8%、4Q26 32.0%、1Q27 34.8%、2Q27 33.6%。五季 OCF：2Q26 $2.066B、3Q26 $7.151B、4Q26 $14.620B、1Q27 $23.103B、2Q27 官方约 $6.4B。Q3 FY27 指引：营收 +36–40% USD（中值约 $23.7B，Street 约 $23.35B）、non-GAAP EPS $2.03–2.11、云收入 +75–81% USD。"
+}
