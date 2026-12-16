@@ -63,7 +63,9 @@ PRUNE_DAYS = arg('--prune', 0)   # >0 時，docs/img 超過 N 天的圖直接刪
 # 暫時不收進畫廊，避免半成品被推上公開頁。
 _ex = sys.argv[1:]
 # 回覆卡不進公開畫廊（它在 out/ 但頁面上從未收錄，增量模式不能把它當新卡）
-EXCLUDE = {'reply-waiting'}
+EXCLUDE = {'reply-waiting',
+           # 2026-12-16：Anthropic 目標價整圖已被拆成 1of2/2of2 兩張（同一篇帖子），舊整圖不再單獨成帖
+           'anthropic-targets'}
 if '--exclude' in _ex:
     EXCLUDE |= set(_ex[_ex.index('--exclude') + 1].split(','))
 # 補一張日期偏舊的卡時，增量模式會當成孤立圖略過；用 --include <name>.png 強制收錄
@@ -95,6 +97,9 @@ POST_OF = {
     'memory-cycle': 'memory-report',
     'memory-cashflow': 'memory-report',
     'memory-stocks': 'memory-report',
+    # 2026-12-16：Anthropic 20 家大行目標價拆成兩張圖 → 同一篇帖子（2 圖 + 4 段 thread 一起）
+    'anthropic-targets-1of2': 'anthropic-targets-split',
+    'anthropic-targets-2of2': 'anthropic-targets-split',
 }
 POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'financial-scorecard-aapl-googl': 'Apple vs Google',
@@ -137,6 +142,7 @@ POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'who-owns-msft': 'Who Owns Microsoft?',
              'etf-omah': 'OMAH ETF · Top 10 Holdings',
              'anthropic-s1': 'Anthropic S-1 · 6 cards',
+             'anthropic-targets-split': 'Anthropic Quiet Period Ends · 20 Bank Price Targets',
              'ai-labs-scorecard': 'OpenAI vs Anthropic · Scorecard',
              'top10-cap': 'The 10 Most Valuable Companies',
              'cpi': 'US CPI Preview',
