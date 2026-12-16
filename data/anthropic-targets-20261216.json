@@ -1,0 +1,40 @@
+{
+  "stem": "anthropic-targets-20261216",
+  "eyebrow": "20 BANKS  ·  INITIATING COVERAGE",
+  "headline": [
+    "Anthropic quiet period ends",
+    "Price targets up to $185"
+  ],
+  "cols": ["BANK", "PRICE TARGET (USD)", "POTENTIAL UPSIDE"],
+  "base_price": 121.64,
+  "banks": [
+    { "firm": "Citi",               "badge": "citi",             "target": 185, "upside": 52.1 },
+    { "firm": "Morgan Stanley",      "badge": "morgan_stanley",    "target": 175, "upside": 43.9 },
+    { "firm": "JPMorgan",            "badge": "jpmorgan",          "target": 175, "upside": 43.9 },
+    { "firm": "TD Cowen",            "badge": "td_cowen",          "target": 175, "upside": 43.9 },
+    { "firm": "Deutsche Bank",       "badge": "deutsche_bank",     "target": 170, "upside": 39.8 },
+    { "firm": "Jefferies",           "badge": "jefferies",         "target": 165, "upside": 35.6 },
+    { "firm": "Goldman Sachs",       "badge": "goldman_sachs",     "target": 164, "upside": 34.8 },
+    { "firm": "UBS",                 "badge": "ubs",               "target": 160, "upside": 31.5 },
+    { "firm": "Cantor Fitzgerald",   "badge": "cantor",            "target": 160, "upside": 31.5 },
+    { "firm": "BTIG",                "badge": "btig",              "target": 155, "upside": 27.4 },
+    { "firm": "RBC Capital Markets", "badge": "rbc",               "target": 154, "upside": 26.6 },
+    { "firm": "Wells Fargo",         "badge": "wells_fargo",       "target": 150, "upside": 23.3 },
+    { "firm": "StoneX",              "badge": "stonex",            "target": 150, "upside": 23.3 },
+    { "firm": "BMO Capital Markets", "badge": "bmo",               "target": 150, "upside": 23.3 },
+    { "firm": "Bank of America",     "badge": "bofa",              "target": 148, "upside": 21.7 },
+    { "firm": "BNP Paribas",         "badge": "bnp_paribas",       "target": 148, "upside": 21.7 },
+    { "firm": "Barclays",            "badge": "barclays",          "target": 148, "upside": 21.7 },
+    { "firm": "Mizuho",              "badge": "mizuho",            "target": 145, "upside": 19.2 },
+    { "firm": "Scotiabank",          "badge": "scotiabank",        "target": 140, "upside": 15.1 },
+    { "firm": "Bernstein",           "badge": "bernstein",         "target": 140, "upside": 15.1 }
+  ],
+  "stats": [
+    { "big": "20",       "label": "BANKS INITIATED" },
+    { "big": "$157.85",  "label": "AVG PRICE TARGET" },
+    { "big": "+29.8%",   "label": "AVG POTENTIAL UPSIDE" }
+  ],
+  "as_of": "As of Dec 11, 2026 close (4:00 PM ET)  ·  ANT $121.64  ·  upside = target / close - 1",
+  "caption": "$ANT Quiet period ends — all 20 banks initiate coverage at once 🏦\nCiti tops at $185 (+52.1%), Bernstein low at $140 (+15.1%)\nAvg PT $157.85 = +29.8% vs $121.64 close (Dec 11)\nAll 20 above spot. What just happened? 🧵\n---\nWhy now: $ANT IPO'd Nov 19, 2026.\nThe post-IPO quiet period just lifted — analysts can finally publish.\n20 initiations in one shot = Street's first full read on the stock.\n---\nMy take: the spread is the story.\n$185 high vs $140 low = a 32% gap.\nBullish across the board, but no real consensus on how much.\n---\nWhat's next: first post-IPO earnings, AI revenue growth, and whether these PTs converge.\nWatch for revisions as more data lands.\n$140 or $185 — which end of the range wins? $ANT",
+  "notes": "重製自阿澤提供的富途牛牛中文參考圖（Anthropic 靜默期結束、20家大行首次覆蓋目標價）。數據逐行核對：20家目標價合計3157/20=平均157.85，與參考圖一致；基準價12月11日收市121.64美元，185→+52.1%、140→+15.1%、平均157.85/121.64-1=+29.8% 全部自洽。OPM 規則：全英文、M=60、無斜紋水印、眉題對齊右上 logo、明確載入 MiSans 字體、列間不畫線、公司標識一律真實 logo（禁用首字母），時間一律 ET。收市時間 4:00 PM ET 為美股常規收市。"
+}
