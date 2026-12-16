@@ -1,0 +1,41 @@
+{
+  "stem": "dip-debate-20261216",
+  "eyebrow": "THE GREAT DIP DEBATE",
+  "title": "BUY THE DIP?",
+  "subtitle": "Same selloff. Same Fed. Two opposite calls.",
+  "sides": [
+    {
+      "name": "Mike Wilson",
+      "firm": "Morgan Stanley",
+      "stance": "BUY",
+      "tone": "teal",
+      "logo": "morgan_stanley.png",
+      "points": [
+        { "label": "2027 EPS PRICED IN", "big": "-7%", "sub": "MS sees +14%, consensus +17%" },
+        { "label": "S&P FORWARD P/E", "big": "16.7x", "sub": "vs fair value 19.4-20.2x" },
+        { "label": "HF NET LEVERAGE", "big": "40%", "sub": "3rd percentile since 2010" },
+        { "label": "GASOLINE SINCE LATE SEP", "big": "-20%", "sub": "Brent $118 -> $85; disinflation" }
+      ]
+    },
+    {
+      "name": "Michael Hartnett",
+      "firm": "Bank of America",
+      "stance": "WAIT",
+      "tone": "orange",
+      "logo": "bofa.png",
+      "points": [
+        { "label": "RISK-OFF STREAK", "big": "9 wks", "sub": "9 straight weeks avoiding risk" },
+        { "label": "FUND CASH", "big": "3.5%", "sub": "buy signal needs above 4%" },
+        { "label": "EQUITY OVERWEIGHT", "big": "51%", "sub": "up from 41%; needs below 25%" },
+        { "label": "BUY SIGNALS MET", "big": "0 of 3", "sub": "hard-landing bets just 4%" }
+      ]
+    }
+  ],
+  "week": [
+    "ECB / BoE / BoJ hike Thu-Fri - 4 central banks in one month",
+    "Micron earnings Thu - record options expiry Fri, S&P near 6910",
+    "Key support 6910 - BTIG 'VIX Christmas ghost' targets 6600"
+  ],
+  "meta": "As of Dec 14, 2026 close",
+  "caption": "$SPY Buy the dip? Two of Wall Street's top strategists just said the exact opposite 🔥\nS&P closed -1.2% at 6985 Monday, back in correction.\nMorgan Stanley's Wilson: buy. BofA's Hartnett: wait.\nWhat just happened? 🧵\n---\nWhy the split:\nWilson says the Fed's hawkish peak is in. Market prices 2027 EPS at -7%, but MS sees +14%.\nHartnett says the panic isn't real yet: fund cash 3.5%, equity overweight 51%, 0 of 3 buy signals met.\n---\nMy take: the gap is the whole story.\nWilson's bull case needs earnings to hold. Hartnett's needs real capitulation.\nJust facts: 16.7x fwd P/E vs 19.4-20.2x fair value, HF leverage at the 3rd percentile since 2010.\n---\nWhat's next: ECB, BoE and BoJ all hike Thu-Fri. Micron earnings Thu. Record options expiry Fri, S&P near 6910.\nBTIG's 'VIX Christmas ghost' targets 6600. Wilson's last 3 buy calls? Each down 3-5%.\n$SPY - does 6910 hold?"
+}
