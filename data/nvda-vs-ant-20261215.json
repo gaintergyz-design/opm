@@ -1,0 +1,66 @@
+{
+ "stem": "nvda-vs-ant-ai-ends-20261215",
+ "eyebrow": "RELATIVE PERFORMANCE",
+ "headline": [
+  "Two Ends of the AI Scale?",
+  "NVIDIA vs ANT"
+ ],
+ "legend": [
+  {
+   "label": "NVDA - from Oct 1",
+   "color": "#76B900",
+   "logo": "NVDA.png",
+   "logoDir": "finance-compare"
+  },
+  {
+   "label": "ANT - from IPO Nov 19",
+   "color": "#D97757",
+   "logo": "anthropic.png",
+   "logoDir": "ai-week-logos/badges"
+  }
+ ],
+ "y_ticks": [
+  40,
+  30,
+  20,
+  10,
+  0,
+  -10,
+  -20,
+  -30,
+  -40,
+  -50
+ ],
+ "x_labels": [
+  {
+   "label": "10/1",
+   "f": 0.0
+  },
+  {
+   "label": "10/15",
+   "f": 0.19231
+  },
+  {
+   "label": "10/30",
+   "f": 0.40385
+  },
+  {
+   "label": "11/13",
+   "f": 0.59615
+  },
+  {
+   "label": "12/1",
+   "f": 0.80769
+  },
+  {
+   "label": "12/15",
+   "f": 1.0
+  }
+ ],
+ "as_of": "Data as of Dec 15, 2026 close | NVDA base: Oct 1 | ANT base: IPO day Nov 19",
+ "series_file": "nvda-vs-ant-series-20261215.json",
+ "caption": "$NVDA $ANT - two ends of the AI trade 🔥\nNVDA feeds the open-source stack. ANT keeps Claude closed.\nSince Oct 1 NVDA -48%; since its Nov 19 IPO ANT +33% - same boom, opposite moves.\nIs capital rotating from AI infrastructure to closed models?\nSee the chart here 👇",
+ "nvda_last": -48.36,
+ "ant_last": 32.98,
+ "ipo_f": 0.67308
+}
