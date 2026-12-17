@@ -1,0 +1,74 @@
+{
+  "ticker": "BIDU",
+  "company": "Baidu",
+  "title_line1": "WHO OWNS",
+  "title_line2": "$BIDU?",
+  "subtitle": "Shares % · Voting power %",
+  "summary_note": "Institutions 44.3% shares · Li ~59.9% votes",
+  "data_as_of": "15 Sep 2026",
+  "source": "13F filings (Q3 2026) · HKEX disclosures · Longbridge / StockDataHQ",
+  "segments": [
+    {
+      "name": "Robin Li",
+      "disp": "20.5",
+      "votesDisp": "~59.9",
+      "pct": 20.5,
+      "votes": 59.9,
+      "badge": "li",
+      "hero": true,
+      "role": "Co-founder & CEO",
+      "note": "Economic stake ~20.5% (Class A + Class B). Controls ~59.9% of voting power through super-voting Class B shares (10 votes each)."
+    },
+    {
+      "name": "Other Institutions",
+      "disp": "28.3",
+      "pct": 28.28,
+      "icon": "bank",
+      "note": "Institutions 44.3% of shares in total minus the five named managers below (13F Q3-2026)."
+    },
+    {
+      "name": "BlackRock",
+      "disp": "5.6",
+      "pct": 5.59,
+      "badge": "inst-blackrock",
+      "note": "13F: 18.44M shares, 07 Dec 2026 (Longbridge)."
+    },
+    {
+      "name": "Vanguard",
+      "disp": "3.4",
+      "pct": 3.42,
+      "badge": "inst-vanguard",
+      "note": "Vanguard Capital Management 11.28M shares, 31 Oct 2026."
+    },
+    {
+      "name": "PRIMECAP",
+      "disp": "3.3",
+      "pct": 3.29,
+      "badge": "inst-primecap",
+      "note": "PRIMECAP Management 10.85M shares, 30 Sep 2026."
+    },
+    {
+      "name": "Capital Group",
+      "disp": "2.4",
+      "pct": 2.39,
+      "badge": "inst-capitalgroup",
+      "note": "Capital Research and Management 7.90M shares, 30 Nov 2026."
+    },
+    {
+      "name": "Morgan Stanley",
+      "disp": "1.3",
+      "pct": 1.3,
+      "badge": "inst-morganstanley",
+      "note": "Morgan Stanley Investment Management 4.28M shares, 30 Sep 2026."
+    },
+    {
+      "name": "Public & Other",
+      "disp": "35.2",
+      "pct": 35.18,
+      "icon": "people",
+      "note": "Retail + residual. Longbridge: Public and others 35.18%; Individuals & Insiders 20.55% (nearly all Robin Li)."
+    }
+  ],
+  "institutions_total": "44.3%",
+  "data_notes": "Dual metric. Share % = economic ownership of total shares (Longbridge mix as of 16 Dec 2026, named managers from 13F Q3-2026). Votes % shown for Robin Li only: Baidu has dual-class shares (Class A 1 vote, Class B 10 votes); Li's Class B block gives him ~59.9% of voting power on a ~20.5% economic stake (HKEX disclosure 15 Sep 2026: 439.2M Class B = 58.86% votes, 84.46M Class A = 1.11% votes)."
+}
