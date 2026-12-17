@@ -1,0 +1,86 @@
+{
+  "stem": "nvda-eight-drawdowns-20261217",
+  "eyebrow": "NVDA · 50%+ DRAWDOWNS SINCE IPO",
+  "title": [
+    "Nvidia's eight 50%+ drawdowns",
+    "1999 — 2026"
+  ],
+  "subtitle": "Seven recovered to new highs. The eighth is underway.",
+  "meta": "NVDA · CLOSE-TO-CLOSE · AS OF DEC 16, 2026",
+  "source": "Yahoo Finance NVDA full daily history since 1999-01-22 IPO (split-adjusted closes). Episode = peak close -> first close <= -50% -> trough close -> first close above prior peak. Depth = trough close / prior peak close - 1. Recovery = trough close date -> first close above the prior peak (from the low, NOT from the peak). Completed: avg depth -67.3%, median trough-to-new-high 223 days, mean 726 days (~2.0 yrs). 7 completed episodes + 1 ongoing (peak 2026-10-06 $239.24, trough 2026-12-15 $119.22 = -50.17%; Dec 16 close $123.28 = -48.5%). Completed: avg depth -67.3%, median recovery 501 days, mean 928 days. Intraday check: same 8 episodes (7 completed + ongoing -51.4% on Dec 16 low $118.25 vs $243.37 high).",
+  "rows": [
+    {
+      "n": "01",
+      "peak": "Mar 13, 2000",
+      "trough": "→ Apr 14, 2000",
+      "depth": "-53.9%",
+      "recovery": "63 days",
+      "recoverySub": "new high Jun 16, 2000",
+      "ongoing": false
+    },
+    {
+      "n": "02",
+      "peak": "Jun 21, 2000",
+      "trough": "→ Dec 21, 2000",
+      "depth": "-67.8%",
+      "recovery": "120 days",
+      "recoverySub": "new high Apr 20, 2001",
+      "ongoing": false
+    },
+    {
+      "n": "03",
+      "peak": "Jun 7, 2001",
+      "trough": "→ Oct 2, 2001",
+      "depth": "-51.9%",
+      "recovery": "35 days",
+      "recoverySub": "new high Nov 6, 2001",
+      "ongoing": false
+    },
+    {
+      "n": "04",
+      "peak": "Jan 3, 2002",
+      "trough": "→ Oct 9, 2002",
+      "depth": "-89.7%",
+      "recovery": "4.1 yrs",
+      "recoverySub": "new high Nov 13, 2006",
+      "ongoing": false
+    },
+    {
+      "n": "05",
+      "peak": "Oct 17, 2007",
+      "trough": "→ Nov 20, 2008",
+      "depth": "-85.1%",
+      "recovery": "7.5 yrs",
+      "recoverySub": "new high May 13, 2016",
+      "ongoing": false
+    },
+    {
+      "n": "06",
+      "peak": "Oct 1, 2018",
+      "trough": "→ Dec 24, 2018",
+      "depth": "-56.1%",
+      "recovery": "417 days",
+      "recoverySub": "new high Feb 14, 2020",
+      "ongoing": false
+    },
+    {
+      "n": "07",
+      "peak": "Nov 29, 2021",
+      "trough": "→ Oct 14, 2022",
+      "depth": "-66.4%",
+      "recovery": "223 days",
+      "recoverySub": "new high May 25, 2023",
+      "ongoing": false
+    },
+    {
+      "n": "08",
+      "peak": "Oct 6, 2026",
+      "trough": "→ Dec 15, 2026",
+      "depth": "-50.2%",
+      "recovery": "Ongoing",
+      "recoverySub": "still -48.5% below peak",
+      "ongoing": true
+    }
+  ],
+  "caption": "$NVDA is back in the 50%+ drawdown club — for the eighth time since 1999 🔻\nDown -50.2% from the Oct 6 close of $239.24 to $119.22 on Dec 15.\n(It has since bounced to $123.28, still -48.5% below the peak.)\n\nHow long did it take the other seven to get from the low to a new high? 🧵\n--- reply ---\n2000: -53.9% → 63 days from the low to a new high\n2000-01: -67.8% → 120 days\n2001: -51.9% → 35 days\n2002: -89.7% → 4.1 years\n2007: -85.1% → 7.5 years\n2018: -56.1% → 417 days\n2021: -66.4% → 223 days\n\nMedian: 223 days. Average: about 2 years.\n--- reply ---\nMeasured from the bottom, not from the old high.\nOnly the 2002 and 2007 bears needed more than a year to claw back.\nWill the eighth take weeks or years? $NVDA\nSee the chart here 👇"
+}
