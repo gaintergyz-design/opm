@@ -1,0 +1,22 @@
+{
+  "stem": "us-top10-gainers-20261217",
+  "eyebrow": "2026 US STOCK RANKING",
+  "title_top": "2026 US STOCKS",
+  "title_big": ["TOP 10 ", "GAINERS"],
+  "col_labels": { "left": "TICKER / COMPANY", "right": "YTD GAIN" },
+  "hero": { "tk": "MRNA", "name": "Moderna", "value": "+641.37%", "pct": 641.37 },
+  "rows": [
+    { "tk": "SNDK", "name": "SanDisk", "value": "+177.19%", "pct": 177.19 },
+    { "tk": "MU", "name": "Micron", "value": "+160.83%", "pct": 160.83 },
+    { "tk": "DELL", "name": "Dell", "value": "+141.61%", "pct": 141.61 },
+    { "tk": "OKTA", "name": "Okta", "value": "+138.86%", "pct": 138.86 },
+    { "tk": "PANW", "name": "Palo Alto Networks", "value": "+138.68%", "pct": 138.68 },
+    { "tk": "RVMD", "name": "Revolution Medicines", "value": "+120.10%", "pct": 120.10 },
+    { "tk": "SN", "name": "SharkNinja", "value": "+117.45%", "pct": 117.45 },
+    { "tk": "FTNT", "name": "Fortinet", "value": "+116.09%", "pct": 116.09 },
+    { "tk": "LSCC", "name": "Lattice Semiconductor", "value": "+113.63%", "pct": 113.63 }
+  ],
+  "meta": "Dec 31, 2025 – Dec 15, 2026 close · US-listed, mkt cap > $20B · Ex-ADRs & ETFs",
+  "caption": "$MRNA +641.37% YTD — no other $20B+ US stock came close 🚀\n$SNDK +177.19% | $MU +160.83% | $DELL +141.61%\nMemory, security and biotech fill the rest of the top 10. Which one keeps running in 2027?\nSee the chart here 👇",
+  "notes": "OPM rebuild of the Eastmoney International (东方财富国际) 2026 US stocks top-10 gainers reference image supplied by A-Ze (2026-12-17). Reference values restated verbatim (YTD Dec 31, 2025 - Dec 15, 2026 close, US-listed, mkt cap > $20B, ex-ADRs & ETFs). All Chinese translated to English; no Chinese on card; no clock times in source so no ET conversion applies. Only reference elements reproduced: title, #1 hero band (MRNA, Moderna), 9 list rows with proportional green bars, column labels, screening meta. No Futu/Eastmoney logo, no QR code, no added modules. Badges normalized from FMP raw logos in assets/top10-gainers/badges (SN = Shark|NINJA S|N monogram as in reference)."
+}
