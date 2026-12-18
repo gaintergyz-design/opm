@@ -1,0 +1,29 @@
+{
+  "stem": "us-sector-scorecard-20261218",
+  "kind": "sectors",
+  "eyebrow": "2026 YEAR IN REVIEW · SECTOR ETFS",
+  "title_top": "2026 US MARKET",
+  "title_big": ["SECTOR ", "SCORECARD"],
+  "col_labels": {
+    "left": "RANK 1–6 / YTD",
+    "right": "RANK 7–11 / YTD"
+  },
+  "left": [
+    { "tk": "XLE", "name": "Energy", "value": "+33.9%", "pct": 33.9 },
+    { "tk": "XLV", "name": "Health Care", "value": "+16.3%", "pct": 16.3 },
+    { "tk": "XLP", "name": "Consumer Staples", "value": "+15.5%", "pct": 15.5 },
+    { "tk": "XLK", "name": "Information Technology", "value": "+15.3%", "pct": 15.3 },
+    { "tk": "XLRE", "name": "Real Estate", "value": "+12.2%", "pct": 12.2 },
+    { "tk": "XLB", "name": "Materials", "value": "+8.2%", "pct": 8.2 }
+  ],
+  "right": [
+    { "tk": "XLI", "name": "Industrials", "value": "+6.3%", "pct": 6.3 },
+    { "tk": "XLU", "name": "Utilities", "value": "+2.2%", "pct": 2.2 },
+    { "tk": "XLF", "name": "Financials", "value": "+0.3%", "pct": 0.3 },
+    { "tk": "XLY", "name": "Consumer Discretionary", "value": "-2.8%", "pct": -2.8 },
+    { "tk": "XLC", "name": "Communication Services", "value": "-4.8%", "pct": -4.8 }
+  ],
+  "meta": "Jan 1 – Dec 17, 2026 close ET · 11 US sector SPDR ETFs · YTD price return",
+  "caption": "$XLE Energy won 2026 — tech didn't 🔥\n+33.9% vs $XLK +15.3% | $XLV +16.3%\nOnly $XLY -2.8% and $XLC -4.8% finished red.\nDoes energy repeat in 2027? See the chart 👇",
+  "notes": "OPM rebuild of the Eastmoney International (东方财富国际) '2026美股全行業板塊漲跌' reference image supplied by A-Ze (2026-12-18). Reference values restated verbatim; Chinese labels translated to English (11 SPDR sector ETFs ranked by YTD price return, screen as of Dec 17, 2026). Screening criteria as of Dec 17, 2026 close ET; no clock times in source, so no ET time conversion applies, but the footer meta is explicitly marked ET. Only reference elements reproduced: title, two-column rank labels, 11 numbered rows (ticker / sector / YTD), one vertical divider. No Eastmoney logo, no QR code, no added modules. OPM rules: 1080x1350, M=60, English only, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, explicit MiSans font files, unified footer, green for gains / orange-red for losses, large type, even module spacing, content fills the page."
+}

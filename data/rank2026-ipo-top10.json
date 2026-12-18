@@ -1,0 +1,26 @@
+{
+  "stem": "us-ipo-top10-20261218",
+  "kind": "bars",
+  "eyebrow": "2026 YEAR IN REVIEW · NEW LISTINGS",
+  "title_top": "2026 US IPOS",
+  "title_big": ["TOP 10 ", "GAINERS"],
+  "col_labels": {
+    "left": "IPO / LISTING MONTH",
+    "right": "VS. OFFER PRICE"
+  },
+  "rows": [
+    { "tk": "MANE", "name": "Veradermics", "sub": "FEB 2026", "value": "+775.5%", "pct": 775.5 },
+    { "tk": "COAG", "name": "Hemab Therapeutics", "sub": "MAY 2026", "value": "+176.2%", "pct": 176.2 },
+    { "tk": "LYCA", "name": "Lycia", "sub": "OCT 2026", "value": "+155.7%", "pct": 155.7 },
+    { "tk": "TRAX", "name": "First Tracks", "sub": "APR 2026", "value": "+128.5%", "pct": 128.5 },
+    { "tk": "LIFE", "name": "Ethos", "sub": "JAN 2026", "value": "+122.0%", "pct": 122.0 },
+    { "tk": "BRVE", "name": "Braveheart Bio", "sub": "AUG 2026", "value": "+121.8%", "pct": 121.8 },
+    { "tk": "ALMR", "name": "Alamar", "sub": "APR 2026", "value": "+103.2%", "pct": 103.2 },
+    { "tk": "AVLN", "name": "Avalyn", "sub": "APR 2026", "value": "+101.9%", "pct": 101.9 },
+    { "tk": "SGP", "name": "SpyGlass", "sub": "FEB 2026", "value": "+96.2%", "pct": 96.2 },
+    { "tk": "ARXS", "name": "Arxis", "sub": "APR 2026", "value": "+94.6%", "pct": 94.6 }
+  ],
+  "meta": "Jan 1 – Dec 17, 2026 close ET · 2026 US listings, still trading · Vs. IPO offer price",
+  "caption": "$MANE +775.5% vs its IPO price 🚀\nEvery other name on the list is up at least +94.6%.\n$COAG +176.2% | $LYCA +155.7% | $TRAX +128.5%\nWhich 2026 IPO holds up best in 2027? See the chart 👇",
+  "notes": "OPM rebuild of the Eastmoney International '2026美股新股漲幅TOP10' reference image (2026-12-18). Reference values restated verbatim; Chinese listing months translated to English (上市 2026.02 -> FEB 2026). Screen: 2026 US IPOs still trading, gain measured from offer price to the Dec 17, 2026 close ET. Only reference elements reproduced: title, column labels, 10 numbered rows (ticker / company / listing month / proportional bar / gain). No Eastmoney logo, no QR code, no added modules."
+}

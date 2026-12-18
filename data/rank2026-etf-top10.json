@@ -1,0 +1,26 @@
+{
+  "stem": "us-etf-top10-20261218",
+  "kind": "bars",
+  "eyebrow": "2026 YEAR IN REVIEW · US ETFS",
+  "title_top": "2026 US ETFS",
+  "title_big": ["TOP 10 ", "GAINERS"],
+  "col_labels": {
+    "left": "ETF / AUM",
+    "right": "YTD RETURN (ADJ.)"
+  },
+  "rows": [
+    { "tk": "MUU", "name": "Direxion 2X Micron", "sub": "$1.4B AUM", "value": "+265.4%", "pct": 265.4 },
+    { "tk": "USO", "name": "USCF US Oil", "sub": "$1.9B AUM", "value": "+96.7%", "pct": 96.7 },
+    { "tk": "BUG", "name": "Global X Cybersecurity", "sub": "$2.7B AUM", "value": "+86.0%", "pct": 86.0 },
+    { "tk": "HACK", "name": "Amplify Cybersecurity", "sub": "$3.8B AUM", "value": "+77.1%", "pct": 77.1 },
+    { "tk": "IHAK", "name": "iShares Cybersecurity & Tech", "sub": "$1.3B AUM", "value": "+62.7%", "pct": 62.7 },
+    { "tk": "ARKG", "name": "ARK Genomic Revolution", "sub": "$1.7B AUM", "value": "+61.1%", "pct": 61.1 },
+    { "tk": "CIBR", "name": "First Trust Cybersecurity", "sub": "$18.5B AUM", "value": "+56.7%", "pct": 56.7 },
+    { "tk": "FLKR", "name": "Franklin South Korea", "sub": "$1.7B AUM", "value": "+52.1%", "pct": 52.1 },
+    { "tk": "EWY", "name": "iShares MSCI South Korea", "sub": "$21.2B AUM", "value": "+49.7%", "pct": 49.7 },
+    { "tk": "SOXX", "name": "iShares Semiconductor", "sub": "$38.0B AUM", "value": "+48.7%", "pct": 48.7 }
+  ],
+  "meta": "Jan 1 – Dec 17, 2026 close ET · US ETFs, AUM > $1B, launched before 2026 · Adjusted YTD",
+  "caption": "$MUU +265.4% YTD — 2026's wildest ETF 🚀\nNext closest: $USO +96.7%. Cybersecurity took 4 of 10 slots.\nIs a 2X single-stock ETF a hold or just a trade?\nSee the chart here 👇",
+  "notes": "OPM rebuild of the Eastmoney International '2026美股ETF漲幅TOP10' reference image (2026-12-18). Reference values restated verbatim; Chinese ETF names translated to English, AUM restated in OPM $B units (14億美元 -> $1.4B, 185億 -> $18.5B, 380億 -> $38.0B, 212億 -> $21.2B). Screen: US-listed ETFs with AUM > $1B launched before 2026, adjusted YTD return through Dec 17, 2026 close ET. Only reference elements reproduced: title, column labels, 10 numbered rows (ticker / name / AUM / proportional bar / YTD). No Eastmoney logo, no QR code, no added modules."
+}

@@ -1,0 +1,38 @@
+{
+  "stem": "us-stock-movers-20261218",
+  "kind": "movers",
+  "eyebrow": "2026 YEAR IN REVIEW · US STOCKS",
+  "title_top": "2026 US STOCKS",
+  "title_big": ["TOP 10 ", "MOVERS"],
+  "col_labels": {
+    "left": "TOP 10 GAINERS / YTD",
+    "right": "TOP 10 LOSERS / YTD"
+  },
+  "left": [
+    { "tk": "MU", "name": "Micron", "value": "+201.7%" },
+    { "tk": "DELL", "name": "Dell", "value": "+183.3%" },
+    { "tk": "PANW", "name": "Palo Alto Networks", "value": "+153.0%" },
+    { "tk": "AMD", "name": "AMD", "value": "+136.8%" },
+    { "tk": "CRWD", "name": "CrowdStrike", "value": "+105.7%" },
+    { "tk": "ARM", "name": "Arm", "value": "+76.2%" },
+    { "tk": "TXN", "name": "Texas Instruments", "value": "+73.4%" },
+    { "tk": "ANET", "name": "Arista Networks", "value": "+67.6%" },
+    { "tk": "CSCO", "name": "Cisco", "value": "+66.2%" },
+    { "tk": "INTC", "name": "Intel", "value": "+58.8%" }
+  ],
+  "right": [
+    { "tk": "BABA", "name": "Alibaba", "value": "-42.6%" },
+    { "tk": "ORCL", "name": "Oracle", "value": "-37.8%" },
+    { "tk": "NFLX", "name": "Netflix", "value": "-35.5%" },
+    { "tk": "NVDA", "name": "Nvidia", "value": "-25.8%" },
+    { "tk": "SAP", "name": "SAP", "value": "-18.3%" },
+    { "tk": "TSLA", "name": "Tesla", "value": "-16.4%" },
+    { "tk": "WFC", "name": "Wells Fargo", "value": "-15.7%" },
+    { "tk": "BAC", "name": "Bank of America", "value": "-14.3%" },
+    { "tk": "GOOGL", "name": "Alphabet", "value": "-10.3%" },
+    { "tk": "MSFT", "name": "Microsoft", "value": "-8.5%" }
+  ],
+  "meta": "Jan 1 – Dec 17, 2026 close ET · Mkt cap > $200B, listed before 2026 · YTD return",
+  "caption": "$MU +201.7% vs $BABA -42.6% — 2026 split in two 🔥\n$DELL +183.3% | $PANW +153.0% | $AMD +136.8%\n$ORCL -37.8% | $NFLX -35.5% | $NVDA -25.8%\nWhich side had the better 2027 setup? See the chart 👇",
+  "notes": "OPM rebuild of the Eastmoney International '2026美股個股漲跌TOP10' reference image (2026-12-18). Reference values restated verbatim; Chinese company names translated to English. Screen: US stocks with market cap > $200B listed before 2026, top 10 gainers and top 10 losers by YTD return as of Dec 17, 2026 close ET. All 20 company marks are real logos normalised to round badges by scripts/normalize_2026_movers_logos.py (assets/year2026-rankings/badges/); ANET/WFC/BAC were newly fetched (CompaniesMarketCap / FMP) because the OPM cache lacked them. OPM rules: ticker large above company name, no letter placeholders, green gains / orange-red losses, no added modules, no Eastmoney logo or QR code."
+}
