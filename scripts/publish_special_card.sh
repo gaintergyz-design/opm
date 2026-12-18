@@ -108,6 +108,10 @@ for p in glob.glob('out/*.png') + glob.glob('out/*.mp4'):
     if n in idx: continue                       # 已在線上畫廊
     if match and match not in n.lower(): continue
     stem = n[:-4]
+    # 🔴 2026-12-18 修：無 YYYYMMDD 後綴的圖是中間稿/舊稿，不是合法定稿
+    #    （上傳本身也要求 <kind>-YYYYMMDD 格式，第 143 行會解析失敗）→ 直接跳過，
+    #    避免 clone 後 mtime 被重置為今天的舊稿（如 buffett-legendary-life.png）被誤選。
+    if not re.search(r'-\d{8}(-\w+)?$', stem): continue
     kind = re.sub(r'-\d{8}(-\w+)?$', '', stem)
     meta = (glob.glob('out/caption-*%s*.txt' % stem)
             + glob.glob('data/%s*.json' % kind)

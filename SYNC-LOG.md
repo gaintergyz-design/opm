@@ -37,3 +37,4 @@
 | 2026-11-26 15:36 | gyz | ❌ | nvda-watch-20261126.png | 失敗 rc=128 |
 | 2026-12-18 09:20 | cubebox- | ❌ | buffett-legendary-life.png | 失敗 rc=1 |
 | 2026-12-18 09:23 | cubebox- | ❌ | earnings-micron-20261218.png | 失敗 rc=128 |
+| 2026-12-18 09:23 | cubebox- | ❌ | earnings-micron-20261218.png | 失敗 rc=1；push 失敗（網路／代理／git 憑證） |

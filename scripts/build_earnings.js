@@ -132,7 +132,8 @@ if (logoUri) {
 svg.push(`<rect x="${M}" y="196" width="${CW}" height="6" fill="url(#ruleG)"/>`);
 
 /* ---------------- ① KPI 卡 ---------------- */
-const KPI_Y = 216, KPI_H = 224, GAP = 24;
+// 模組上邊界可經 layout 覆寫（加大模組間上下間距用；預設值維持原版式不影響其他卡）
+const KPI_Y = LAY.kpiY ?? 216, KPI_H = 224, GAP = 24;
 const cardW = (CW - GAP) / 2;
 
 function kpiCard(x, k) {
@@ -181,14 +182,14 @@ svg.push(kpiCard(M + cardW + GAP, D.kpi.eps));
 
 /* ---------------- ① KPI 卡下方的口徑說明條（可選） ---------------- */
 if (D.strip) {
-  const SY = 452, SH = 46;
+  const SY = LAY.stripY ?? 452, SH = 46;
   svg.push(rrect(M, SY, CW, SH, 11, '#EEF4FE', 'stroke="#D7E5FA" stroke-width="1.2"'));
   svg.push(`<rect x="${M}" y="${SY + 9}" width="4" height="${SH - 18}" rx="2" fill="${C.primary}"/>`);
   svg.push(t(M + 18, SY + 30, D.strip, { size: 18, weight: 500, fill: C.deep }));
 }
 
 /* ---------------- ② 獲利能力 ---------------- */
-const B_Y = D.strip ? 512 : 462, B_H = 320;
+const B_Y = LAY.sectionY ?? (D.strip ? 512 : 462), B_H = 320;
 const LP_X = M, LP_W = 512;
 const RP_X = M + LP_W + 32, RP_W = CW - LP_W - 32;
 
@@ -338,7 +339,7 @@ if (D.cash_trend) {
 }
 
 /* ---------------- ③ 營業現金流 ---------------- */
-const C_Y = 806, C_H = 370;
+const C_Y = LAY.cashY ?? 806, C_H = LAY.cashH ?? 370;
 const OP_X = M, OP_W = 512;
 const OB_X = M + OP_W + 32, OB_W = CW - OP_W - 32;
 
