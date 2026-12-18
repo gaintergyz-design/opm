@@ -58,7 +58,8 @@ YH_MIN_MCAP = 2_000_000_000
 # 排除 ETF / ETN / 基金 / 信託（卡片只講個股）
 EXCLUDE_KEYS = ['ETF', 'ETN', 'Fund', 'Trust', 'Index Fund']
 
-INDEX_LIST = [('^GSPC', 'S&P 500'), ('^IXIC', 'Nasdaq'), ('^RUT', 'Russell 2000')]
+INDEX_LIST = [('^GSPC', 'S&P 500'), ('^IXIC', 'Nasdaq'), ('^DJI', 'Dow Jones'),
+              ('^RUT', 'Russell 2000'), ('^SOX', 'SOX')]
 
 
 def curl(url, timeout=25, accept_json=True):
@@ -295,7 +296,7 @@ def spark_indexes(symbols):
 # 備援源：Nasdaq 官方指數報價（僅 Composite 有；SPX/RUT 該端點不提供）
 NDAQ_INDEX = {'^IXIC': 'COMP'}
 # 備援源：CNBC restQuote（Comstock 資料源，與 Yahoo/Nasdaq 完全獨立）
-CNBC_MAP = {'^GSPC': '.SPX', '^IXIC': '.IXIC', '^RUT': '.RUT'}
+CNBC_MAP = {'^GSPC': '.SPX', '^IXIC': '.IXIC', '^DJI': '.DJI', '^RUT': '.RUT', '^SOX': '.SOX'}
 _CNBC_CACHE = {}
 
 

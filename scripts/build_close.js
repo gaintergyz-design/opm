@@ -79,25 +79,28 @@ const longDate = (iso) => {
   return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
 };
 
-// ---------- 版面常數（單列 · 20 行 · 只顯示代碼） ----------
+// ---------- 版面常數（兩列 × 10 行 · 指數上三下二 · 無成交額） ----------
 const CW = W - M * 2;            // 984
-const ROW_H = 37;
-const RANK_X = M + 26;           // 74（右對齊）
-const LOGO_X = M + 36;           // 84
-const LOGO_S = 28;
-const TICKER_X = M + 110;        // 158
-const BAR_X = 300, BAR_MAX = 500;
-const PCT_X = 930;               // 右對齊
-const AMT_X = W - M;             // 1032（右對齊）
-const PCT_SIZE = 26, AMT_SIZE = 26;   // 成交額字級與漲跌幅對齊
+const COL_GAP = 28;
+const COL_W = (CW - COL_GAP) / 2;   // 478
+const COL_X = [M, M + COL_W + COL_GAP];  // [48, 554]
+const ROW_H = 63;
+const PER_COL = 10;
+
+// 每列內部相對座標
+const RANK_OFF = 26;             // 右對齊
+const LOGO_OFF = 36;
+const LOGO_S = 36;               // logo 加大（原 28）
+const TICKER_OFF = 90;
+const BAR_OFF = 190, BAR_MAX = 150;
+const PCT_OFF = COL_W;           // 右對齊在列右緣
 
 const rows = (D.volume && D.volume.rows) || [];
 const maxDV = Math.max(1, ...rows.map((r) => r.dollar_volume || 0));
-const listH = rows.length * ROW_H;
 
-const Y_TOP_LABEL = 392;
-const LIST_TOP = 426;
-const LIST_BOTTOM = LIST_TOP + listH;
+const Y_TOP_LABEL = 530;
+const LIST_TOP = 566;
+const LIST_BOTTOM = LIST_TOP + PER_COL * ROW_H;   // 1196，距頁腳線 1232 留 36px
 
 let svg = [];
 svg.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`);
@@ -120,14 +123,20 @@ const handle = D.handle || '@onepagemarket';   // 頁腳署名仍用
 // 規則線
 svg.push(`<rect x="${M}" y="200" width="${CW}" height="6" fill="${C.amber}"/>`);
 
-// ---------- 指數 ----------
+// ---------- 指數（上三下二，居中）----------
 const idx = D.indexes || [];
-const idxCol = CW / Math.max(1, idx.length);
-idx.forEach((it, i) => {
-  const x = M + idxCol * i;
-  svg.push(t(x, 258, it.label, { size: 24, fill: C.gray }));
-  svg.push(t(x, 328, pctStr(it.pct), { size: 60, weight: 700, fill: pctColor(it.pct) }));
-});
+// 上排 3 個：S&P / Nasdaq / Dow Jones；下排 2 個：Russell 2000 / SOX
+const idxTop = idx.slice(0, 3);
+const idxBottom = idx.slice(3);
+const drawIndex = (it, cx, yLabel, yPct) => {
+  svg.push(t(cx, yLabel, it.label, { size: 24, fill: C.gray, anchor: 'middle' }));
+  svg.push(t(cx, yPct, pctStr(it.pct), { size: 58, weight: 700, fill: pctColor(it.pct), anchor: 'middle' }));
+};
+// 上排：三等分，每格中心
+idxTop.forEach((it, i) => drawIndex(it, M + CW * (i + 0.5) / 3, 258, 328));
+// 下排：兩個居中，間距比上排略寬
+const botGap = CW * 0.34;
+idxBottom.forEach((it, i) => drawIndex(it, M + CW / 2 + (i - 0.5) * botGap, 392, 462));
 
 // ---------- 成交額榜（單列 20 行）----------
 function sectionLabel(x, y, label) {
@@ -135,23 +144,24 @@ function sectionLabel(x, y, label) {
   svg.push(t(x + 18, y, label, { size: 24, fill: C.gray }));
 }
 sectionLabel(M, Y_TOP_LABEL, `Top ${rows.length || 20} stocks by turnover`);
-svg.push(t(W - M, Y_TOP_LABEL, 'USD · price × volume', { size: 22, fill: C.dim, anchor: 'end' }));
+svg.push(t(W - M, Y_TOP_LABEL, 'bar = turnover', { size: 22, fill: C.dim, anchor: 'end' }));
 
 rows.forEach((r, i) => {
-  const y = LIST_TOP + i * ROW_H;
+  const col = Math.floor(i / PER_COL);     // 0 左 / 1 右
+  const row = i % PER_COL;
+  const cx = COL_X[col];
+  const y = LIST_TOP + row * ROW_H;
   const mid = y + ROW_H / 2;
 
-  svg.push(t(RANK_X, mid + 7, String(i + 1), { size: 19, fill: C.dim, anchor: 'end' }));
-  svg.push(logoAt(r.ticker, LOGO_X, mid, LOGO_S));
-  svg.push(t(TICKER_X, mid + 9, r.ticker, { size: 27, weight: 700 }));
+  svg.push(t(cx + RANK_OFF, mid + 8, String(i + 1), { size: 21, fill: C.dim, anchor: 'end' }));
+  svg.push(logoAt(r.ticker, cx + LOGO_OFF, mid, LOGO_S));
+  svg.push(t(cx + TICKER_OFF, mid + 10, r.ticker, { size: 30, weight: 700 }));
   // 條長 = 成交額；顏色 = 當日漲跌方向
   const bw = Math.max(6, Math.round((r.dollar_volume || 0) / maxDV * BAR_MAX));
-  svg.push(`<rect x="${BAR_X}" y="${mid - 5}" width="${BAR_MAX}" height="10" rx="2" fill="${C.track}"/>`);
-  svg.push(`<rect x="${BAR_X}" y="${mid - 5}" width="${bw}" height="10" rx="2" fill="${pctColor(r.pct)}" opacity="0.85"/>`);
-  // 漲跌幅
-  svg.push(t(PCT_X, mid + 9, pctStr(r.pct), { size: PCT_SIZE, weight: 700, fill: pctColor(r.pct), anchor: 'end' }));
-  // 成交額（字級與漲跌幅對齊）
-  svg.push(t(AMT_X, mid + 8, bill(r.dollar_volume), { size: AMT_SIZE, fill: C.gray, anchor: 'end' }));
+  svg.push(`<rect x="${cx + BAR_OFF}" y="${mid - 6}" width="${BAR_MAX}" height="12" rx="2" fill="${C.track}"/>`);
+  svg.push(`<rect x="${cx + BAR_OFF}" y="${mid - 6}" width="${bw}" height="12" rx="2" fill="${pctColor(r.pct)}" opacity="0.85"/>`);
+  // 漲跌幅（右緣）
+  svg.push(t(cx + PCT_OFF, mid + 10, pctStr(r.pct), { size: 30, weight: 700, fill: pctColor(r.pct), anchor: 'end' }));
 });
 
 // ---------- 頁腳（統一聲明三行；不寫 Source）----------
