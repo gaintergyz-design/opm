@@ -163,6 +163,9 @@ gh workflow run daily.yml -f kind=ondeck    # 或 API POST .../workflows/daily.y
   The Close / Winners / Week Ahead 一律用 `America/New_York`，夏令時由調度器自動換算；🔴 不要改寫成固定 UTC 或北京時間，否則 EST/EDT 切換會提前／延後一小時，出成半成品卡。
 - **🔴 令牌到期日 `2027-02-08 07:34 UTC`**：到期前必須換新細粒度 PAT 並更新四條任務的 prompt，否則會重演「靜默不出圖」。到期前一週提醒阿澤輪換。
 - **token**：外部定時器用只授這個倉庫 `Actions: read+write` 的**細粒度 PAT**，放環境變數 `OPM_DISPATCH_TOKEN`（優先於 `GITHUB_TOKEN`/`GH_TOKEN`）。🔴 不要寫進腳本、不要入庫、不要印出來。GitHub App user token（`ghu_`）會過期，不適合長期排程。
+- **🔴 本地 `git push`／上畫廊的寫權限 token 存放位置（2026-12-18 阿澤確認）**：真正能推送的寫權限 PAT **不在檔案系統、也不在 `git credential fill`**，而是**存放在雲端 WorkBuddy 自動化任務的 prompt 裡**——本節上表那些任務（如 `15650317` The Close／`15650319` Winners）的 prompt 中 `TOKEN=github_pat_...` 那一行（阿澤在 GitHub 网页看到的 classic token 名為 `opm push — repo, workflow`，scope `repo`+`workflow`，無到期日）。🔴 需要上傳畫廊時用 `automation_get <任務ID>` 讀出 prompt、提取 `TOKEN=` 後的 PAT 即可，**不要再向阿澤要 token**。
+  - 為何全盤 grep 找不到：`ghu_`（連接器 OAuth／`git credential fill`）是 GitHub App user token，**x-oauth-scopes 為空、無寫權限**，push 必 403 `Resource not accessible by integration`；寫權限 PAT 只存在雲端自動化 prompt，不在本機任何檔案。
+  - 用法：shell 內 `git remote set-url origin "https://x-access-token:${PAT}@github.com/gaintergyz-design/opm.git"` → push → 立刻 `git remote set-url origin` 改回無憑證 URL。🔴 PAT 只用在本機 shell，不寫腳本、不入庫、不印到輸出（輸出一律 `sed` 脫敏）。
 - **守衛 v3**：dispatch 不看時間窗、只做當日去重；schedule 兜底仍檢查寬鬆 ET 窗口（ondeck 已放寬到 ET 19:45，遲到數小時也能補卡）；`force=true` 忽略一切守衛供人工強制補圖。去重鍵 `cards: <UTC日期> <kind>`，`fetch-depth: 0` 不能拔。
 - **`daily.yml` 裡 10 條 schedule 只作兜底**，不要再把它當唯一準時來源，也不要為了「準時」頻繁改 cron——每次改都會重新註冊 schedule 並產生數小時空窗。
 - 本次改動檔案：`.github/workflows/daily.yml`、`scripts/dispatch_card.sh`、本節。CI 路徑自動生效；本機腳本需 `git pull`（見 §9）。
