@@ -1,0 +1,79 @@
+{
+  "ticker": "MICRON",
+  "company": "Micron Technology",
+  "quarter": "FQ1 FY2027",
+  "period_end": "Dec 3, 2026",
+  "reported": "Dec 17, 2026 · after close · Nasdaq: MU",
+  "brand": {
+    "deep": "#003A7A",
+    "primary": "#0057A8",
+    "mid": "#0076CC",
+    "teal": "#17A9C4",
+    "pos": "#028948"
+  },
+  "strip": "Record revenue & EPS · 6th straight quarter of record sales · 87% gross margin",
+  "kpi": {
+    "revenue": {
+      "label": "Revenue",
+      "actual": 63613,
+      "actual_disp": "$63.61B",
+      "est_disp": "$62.2B",
+      "surprise": 2.3,
+      "prior": 13643,
+      "prior_txt": "1Q26",
+      "cur_txt": "1Q27",
+      "yoy": 366
+    },
+    "eps": {
+      "label": "Non-GAAP EPS",
+      "actual": 39.93,
+      "actual_disp": "$39.93",
+      "est_disp": "$38.38",
+      "surprise": 4.0,
+      "prior": 4.77,
+      "prior_txt": "1Q26",
+      "cur_txt": "1Q27",
+      "yoy": 737
+    }
+  },
+  "layout": {
+    "marginMax": 90,
+    "marginStep": 10,
+    "marginMin": 40,
+    "sectionY": 536,
+    "cashY": 852,
+    "cashH": 352
+  },
+  "quarters": ["1Q26", "2Q26", "3Q26", "4Q26", "1Q27"],
+  "gross_margin": [56.8, 74.9, 84.9, 87.0, 87.0],
+  "op_margin": [40.0, 69.0, 81.2, 82.3, 83.6],
+  "margin_title": "Margins",
+  "panel3_title": "Operating cash flow",
+  "ocf": [8411, 11903, 25388, 43973, 48248],
+  "ocf_fmt": {
+    "unit": "US$B",
+    "div": 1000,
+    "dec": 1,
+    "step": 15
+  },
+  "logo_square": true,
+  "mix_title": "Revenue by business unit",
+  "mix": [
+    { "name": "Cloud Memory", "pct": 33, "value": "$20.9B" },
+    { "name": "Core Data Center", "pct": 33, "value": "$20.9B" },
+    { "name": "Mobile & Client", "pct": 21, "value": "$13.5B" },
+    { "name": "Auto & Embedded", "pct": 13, "value": "$8.3B" }
+  ],
+  "mix_colors": ["#003A7A", "#0057A8", "#17A9C4", "#8CC7E8"],
+  "outlook": {
+    "title": "FQ2-27 · Another record guide",
+    "items": [
+      { "k": "Revenue guide", "v": "$68.0B ±1.5", "note": "above $67.3B consensus" },
+      { "k": "EPS guide", "v": "$43.50", "note": "non-GAAP, ±$1.00" },
+      { "k": "Gross margin", "v": "~87%", "note": "held at record level" },
+      { "k": "Buyback", "v": "+$36B", "note": "new authorization approved" },
+      { "k": "HBM supply", "v": "Sold out", "note": "RPO ~$172B · cash $119B" }
+    ]
+  },
+  "notes": "口徑：Micron FQ1 FY2027 官方 8-K（2026-12-17 盤後、12-18 提交；報告期截至 2026-12-03）。營收 $63.613B（YoY +366%、QoQ +17.3%，連續第六季營收創新高），分析師預期 $62.2B（LSEG／市場一致，區間 $621–623 億）→ Beat 約 +2.3%。Non-GAAP EPS $39.93（去年同期 $4.77，+737%），預期 $38.38 → Beat +4.0%；GAAP EPS $41.19。Non-GAAP 毛利率 87.0%（去年 56.8%，預期 86.4%），Non-GAAP 營業利潤率 83.6%，營業利潤 $53.177B。Non-GAAP 淨利 $45.895B，GAAP 淨利 $47.211B。五季營收（US$B）：1Q26 13.643、2Q26 23.860、3Q26 41.456、4Q26 54.229、1Q27 63.613。五季 non-GAAP 毛利率：56.8／74.9／84.9／87.0／87.0；營業利潤率：1Q26 約 40%、2Q26 69.0%、3Q26 81.2%、4Q26 82.3%、1Q27 83.6%。五季經營現金流（US$B）：8.411／11.903／25.388／43.973／48.248。按業務：雲內存 $20.909B（GM 83%）、核心數據中心 $20.892B（GM 90%）、移動與客戶端 $13.485B（GM 90%）、汽車與嵌入式 $8.323B（GM 85%）；雲端＋數據中心合計約 66%。下季 FQ2-27 指引：營收 $68.0B±1.5B、non-GAAP EPS $43.50±1.00、non-GAAP 毛利率約 87%。新增 $36B 回購授權；季度股息 $0.15。2027 日曆年 HBM 產能已售罄；簽訂 29 份多年期策略客戶協議，RPO 升至約 $172B。期末現金、有價投資及受限現金合計 $119.15B。"
+}

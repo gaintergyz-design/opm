@@ -35,3 +35,5 @@
 | 2026-11-25 11:24 | gyz | ✅ | nvda-huang-bounce-20261125.png | 成功 |
 | 2026-11-26 09:44 | gyz | ✅ | nasdaq-deepv-20261125.png | 成功 |
 | 2026-11-26 15:36 | gyz | ❌ | nvda-watch-20261126.png | 失敗 rc=128 |
+| 2026-12-18 09:20 | cubebox- | ❌ | buffett-legendary-life.png | 失敗 rc=1 |
+| 2026-12-18 09:23 | cubebox- | ❌ | earnings-micron-20261218.png | 失敗 rc=128 |
