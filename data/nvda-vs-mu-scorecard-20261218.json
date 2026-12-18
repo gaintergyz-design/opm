@@ -1,0 +1,32 @@
+{
+  "stem": "nvda-vs-mu-scorecard-20261218",
+  "meta": "TTM financials through Q3 FY27 (NVDA) / Q1 FY27 (MU) · Market data as of Dec 18, 2026",
+  "eyebrow": "FINANCIAL SCORECARD  ·  NVDA vs MU",
+  "title": "NVIDIA vs Micron",
+  "columns": [
+    {
+      "tk": "NVDA",
+      "name": "NVIDIA Corp.",
+      "tone": "nvda",
+      "focus": "Q3 FY27 REV $115.8B · FCF +$43.8B"
+    },
+    {
+      "tk": "MU",
+      "name": "Micron Technology",
+      "tone": "mu",
+      "focus": "Q1 FY27 REV $63.6B · FCF +$35.0B"
+    }
+  ],
+  "rows": [
+    { "label": "TTM REVENUE", "left": "$361.8B", "right": "$183.2B" },
+    { "label": "NET INCOME", "left": "$226.3B", "right": "$126.9B" },
+    { "label": "GROSS MARGIN", "left": "74.8%", "right": "86.7%" },
+    { "label": "OP MARGIN", "left": "66.9%", "right": "82.9%" },
+    { "label": "LATEST CAPEX", "left": "$4.4B", "right": "$13.2B" },
+    { "label": "TTM FCF", "left": "+$148.7B", "right": "+$91.0B" },
+    { "label": "P/E (TTM)", "left": "14.6×", "right": "7.1×" },
+    { "label": "MARKET CAP", "left": "$3.3T", "right": "$0.9T" }
+  ],
+  "caption": "$MU vs $NVDA — the market prices them worlds apart 🔥\nMU: 86.7% gross margin, 7.1× P/E, $0.9T cap\nNVDA: 74.8% GM, 14.6× P/E, $3.3T cap\nFatter margins, half the multiple — which would you rather own? $MU $NVDA\nSee the chart here 👇",
+  "notes": "Scorecard layout cloned from build_nvda_vs_avgo_scorecard.js (user ref image). Data verified 2026-12-18 via westock finance (--fields all) + quote. TTM = sum of latest 4 reported quarters (GAAP). NVDA (Q3 FY27, ended Oct 25 2026, reported Nov 17): TTM rev = 115844+96221+81615+68127 = 361807 = $361.8B; TTM GAAP net income = 65287+59688+58321+42960 = 226256 = $226.3B; latest-Q gross margin 86676/115844 = 74.8%; latest-Q op margin 77520/115844 = 66.9%; latest-Q capex $4.4B; TTM FCF = 43832+21400+48587+34904 = 148723 = $148.7B. MU (latest reported Dec 17 2026 = FY27 Q1): TTM rev = 63613+54229+41456+23860 = 183158 = $183.2B; TTM GAAP net income = 47211+37701+28243+13785 = 126940 = $126.9B; latest-Q gross margin 55165/63613 = 86.7%; latest-Q op margin 52766/63613 = 82.9%; latest-Q capex $13.2B; TTM FCF = 35038+32863+17562+5516 = 90979 = $91.0B. Valuation from quote as of Dec 18 2026 close: NVDA P/E 14.6x, mkt cap $32623.2B(亿) = $3.3T, price $135.93; MU P/E 7.14x, mkt cap $8984.65B(亿) = $0.9T, price $791.65. PE cross-check: NVDA 135.93/TTM EPS(2.6994+2.4578+2.3911+1.7584=9.31)=14.6x OK; MU 791.65/TTM EPS(41.19+32.8692+24.6664+12.0709=110.80)=7.15x OK. Logo: brand-color circular badges from assets/finance-compare/ (NVDA green, MU blue #0B7FC4). Card English only, $B convention, no source line in footer per OPM rule. Draft for user confirmation; no posting requested."
+}
