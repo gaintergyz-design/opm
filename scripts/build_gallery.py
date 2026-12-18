@@ -102,6 +102,7 @@ POST_OF = {
     'anthropic-targets-2of2': 'anthropic-targets-split',
 }
 POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
+             'earnings-micron': 'Micron Technology',
              'financial-scorecard-aapl-googl': 'Apple vs Google',
              'nvda-watch': 'Nvidia Under Watch',
              'nasdaq-deepv': 'Nasdaq Deepv',
