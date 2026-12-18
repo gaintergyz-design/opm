@@ -90,9 +90,10 @@ const PER_COL = 10;
 // 每列內部相對座標
 const RANK_OFF = 26;             // 右對齊
 const LOGO_OFF = 36;
-const LOGO_S = 36;               // logo 加大（原 28）
+const LOGO_S = 44;               // logo 再加大（原 36）
 const TICKER_OFF = 90;
-const BAR_OFF = 190, BAR_MAX = 150;
+const TICKER_SIZE = 24;          // 股票代碼縮小（原 30）
+const BAR_OFF = 182, BAR_MAX = 166;   // 柱圖右移，與代碼留出間距
 const PCT_OFF = COL_W;           // 右對齊在列右緣
 
 const rows = (D.volume && D.volume.rows) || [];
@@ -128,15 +129,13 @@ const idx = D.indexes || [];
 // 上排 3 個：S&P / Nasdaq / Dow Jones；下排 2 個：Russell 2000 / SOX
 const idxTop = idx.slice(0, 3);
 const idxBottom = idx.slice(3);
-const drawIndex = (it, cx, yLabel, yPct) => {
-  svg.push(t(cx, yLabel, it.label, { size: 24, fill: C.gray, anchor: 'middle' }));
-  svg.push(t(cx, yPct, pctStr(it.pct), { size: 58, weight: 700, fill: pctColor(it.pct), anchor: 'middle' }));
+const idxCol = CW / 3;           // 三等欄；下排兩個佔前兩欄，跟上排左對齊
+const drawIndex = (it, x, yLabel, yPct) => {
+  svg.push(t(x, yLabel, it.label, { size: 24, fill: C.gray, anchor: 'start' }));
+  svg.push(t(x, yPct, pctStr(it.pct), { size: 58, weight: 700, fill: pctColor(it.pct), anchor: 'start' }));
 };
-// 上排：三等分，每格中心
-idxTop.forEach((it, i) => drawIndex(it, M + CW * (i + 0.5) / 3, 258, 328));
-// 下排：兩個居中，間距比上排略寬
-const botGap = CW * 0.34;
-idxBottom.forEach((it, i) => drawIndex(it, M + CW / 2 + (i - 0.5) * botGap, 392, 462));
+idxTop.forEach((it, i) => drawIndex(it, M + idxCol * i, 258, 328));
+idxBottom.forEach((it, i) => drawIndex(it, M + idxCol * i, 392, 462));
 
 // ---------- 成交額榜（單列 20 行）----------
 function sectionLabel(x, y, label) {
@@ -155,7 +154,7 @@ rows.forEach((r, i) => {
 
   svg.push(t(cx + RANK_OFF, mid + 8, String(i + 1), { size: 21, fill: C.dim, anchor: 'end' }));
   svg.push(logoAt(r.ticker, cx + LOGO_OFF, mid, LOGO_S));
-  svg.push(t(cx + TICKER_OFF, mid + 10, r.ticker, { size: 30, weight: 700 }));
+  svg.push(t(cx + TICKER_OFF, mid + 9, r.ticker, { size: TICKER_SIZE, weight: 700 }));
   // 條長 = 成交額；顏色 = 當日漲跌方向
   const bw = Math.max(6, Math.round((r.dollar_volume || 0) / maxDV * BAR_MAX));
   svg.push(`<rect x="${cx + BAR_OFF}" y="${mid - 6}" width="${BAR_MAX}" height="12" rx="2" fill="${C.track}"/>`);
