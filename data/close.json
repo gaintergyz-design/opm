@@ -1,42 +1,42 @@
 {
-  "session": "2026-12-17",
-  "generated_at": "2026-12-18 15:43",
+  "session": "2026-12-18",
+  "generated_at": "2026-12-18 23:44",
   "timezone": "ET",
   "source": "Yahoo Finance · Nasdaq",
   "indexes": [
     {
       "label": "S&P 500",
-      "last": 7196.6,
-      "prev_close": 6974.08,
-      "pct": 3.19,
+      "last": 7301.33,
+      "prev_close": 7196.6,
+      "pct": 1.46,
       "src": "yahoo-chart"
     },
     {
       "label": "Nasdaq",
-      "last": 24420.18,
-      "prev_close": 23448.5,
-      "pct": 4.14,
+      "last": 24888.18,
+      "prev_close": 24420.18,
+      "pct": 1.92,
       "src": "yahoo-chart"
     },
     {
       "label": "Dow Jones",
-      "last": 48973.79,
-      "prev_close": 47916.4,
-      "pct": 2.21,
+      "last": 49574.63,
+      "prev_close": 48973.79,
+      "pct": 1.23,
       "src": "yahoo-chart"
     },
     {
       "label": "Russell 2000",
-      "last": 2667.86,
-      "prev_close": 2606.77,
-      "pct": 2.34,
+      "last": 2687.17,
+      "prev_close": 2667.86,
+      "pct": 0.72,
       "src": "yahoo-chart"
     },
     {
       "label": "SOX",
-      "last": 10180.03,
-      "prev_close": 9369.93,
-      "pct": 8.65,
+      "last": 10194.41,
+      "prev_close": 10180.03,
+      "pct": 0.14,
       "src": "yahoo-chart"
     }
   ],
@@ -47,164 +47,164 @@
     "ranked_within": "top 100 most-traded stocks on Nasdaq/NYSE/AMEX (market cap > $2B)",
     "rows": [
       {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "last": 137.77,
-        "pct": 11.75,
-        "dollar_volume": 52633684554,
-        "volume": 382040245
-      },
-      {
-        "ticker": "MU",
-        "name": "Micron Technology, Inc.",
-        "last": 859.81,
-        "pct": 7.24,
-        "dollar_volume": 41550783407,
-        "volume": 48325541
-      },
-      {
-        "ticker": "AAPL",
-        "name": "Apple Inc.",
-        "last": 328.73,
-        "pct": 0.66,
-        "dollar_volume": 20303225415,
-        "volume": 61762618
-      },
-      {
         "ticker": "ANT",
         "name": "Anthropic, PBC",
-        "last": 137.5,
-        "pct": 4.64,
-        "dollar_volume": 18511941938,
-        "volume": 134632305
+        "last": 155.07,
+        "pct": 12.78,
+        "dollar_volume": 86864496104,
+        "volume": 560163127
       },
       {
         "ticker": "SPCX",
         "name": "Space Exploration Technologies",
-        "last": 152.41,
-        "pct": 3.53,
-        "dollar_volume": 17270568070,
-        "volume": 113316502
+        "last": 154.0,
+        "pct": 1.04,
+        "dollar_volume": 59013276168,
+        "volume": 383203092
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "last": 806.37,
+        "pct": -6.22,
+        "dollar_volume": 56281305368,
+        "volume": 69795882
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "last": 141.22,
+        "pct": 2.5,
+        "dollar_volume": 53020279775,
+        "volume": 375444553
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "last": 337.76,
+        "pct": 2.75,
+        "dollar_volume": 49098516176,
+        "volume": 145365100
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom Inc.",
-        "last": 389.05,
-        "pct": 7.87,
-        "dollar_volume": 15966357950,
-        "volume": 41039347
-      },
-      {
-        "ticker": "AMD",
-        "name": "Advanced Micro Devices, Inc.",
-        "last": 507.18,
-        "pct": 11.6,
-        "dollar_volume": 15701214028,
-        "volume": 30957873
+        "last": 391.05,
+        "pct": 0.51,
+        "dollar_volume": 38740768209,
+        "volume": 99068580
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "last": 439.2,
-        "pct": 4.0,
-        "dollar_volume": 15408608198,
-        "volume": 35083352
+        "last": 452.15,
+        "pct": 2.95,
+        "dollar_volume": 28097402662,
+        "volume": 62141773
       },
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "last": 259.43,
-        "pct": 3.65,
-        "dollar_volume": 12285684083,
-        "volume": 47356451
-      },
-      {
-        "ticker": "META",
-        "name": "Meta Platforms, Inc.",
-        "last": 703.8,
-        "pct": 3.82,
-        "dollar_volume": 11927150802,
-        "volume": 16946790
-      },
-      {
-        "ticker": "SNDK",
-        "name": "Sandisk Corporation",
-        "last": 96.55,
-        "pct": 4.93,
-        "dollar_volume": 10202348805,
-        "volume": 105669071
-      },
-      {
-        "ticker": "GOOGL",
-        "name": "Alphabet Inc.",
-        "last": 279.92,
-        "pct": 5.23,
-        "dollar_volume": 9832933468,
-        "volume": 35127656
+        "last": 264.38,
+        "pct": 1.91,
+        "dollar_volume": 23670969045,
+        "volume": 89533887
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "last": 376.03,
-        "pct": 3.43,
-        "dollar_volume": 9701461567,
-        "volume": 25799701
+        "last": 393.33,
+        "pct": 4.6,
+        "dollar_volume": 22470508270,
+        "volume": 57128895
       },
       {
-        "ticker": "MRNA",
-        "name": "Moderna, Inc.",
-        "last": 242.05,
-        "pct": 9.61,
-        "dollar_volume": 9136636661,
-        "volume": 37746898
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "last": 512.84,
+        "pct": 1.12,
+        "dollar_volume": 17868400512,
+        "volume": 34842057
       },
       {
-        "ticker": "GOOG",
+        "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "last": 275.29,
-        "pct": 5.09,
-        "dollar_volume": 7523027117,
-        "volume": 27327644
+        "last": 282.49,
+        "pct": 0.92,
+        "dollar_volume": 16222948716,
+        "volume": 57428400
       },
       {
-        "ticker": "INTC",
-        "name": "Intel Corporation",
-        "last": 58.59,
-        "pct": 9.21,
-        "dollar_volume": 6712210840,
-        "volume": 114562397
+        "ticker": "LNG",
+        "name": "Cheniere Energy, Inc.",
+        "last": 306.63,
+        "pct": 0.31,
+        "dollar_volume": 15092446346,
+        "volume": 49220384
       },
       {
-        "ticker": "MRVL",
-        "name": "Marvell Technology, Inc.",
-        "last": 176.69,
-        "pct": 11.02,
-        "dollar_volume": 5707981193,
-        "volume": 32305975
-      },
-      {
-        "ticker": "ORCL",
-        "name": "Oracle Corporation",
-        "last": 120.01,
-        "pct": 6.75,
-        "dollar_volume": 5566489715,
-        "volume": 46383549
+        "ticker": "SNDK",
+        "name": "Sandisk Corporation",
+        "last": 92.32,
+        "pct": -4.38,
+        "dollar_volume": 12531510061,
+        "volume": 135739927
       },
       {
         "ticker": "CSCO",
         "name": "Cisco Systems, Inc.",
-        "last": 125.22,
-        "pct": 4.22,
-        "dollar_volume": 5201356304,
-        "volume": 41537744
+        "last": 130.97,
+        "pct": 4.59,
+        "dollar_volume": 10582758301,
+        "volume": 80802919
       },
       {
-        "ticker": "SHOP",
-        "name": "Shopify Inc.",
-        "last": 166.63,
-        "pct": -0.97,
-        "dollar_volume": 4584966585,
-        "volume": 27515853
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "last": 58.8,
+        "pct": 0.36,
+        "dollar_volume": 8995829464,
+        "volume": 152990297
+      },
+      {
+        "ticker": "TXN",
+        "name": "Texas Instruments Incorporated",
+        "last": 299.9,
+        "pct": 3.1,
+        "dollar_volume": 8666765415,
+        "volume": 28898851
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir Technologies Inc.",
+        "last": 204.26,
+        "pct": 4.86,
+        "dollar_volume": 8595410727,
+        "volume": 42080734
+      },
+      {
+        "ticker": "WMT",
+        "name": "Walmart Inc.",
+        "last": 121.78,
+        "pct": 1.38,
+        "dollar_volume": 8131785823,
+        "volume": 66774395
+      },
+      {
+        "ticker": "KMB",
+        "name": "Kimberly-Clark Corporation",
+        "last": 102.83,
+        "pct": 0.53,
+        "dollar_volume": 7856571597,
+        "volume": 76403497
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike Holdings, Inc.",
+        "last": 255.14,
+        "pct": 5.82,
+        "dollar_volume": 6462104275,
+        "volume": 25327680
       }
     ]
   },
