@@ -1,0 +1,27 @@
+{
+  "stem": "bofa-contrarian-20261220",
+  "eyebrow": "BOFA GLOBAL RESEARCH · MARKET BREADTH",
+  "headline": ["Bull & Bear Indicator", "Falls to 5.6"],
+  "subtitle": "Contrarian buy signal triggered — but is it time to bottom-fish?",
+  "bigs": [
+    { "value": "5.6", "label": "NEUTRAL", "sub": "down from 6.0", "tone": "gold" },
+    { "value": "91%", "label": "BELOW 50- & 200-DMA", "sub": "first time since 1952", "tone": "orange" },
+    { "value": "75%", "label": "1M WIN RATE", "sub": "83% at three months", "tone": "teal" }
+  ],
+  "pcts": [
+    { "label": "Equity flows", "pct": 97, "tone": "hot" },
+    { "label": "FM positioning", "pct": 97, "tone": "hot" },
+    { "label": "Credit technicals", "pct": 42, "tone": "mid" },
+    { "label": "Hedge fund pos.", "pct": 48, "tone": "mid" },
+    { "label": "Bond flows", "pct": 22, "tone": "cool" },
+    { "label": "Global breadth", "pct": 12, "tone": "cool" }
+  ],
+  "flows": [
+    { "label": "US equities", "value": "+$50.8B", "sub": "11 straight weeks", "tone": "teal" },
+    { "label": "IG bonds", "value": "-$3.7B", "sub": "5th week of outflows", "tone": "orange" },
+    { "label": "Cash level", "value": "3.5%", "sub": "sell signal", "tone": "orange" }
+  ],
+  "takeaway": "Positioning, earnings and policy do not support a durable rally — a 3-month tactical window, not a trend reversal.",
+  "as_of": "Data as of Dec 15, 2026",
+  "caption": "$SPX BofA's Bull & Bear indicator just fell to 5.6, triggering a contrarian buy signal.\n91% of global indices are below both their 50- and 200-day moving averages, the first time since 1952. Historical win rate after a signal: 75% at one month, 83% at three.\nBut equity flows (+$50.8B last week) and fund manager positioning both sit at the 97th percentile. Positioning, earnings and policy do not support a durable rally.\nTactical window, not a trend reversal. Are you buying this dip?"
+}
