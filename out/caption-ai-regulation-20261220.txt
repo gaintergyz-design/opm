@@ -1,0 +1,3 @@
+Both parties just moved on AI regulation. 4 state AGs (2D/2R) sue 5 US + 4 Chinese AI labs. House Dems drop an "AI Bill of Rights" with 10 principles.
+Both want safety review before every powerful new model, a cap on recursive self-improvement, and 10% of compute spent on safety. Senate needs 60 to break a filibuster, 67 to override a veto.
+Will 2027 finally be the year Washington actually acts on AI?
