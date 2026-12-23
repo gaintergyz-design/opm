@@ -1,0 +1,28 @@
+{
+  "stem": "opm-jefferies-jpmorgan-cuts-20261223",
+  "eyebrow": "WALL STREET CUTS  ·  S&P 500 TARGETS",
+  "headline": ["Two banks cut S&P targets", "What are they worried about?"],
+  "banks": [
+    {
+      "firm": "JEFFERIES", "tone": "teal",
+      "from": 9000, "to": 8200, "delta": -800,
+      "section": "WHAT JEFFERIES WATCHES",
+      "points": [
+        {"tag": "FUNDAMENTALS", "text": "Still bullish on US corporate fundamentals"},
+        {"tag": "VALUATION", "text": "US equity valuations remain elevated"},
+        {"tag": "AI CAPEX", "text": "Slower AI capex growth in 2028–29 could drag the market"}
+      ]
+    },
+    {
+      "firm": "JPMORGAN", "tone": "orange",
+      "from": 8200, "to": 7700, "delta": -500,
+      "section": "WHAT JPMORGAN FEARS",
+      "points": [
+        {"tag": "FED POLICY", "text": "Further Fed tightening could turn sentiment pressure into a real-economy growth drag"},
+        {"tag": "AI FINANCING", "text": "Harder AI funding or tougher rules may delay 2027–28 projects"},
+        {"tag": "2028 EPS", "text": "Consensus sees +16% EPS growth in 2028; JPM sees a possible slight decline"}
+      ]
+    }
+  ],
+  "meta": "As of Dec 23, 2026"
+}
