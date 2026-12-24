@@ -1,0 +1,96 @@
+{
+  "stem": "ai-hardware-bank-picks-20261224",
+  "as_of": "Dec 23, 2026",
+  "eyebrow": "2027 OUTLOOK",
+  "headline": [
+    "Broadcom leads",
+    "6 of 7 bank lists"
+  ],
+  "subtitle": "2027 AI hardware stock picks",
+  "groups": [
+    {
+      "bank": "J.P. Morgan",
+      "stocks": [
+        { "ticker": "AVGO", "name": "Broadcom" },
+        { "ticker": "KLAC", "name": "KLA" },
+        { "ticker": "SNPS", "name": "Synopsys" },
+        { "ticker": "MKSI", "name": "MKS Instruments" },
+        { "ticker": "ALAB", "name": "Astera Labs" },
+        { "ticker": "ANET", "name": "Arista Networks" },
+        { "ticker": "ADI", "name": "Analog Devices" },
+        { "ticker": "TXN", "name": "Texas Instruments" },
+        { "ticker": "COHR", "name": "Coherent" }
+      ]
+    },
+    {
+      "bank": "Bank of America",
+      "stocks": [
+        { "ticker": "AVGO", "name": "Broadcom" },
+        { "ticker": "SNPS", "name": "Synopsys" },
+        { "ticker": "COHR", "name": "Coherent" },
+        { "ticker": "MU", "name": "Micron" },
+        { "ticker": "MRVL", "name": "Marvell" }
+      ]
+    },
+    {
+      "bank": "Citi",
+      "stocks": [
+        { "ticker": "AVGO", "name": "Broadcom" },
+        { "ticker": "SNPS", "name": "Synopsys" },
+        { "ticker": "ENTG", "name": "Entegris" },
+        { "ticker": "TXN", "name": "Texas Instruments" },
+        { "ticker": "KLAC", "name": "KLA" }
+      ]
+    },
+    {
+      "bank": "Wells Fargo",
+      "stocks": [
+        { "ticker": "AVGO", "name": "Broadcom" },
+        { "ticker": "SNPS", "name": "Synopsys" },
+        { "ticker": "ADI", "name": "Analog Devices" },
+        { "ticker": "CDNS", "name": "Cadence" },
+        { "ticker": "AMD", "name": "AMD" },
+        { "ticker": "MPWR", "name": "Monolithic Power" },
+        { "ticker": "ASML", "name": "ASML" },
+        { "ticker": "ALGM", "name": "Allegro MicroSystems" }
+      ]
+    },
+    {
+      "bank": "Cantor Fitzgerald",
+      "stocks": [
+        { "ticker": "AVGO", "name": "Broadcom" },
+        { "ticker": "STX", "name": "Seagate" },
+        { "ticker": "WDC", "name": "Western Digital" },
+        { "ticker": "MU", "name": "Micron" },
+        { "ticker": "AMD", "name": "AMD" },
+        { "ticker": "MKSI", "name": "MKS Instruments" },
+        { "ticker": "ASML", "name": "ASML" },
+        { "ticker": "NXPI", "name": "NXP Semiconductors" },
+        { "ticker": "TER", "name": "Teradyne" }
+      ]
+    },
+    {
+      "bank": "Morgan Stanley",
+      "stocks": [
+        { "ticker": "SNX", "name": "TD Synnex" },
+        { "ticker": "STX", "name": "Seagate" },
+        { "ticker": "WDC", "name": "Western Digital" },
+        { "ticker": "P", "name": "Pure Storage" },
+        { "ticker": "CDW", "name": "CDW" }
+      ]
+    },
+    {
+      "bank": "Goldman Sachs",
+      "stocks": [
+        { "ticker": "AVGO", "name": "Broadcom" },
+        { "ticker": "LRLC", "name": "Lattice Semiconductor" },
+        { "ticker": "AMAT", "name": "Applied Materials" },
+        { "ticker": "NVDA", "name": "NVIDIA" },
+        { "ticker": "ADI", "name": "Analog Devices" },
+        { "ticker": "MU", "name": "Micron" }
+      ]
+    }
+  ],
+  "caption": "$AVGO is on 6 of 7 bank lists 🔥\nJ.P. Morgan, BofA, Citi, Wells Fargo, Cantor and Goldman all pick Broadcom for 2027.\nWhich bank's AI hardware list is strongest?\nSee the chart here 👇",
+  "notes": "Source: user-provided Futu NiuNiu reference image. Names transcribed from the image; no ratings, targets or rankings added. J.P. Morgan category labels removed per user request. Stock tiles arranged in five left-aligned columns per bank. Standard OPM disclaimer used."
+}
