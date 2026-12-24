@@ -1,0 +1,30 @@
+{
+  "stem": "santa-claus-rally-20261224",
+  "eyebrow": "SANTA CLAUS RALLY · S&P 500 · 2016–2025",
+  "title_top": "Will Wall Street get its",
+  "title_big": "Santa Claus rally?",
+  "subtitle": [
+    "Santa Claus Rally: last 5 trading days of December + first 2 of January.",
+    "Since 1950, those 7 days have averaged a +1.2% gain."
+  ],
+  "chart_title": "S&P 500 SANTA RALLY RETURNS",
+  "avg_label": "10-YEAR AVG",
+  "avg_value": "+0.48%",
+  "streak_up": { "years": "2016–2022", "big": ["7 straight gains"] },
+  "streak_down": { "years": "2023–2025", "big": ["3 straight", "declines"] },
+  "rows": [
+    { "year": 2016, "v": 0.40 },
+    { "year": 2017, "v": 1.10 },
+    { "year": 2018, "v": 1.30 },
+    { "year": 2019, "v": 0.30 },
+    { "year": 2020, "v": 1.00 },
+    { "year": 2021, "v": 1.40 },
+    { "year": 2022, "v": 0.80 },
+    { "year": 2023, "v": -0.88 },
+    { "year": 2024, "v": -0.53 },
+    { "year": 2025, "v": -0.11 }
+  ],
+  "meta": "S&P 500 Santa Claus Rally windows, 2016–2025",
+  "caption": "$SPY Wall Street wants its Santa Claus rally 🎄\n7 straight gains (2016-2022), then 3 straight declines (2023-2025).\nLast 10 averaged +0.48%, vs +1.2% since 1950.\nDoes Santa show up this year? 🧦\nSee the chart here 👇",
+  "notes": "Remake of Futu reference graphic (2026-12-24): S&P 500 Santa Claus Rally returns 2016-2025 = last 5 trading days of Dec + first 2 of Jan. Values reproduced from the reference as-is (sum 4.78% / 10 = 0.48% avg). Up years carry a Christmas tree, down years a Christmas stocking, per Azhe's request."
+}
