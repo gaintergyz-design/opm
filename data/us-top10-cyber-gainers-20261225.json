@@ -1,0 +1,88 @@
+{
+  "stem": "us-top10-cyber-gainers-20261225",
+  "eyebrow": "US CYBERSECURITY · 2026 YTD RANKING",
+  "title_top": "2026 US CYBERSECURITY",
+  "title_big": [
+    "TOP 10",
+    "GAINERS"
+  ],
+  "col_labels": {
+    "left": "TICKER / COMPANY",
+    "right": "YTD GAIN"
+  },
+  "rows": [
+    {
+      "rank": 1,
+      "tk": "BB",
+      "name": "BlackBerry",
+      "value": "+244.59%",
+      "val": 244.59
+    },
+    {
+      "rank": 2,
+      "tk": "PANW",
+      "name": "Palo Alto Networks",
+      "value": "+171.96%",
+      "val": 171.96
+    },
+    {
+      "rank": 3,
+      "tk": "OKTA",
+      "name": "Okta",
+      "value": "+166.53%",
+      "val": 166.53
+    },
+    {
+      "rank": 4,
+      "tk": "FTNT",
+      "name": "Fortinet",
+      "value": "+154.55%",
+      "val": 154.55
+    },
+    {
+      "rank": 5,
+      "tk": "TENB",
+      "name": "Tenable",
+      "value": "+140.63%",
+      "val": 140.63
+    },
+    {
+      "rank": 6,
+      "tk": "S",
+      "name": "SentinelOne",
+      "value": "+130.47%",
+      "val": 130.47
+    },
+    {
+      "rank": 7,
+      "tk": "NTSK",
+      "name": "Netskope",
+      "value": "+128.11%",
+      "val": 128.11
+    },
+    {
+      "rank": 8,
+      "tk": "CRWD",
+      "name": "CrowdStrike",
+      "value": "+121.55%",
+      "val": 121.55
+    },
+    {
+      "rank": 9,
+      "tk": "RDWR",
+      "name": "Radware",
+      "value": "+100.46%",
+      "val": 100.46
+    },
+    {
+      "rank": 10,
+      "tk": "FSLY",
+      "name": "Fastly",
+      "value": "+99.80%",
+      "val": 99.8
+    }
+  ],
+  "meta": "Dec 31, 2025 – Dec 24, 2026 close · US-listed cybersecurity · Mkt cap > $10B",
+  "caption": "$BB +244.59% YTD — BlackBerry tops the 2026 cybersecurity leaderboard 🔐\n$PANW +171.96% | $OKTA +166.53% | $FTNT +154.55% | $TENB +140.63%\nNine of the top 10 more than doubled this year.\nWhich name keeps running in 2027?\nSee the chart here 👇",
+  "notes": "OPM rebuild of the Eastmoney International (东方财富国际) 2026 US cybersecurity top-10 gainers reference image supplied by A-Ze (2026-12-25). Values restated verbatim from the reference (YTD Dec 31, 2025 – Dec 24, 2026 close, US-listed cybersecurity, mkt cap > $10B). All Chinese translated to English; no Chinese on card; no clock times so no ET conversion applies. Only reference elements reproduced: two-line title, column labels (Ticker / Company, YTD Gain), 10 ranked rows with badge + ticker + company + proportional teal bar + YTD %, screening meta. No Eastmoney logo, no QR code, no added modules. Badges normalized from real logos (repo assets/logos + CMC/FMP) into assets/cyber-top10."
+}
