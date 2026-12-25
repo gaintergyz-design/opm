@@ -1,0 +1,23 @@
+{
+  "stem": "sp500-2027-target-tree-20261225",
+  "eyebrow": "2026 CALLS · S&P 500 END-2027 TARGETS",
+  "title_top": "S&P 500 forecasts",
+  "title_big": "How high in 2027?",
+  "title_one_line": "S&P 500 forecasts: How high in 2027?",
+  "header_left": "FIRM",
+  "header_right": "2027 YEAR-END TARGET",
+  "rows": [
+    { "firm": "Deutsche Bank", "target": "9,000" },
+    { "firm": "Morgan Stanley", "target": "8,700" },
+    { "firm": "Goldman Sachs", "target": "8,700" },
+    { "firm": "Barclays", "target": "8,700" },
+    { "firm": "HSBC", "target": "8,500" },
+    { "firm": "Citi", "target": "8,300" },
+    { "firm": "UBS", "target": "8,200" },
+    { "firm": "BofA", "target": "7,800" },
+    { "firm": "JPMorgan", "target": "7,700" }
+  ],
+  "meta": "As of Dec 17, 2026 · SPX 7,197",
+  "caption": "$SPY Wall Street's 2027 target tree 🎄\nDeutsche Bank tops it at 9,000 — Morgan Stanley, Goldman Sachs & Barclays at 8,700, down to JPMorgan at 7,700.\nIs 9,000 realistic for 2027?\nSee the chart here 👇",
+  "notes": "Remake of user's OPM-style S&P 500 end-2027 targets graphic into official OPM format (M=60, OPM wordmark, unified footer, no watermark). Middle content area rebuilt as a decorated Christmas tree: 9 forecast rows = 9 pine bough tiers, Deutsche Bank 9,000 at the tree top under the golden star. White firm names and target numbers directly on dark emerald foliage (no white pill backgrounds); strategists and upside percentages removed per user request. All firm names and targets reproduced verbatim from the reference."
+}
