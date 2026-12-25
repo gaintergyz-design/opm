@@ -2,31 +2,31 @@
   "handle": "@onepagemarket",
   "disclaimer": "For informational purposes only. Not investment advice. The relevant data and content are obtained from public sources and for reference only. All third-party trademarks, brand names and logos displayed are for identification purposes only and remain the property of their respective owners.",
   "source": "Nasdaq official calendar & screener",
-  "generated_at": "2026-12-19 00:49",
-  "week_label": "Dec 14 – Dec 18",
+  "generated_at": "2026-12-25 23:58",
+  "week_label": "Dec 21 – Dec 25",
   "ondeck": {
-    "session": "2026-12-21",
+    "session": "2026-12-28",
     "slot": "next session",
     "prev_close": [
       {
         "label": "S&P 500",
-        "pct": 1.46
+        "pct": 0.71
       },
       {
         "label": "Nasdaq",
-        "pct": 1.92
+        "pct": 0.63
       },
       {
         "label": "Dow Jones",
-        "pct": 1.23
+        "pct": 0.86
       },
       {
         "label": "Russell 2000",
-        "pct": 0.72
+        "pct": 0.47
       },
       {
         "label": "SOX",
-        "pct": 0.14
+        "pct": -0.9
       }
     ],
     "econ": [],
@@ -41,92 +41,92 @@
     }
   },
   "winners": {
-    "from": "2026-12-14",
-    "to": "2026-12-18",
-    "universe": 1810,
+    "from": "2026-12-21",
+    "to": "2026-12-25",
+    "universe": 1809,
     "is_demo": false,
     "gainers": [
       {
-        "ticker": "CRWV",
-        "pct": 40.35
+        "ticker": "XIFR",
+        "pct": 96.0
       },
       {
-        "ticker": "CBRS",
-        "pct": 39.68
+        "ticker": "MAAS",
+        "pct": 26.63
       },
       {
-        "ticker": "FRVO",
-        "pct": 36.38
+        "ticker": "USAR",
+        "pct": 17.21
       },
       {
-        "ticker": "JBL",
-        "pct": 34.05
+        "ticker": "MP",
+        "pct": 15.99
       },
       {
-        "ticker": "LBTYB",
-        "pct": 33.86
+        "ticker": "MSTR",
+        "pct": 13.66
       },
       {
-        "ticker": "QNT",
-        "pct": 33.29
+        "ticker": "ALM",
+        "pct": 12.65
       },
       {
-        "ticker": "CECO",
-        "pct": 33.22
+        "ticker": "AMC",
+        "pct": 10.76
       },
       {
-        "ticker": "TWST",
-        "pct": 32.58
+        "ticker": "AGLT",
+        "pct": 10.45
       },
       {
-        "ticker": "RGTI",
-        "pct": 32.36
+        "ticker": "SA",
+        "pct": 9.84
       },
       {
-        "ticker": "RBRK",
-        "pct": 31.84
+        "ticker": "GME",
+        "pct": 9.35
       }
     ],
     "losers": [
       {
-        "ticker": "SLS",
-        "pct": -23.66
+        "ticker": "RGTI",
+        "pct": -15.65
       },
       {
-        "ticker": "IBRX",
-        "pct": -14.51
+        "ticker": "ASTS",
+        "pct": -15.23
       },
       {
-        "ticker": "PRAX",
-        "pct": -13.47
+        "ticker": "IONQ",
+        "pct": -14.38
       },
       {
-        "ticker": "LEN-B",
+        "ticker": "AXTI",
+        "pct": -13.49
+      },
+      {
+        "ticker": "CDNS",
+        "pct": -13.27
+      },
+      {
+        "ticker": "QBTS",
         "pct": -12.49
       },
       {
-        "ticker": "LEN",
+        "ticker": "TWST",
         "pct": -12.16
       },
       {
-        "ticker": "ZGN",
-        "pct": -11.42
+        "ticker": "PL",
+        "pct": -11.1
       },
       {
-        "ticker": "WRBY",
-        "pct": -11.41
+        "ticker": "CDNA",
+        "pct": -11.04
       },
       {
-        "ticker": "ACI",
-        "pct": -10.74
-      },
-      {
-        "ticker": "WIX",
-        "pct": -10.28
-      },
-      {
-        "ticker": "IEP",
-        "pct": -10.06
+        "ticker": "MXL",
+        "pct": -10.58
       }
     ]
   },
@@ -134,25 +134,28 @@
     "days": [
       {
         "day": "Mon",
-        "date": "Dec 14",
-        "count": 0,
-        "econ": [
-          "FOMC Member Musalem Speaks"
-        ],
-        "before": [],
-        "after": []
-      },
-      {
-        "day": "Tue",
-        "date": "Dec 15",
+        "date": "Dec 21",
         "count": 0,
         "econ": [],
         "before": [],
         "after": []
       },
       {
+        "day": "Tue",
+        "date": "Dec 22",
+        "count": 0,
+        "econ": [
+          "CB Consumer Confidence",
+          "Richmond Manufacturing Index",
+          "ADP Weekly Employment Change",
+          "API Weekly Statistical Bulletin"
+        ],
+        "before": [],
+        "after": []
+      },
+      {
         "day": "Wed",
-        "date": "Dec 16",
+        "date": "Dec 23",
         "count": 0,
         "econ": [],
         "before": [],
@@ -160,7 +163,7 @@
       },
       {
         "day": "Thu",
-        "date": "Dec 17",
+        "date": "Dec 24",
         "count": 0,
         "econ": [],
         "before": [],
@@ -168,7 +171,7 @@
       },
       {
         "day": "Fri",
-        "date": "Dec 18",
+        "date": "Dec 25",
         "count": 0,
         "econ": [],
         "before": [],
