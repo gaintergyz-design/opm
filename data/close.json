@@ -1,6 +1,6 @@
 {
   "session": "2026-12-24",
-  "generated_at": "2026-12-25 00:18",
+  "generated_at": "2026-12-26 00:05",
   "timezone": "ET",
   "source": "Yahoo Finance · Nasdaq",
   "indexes": [
@@ -21,7 +21,7 @@
     {
       "label": "Dow Jones",
       "last": 50539.15,
-      "prev_close": 50106.46,
+      "prev_close": 50106.5,
       "pct": 0.86,
       "src": "yahoo-chart"
     },
@@ -111,14 +111,6 @@
         "volume": 9151990
       },
       {
-        "ticker": "META",
-        "name": "Meta Platforms, Inc.",
-        "last": 736.89,
-        "pct": 0.91,
-        "dollar_volume": 3968232971,
-        "volume": 5385109
-      },
-      {
         "ticker": "AVGO",
         "name": "Broadcom Inc.",
         "last": 398.38,
@@ -205,6 +197,14 @@
         "pct": 1.63,
         "dollar_volume": 1233975727,
         "volume": 9261996
+      },
+      {
+        "ticker": "MRVL",
+        "name": "Marvell Technology, Inc.",
+        "last": 160.61,
+        "pct": -2.41,
+        "dollar_volume": 1202343645,
+        "volume": 7486107
       }
     ]
   },
