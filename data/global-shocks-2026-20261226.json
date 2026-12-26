@@ -1,0 +1,75 @@
+{
+  "stem": "global-shocks-top10-20261226",
+  "eyebrow": "2026 YEAR IN REVIEW · GLOBAL MARKETS",
+  "title_top": "10 shocks that rewrote 2026",
+  "title_big": ["TOP 10 ", "SHOCKS"],
+  "col_labels": {
+    "left": "CHRONOLOGICAL · JAN–DEC 2026",
+    "right": "HEADLINE MOVE"
+  },
+  "rows": [
+    {
+      "title": "Venezuela default bonds",
+      "sub": "JAN 5 · Maduro seized, restructuring bets",
+      "value": "+30%",
+      "tone": "up"
+    },
+    {
+      "title": "Greenland tariff · Sell America",
+      "sub": "JAN 20 · Tariff threat pulled, stocks rebound",
+      "value": "-2.06%",
+      "tone": "down"
+    },
+    {
+      "title": "Silver & gold flash crash",
+      "sub": "JAN 30 · Silver futures; gold -9% in a day",
+      "value": "-30%",
+      "tone": "down"
+    },
+    {
+      "title": "Hormuz blockade · Oil spike",
+      "sub": "APR 2 · Brent spot vs futures gap >$30",
+      "value": "$141.37",
+      "tone": "neutral"
+    },
+    {
+      "title": "KOSPI circuit breakers",
+      "sub": "JUL · Two circuit breaks, -22.4% on the month",
+      "value": "+17.91%",
+      "tone": "up"
+    },
+    {
+      "title": "Japan's FX intervention",
+      "sub": "JUL–AUG · First US-Japan joint since 1998",
+      "value": "¥27T+",
+      "tone": "neutral"
+    },
+    {
+      "title": "Fed hike · Bond rout",
+      "sub": "OCT 1 · 10Y yield at a 24-year high",
+      "value": "5.342%",
+      "tone": "neutral"
+    },
+    {
+      "title": "AI credit squeeze · $SOX",
+      "sub": "OCT · CoreWeave CDS 1,194.5 bps, 8-day slide",
+      "value": "-$1.6T",
+      "tone": "down"
+    },
+    {
+      "title": "Data center backlash",
+      "sub": "NOV 5 · 40 of 41 local votes curb expansion",
+      "value": "-$2.5T",
+      "tone": "down"
+    },
+    {
+      "title": "Jensen Huang returns",
+      "sub": "NOV 23 · Back after 11 days, $952B added",
+      "value": "+31.48%",
+      "tone": "up"
+    }
+  ],
+  "meta": "Jan – Dec 2026 · Ordered by event date · Headline move shown for each shock",
+  "caption": "2026 gave Wall Street 10 heart attacks 💥\nSilver -30% in a day · $SOX -$1.6T on AI credit · $NVDA +31.48% after Jensen's 11-day exit\nWhich shock still haunts 2027?\nSee the chart 👇",
+  "notes": "OPM rebuild of the Futu News article '2026全球市場十大驚魂：暴跌、逼空、熔斷、閃崩，反轉比漲跌更刺激！' (2026-12-26). Ten events in chronological order, translated to English, key figures verbatim from the article, converted to $B/$T convention where applicable (¥27T+, $952B = 9520亿美元, $1.6T = 1.6万亿美元, $2.5T = 2.5万亿美元). All times/dates kept in the article's calendar dates; no ET timestamp involved. Card is all English, no Chinese."
+}
