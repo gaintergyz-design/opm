@@ -2,7 +2,7 @@
   "handle": "@onepagemarket",
   "disclaimer": "For informational purposes only. Not investment advice. The relevant data and content are obtained from public sources and for reference only. All third-party trademarks, brand names and logos displayed are for identification purposes only and remain the property of their respective owners.",
   "source": "Nasdaq official calendar & screener",
-  "generated_at": "2026-12-25 23:58",
+  "generated_at": "2026-12-26 00:27",
   "week_label": "Dec 21 – Dec 25",
   "ondeck": {
     "session": "2026-12-28",
@@ -144,12 +144,7 @@
         "day": "Tue",
         "date": "Dec 22",
         "count": 0,
-        "econ": [
-          "CB Consumer Confidence",
-          "Richmond Manufacturing Index",
-          "ADP Weekly Employment Change",
-          "API Weekly Statistical Bulletin"
-        ],
+        "econ": [],
         "before": [],
         "after": []
       },
