@@ -1,0 +1,53 @@
+{
+  "stem": "ai-2026-year-review-20261226",
+  "eyebrow": "2026 YEAR IN REVIEW · AI INDUSTRY",
+  "title_top": "Four stories that defined AI in 2026",
+  "title_big": ["THE", "AI YEAR"],
+  "sections": [
+    {
+      "num": "01",
+      "tag": "AGENT",
+      "logo": "openai",
+      "stat": "1 MIN",
+      "title": "Agents took over real work",
+      "desc1": "From booking flights to fixing a full draft autonomously",
+      "desc2": "Claude Code went mainstream; most tools landed in the last 8 months"
+    },
+    {
+      "num": "02",
+      "tag": "REVENUE",
+      "logo": "anthropic",
+      "stat": ">$30B",
+      "title": "Anthropic's 9-month revenue surge",
+      "desc1": "~$4B in all of 2025; >$30B in the first 3 quarters of 2026",
+      "desc2": "Enterprise + coding won; Claude Code, Cowork, Design drove the IPO"
+    },
+    {
+      "num": "03",
+      "tag": "SHOCK",
+      "logo": "nvda",
+      "stat": "#1 SHOCK",
+      "title": "Huang's exit and return",
+      "desc1": "Most shocking story of 2026, alongside new US chip export curbs",
+      "desc2": "Yet the industry's overall direction barely changed, both hosts said"
+    },
+    {
+      "num": "04",
+      "tag": "INFRA",
+      "logo": "spcx",
+      "stat": "2 IPOs",
+      "title": "SpaceX sells itself as AI infrastructure",
+      "desc1": "SpaceX + Anthropic IPOs months apart, both fueled by AI demand",
+      "desc2": "China's open-weight models (Kimi K3, GLM) closed in on the frontier"
+    }
+  ],
+  "tag_colors": {
+    "AGENT": { "color": "#2E7CF6", "soft": "#EAF2FF" },
+    "REVENUE": { "color": "#00A98C", "soft": "#E7F6F1" },
+    "SHOCK": { "color": "#F1541E", "soft": "#FEEDE7" },
+    "INFRA": { "color": "#7A5AF8", "soft": "#F0EBFF" }
+  },
+  "meta": "DEC 25, 2026 · FOUR STORIES THAT DEFINED AI",
+  "caption": "$ANT >$30B in 9 months vs ~$4B in all of 2025 🔥\n\nAgents took real work, Huang left & returned, SpaceX pitched AI infrastructure.\n\nWhich 2026 AI story mattered most? $NVDA $SPCX\nSee the chart here 👇",
+  "notes": "OPM rebuild of Futu News / Wall Street Insight article '載入AI史冊的2026年：Agent元年、Anthropic逆襲、黃仁勳風波與科技大突破' (2026-12-26). Four sections in article order, translated to English, all figures verbatim and in $B convention ($30B = 300亿美元, $4B = 40亿美元). No clock times in source (Dec 25 podcast special), so no ET conversion applies. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, real company logos only, category pill color keyed by category (tag_colors), grouped spacing gIn < gOut, MiSans font files explicit."
+}
