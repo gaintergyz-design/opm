@@ -1,0 +1,46 @@
+{
+  "stem": "db-ai-capex-cooldown-20261227",
+  "eyebrow": "DEUTSCHE BANK · US ECONOMY",
+  "title_top": "What if the AI capex boom cools?",
+  "title_big": ["AI", "COOLDOWN"],
+  "col_labels": {
+    "left": "2027 INDICATOR",
+    "base": "BASELINE",
+    "down": "DOWNSIDE"
+  },
+  "rows": [
+    {
+      "title": "Real GDP growth",
+      "sub": "Q4/Q4 · 0.8pp below base, near stall speed",
+      "base": "2.0%",
+      "down": "~1%"
+    },
+    {
+      "title": "AI-related capex growth",
+      "sub": "2026: 39% · 2028: 22% vs 4.1%",
+      "base": "33%",
+      "down": "6.1%"
+    },
+    {
+      "title": "Software investment",
+      "sub": "~25% of nonresidential fixed investment",
+      "base": ">10%",
+      "down": "1.0%"
+    },
+    {
+      "title": "Core PCE inflation",
+      "sub": "Year-end · AI added ~30–40bps to prices",
+      "base": "2.5%",
+      "down": "2.0–2.25%"
+    },
+    {
+      "title": "Fed policy rate",
+      "sub": "Policy rule: 100–150bps below base",
+      "base": "4.5–4.75%",
+      "down": "3.2–3.8%"
+    }
+  ],
+  "meta": "DEC 21, 2026 · 2027 DOWNSIDE SCENARIO",
+  "caption": "$SPY What if AI capex suddenly cools? 🔥\n\nDeutsche Bank's downside case: 2027 GDP ~1% vs 2.0% base, AI capex growth 6.1% vs 33%, Fed policy rate 100–150bps lower.\n\nIs an AI spending slowdown the biggest risk to the US economy? $NVDA $QQQ\nSee the chart here 👇",
+  "notes": "OPM rebuild of Futu News / Wall Street Insight article 'AI一旦「熄火」美國經濟會怎樣？德銀推演：GDP驟降，聯儲局或被迫減息100-150點子！' (2026-12-26 17:18 Beijing; Deutsche Bank Matthew Luzzetti team report 'The downside: What happens if AI capex cools?' dated 2026-12-21, no clock time in source so no ET conversion applies). Figures cross-checked against multiple secondary reports (Wall Street Insight / Gelonghui / SHMET / itiger); all are second-hand transcriptions of the DB report (original PDF not obtained, needs verification against source). GDP downside written '~1%' to match 'toward 1% / near 1%' wording; baseline 2.0% Q4/Q4. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, grouped spacing gIn < gOut, MiSans font files explicit."
+}
