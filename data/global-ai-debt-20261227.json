@@ -1,0 +1,29 @@
+{
+  "stem": "global-ai-debt-20261227",
+  "eyebrow": "GLOBAL BOND MARKET · AI DEBT",
+  "title_top": "Record global bond issuance",
+  "title_big": ["AI SHARE", "44%"],
+  "subtitle": [
+    "Q1–Q3: global IG corporate issuance +14%; high-yield ~+1%",
+    "Right: USD non-financial IG new debt, 15-year maturity and above"
+  ],
+  "col_labels": {
+    "left": "GLOBAL ISSUANCE · YOY & SIZE",
+    "right": "AI SHARE · %"
+  },
+  "issuance": [
+    { "label": "Global DCM", "yoy": 9, "yoy_disp": "+9%", "amount": "$10.7T", "color": "blue" },
+    { "label": "Investment-grade corporate", "yoy": 14, "yoy_disp": "+14%", "amount": "$5.2T", "color": "blue" },
+    { "label": "High-yield", "yoy": 1, "yoy_disp": "+1%", "amount": "$400B", "color": "slate" },
+    { "label": "Green bonds", "yoy": 26, "yoy_disp": "+26%", "amount": "$494B", "color": "blue" }
+  ],
+  "amount_note": "Amounts in USD",
+  "share": [
+    { "label": "2024", "pct": 6, "pct_disp": "6%", "color": "slate" },
+    { "label": "2025", "pct": 35, "pct_disp": "35%", "color": "blue" },
+    { "label": "2026 · 10M", "pct": 44, "pct_disp": "44%", "color": "teal" }
+  ],
+  "meta": "Q1–Q3 2026 · AI SHARE THROUGH OCT 2026",
+  "caption": "$LQD AI firms took 44% of long-term USD IG new debt in the first 10 months of 2026, up from 6% in 2024 and 35% in 2025.\nA big reason IG corporate issuance is +14% y/y ($5.2T) while high-yield is only +1% ($400B).\nMy read: IG is turning into an AI funding channel, not a broad credit boom.\nDoes AI's share keep climbing past 44% by year-end — and what does that mean for non-AI issuers? $TLT $HYG",
+  "notes": "OPM rebuild of the supplied Chinese reference chart (source printed on chart: Evaluateserve / PIMCO). All figures transcribed verbatim from the reference, with Chinese units converted to $B/$T: 10.7万亿=$10.7T, 5.2万亿=$5.2T, 4,000亿=$400B, 4,940亿=$494B. Left bars are scaled by YoY growth (9/14/1/26), matching the reference; left categories overlap per the chart's note. Right chart scope: AI-related issuers' share of USD non-financial investment-grade new debt with 15-year+ maturity; 2026 covers the first 10 months. No clock time in source, so no ET conversion applies. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, grouped spacing gIn < gOut, MiSans font files explicit. Source attribution is kept in notes only per unified OPM footer rule (no Source line on card)."
+}
