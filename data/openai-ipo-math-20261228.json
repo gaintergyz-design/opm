@@ -1,0 +1,26 @@
+{
+  "stem": "openai-ipo-math-20261228",
+  "eyebrow": "OPENAI · IPO WATCH",
+  "title_top": "Revenue slows, cash burn mounts",
+  "title_big": ["$1.25T", "IPO TEST"],
+  "subtitle": "Target: H1 2027 listing · Financial Times report, Dec 28",
+  "tag_colors": {
+    "VALUATION": { "color": "#F1541E", "soft": "#FDECE6" },
+    "REVENUE": { "color": "#00A98C", "soft": "#E5F7F3" },
+    "CASH BURN": { "color": "#F1541E", "soft": "#FDECE6" },
+    "SPEND": { "color": "#1F4E8C", "soft": "#EAF1FA" },
+    "PRIORITY": { "color": "#00A98C", "soft": "#E5F7F3" },
+    "PLAYBOOK": { "color": "#5C6675", "soft": "#EEF1F5" }
+  },
+  "rows": [
+    { "tag": "VALUATION", "stat": "$1.25T", "title": "Sought in current funding round", "desc": "Investors balk; IPO target is H1 2027" },
+    { "tag": "REVENUE", "stat": "$50B", "title": "Annualized revenue this summer", "desc": "Growth slowed; Q4 trailed internal targets" },
+    { "tag": "CASH BURN", "stat": "$13.5B", "title": "Burned in the last quarter", "desc": "More than Anthropic's losses since 2021*" },
+    { "tag": "SPEND", "stat": "$600B", "title": "Compute & infra through 2030", "desc": "Revenue must scale to fund the buildout" },
+    { "tag": "PRIORITY", "stat": "NO. 1", "title": "Total revenue, ahead of users", "desc": "Brockman: efficiency drives revenue growth" },
+    { "tag": "PLAYBOOK", "stat": "2027", "title": "Ads, custom models & chips", "desc": "Jalapeño with AVGO; ~half of sales from enterprise" }
+  ],
+  "meta": "DEC 28, 2026 · *CASH BURN VS OPERATING LOSS: DIFFERENT BASES",
+  "caption": "$ANT listed first. OpenAI wants a $1.25T valuation in H1 2027.\nRevenue growth slowed after $50B annualized this summer; Q4 missed internal targets.\nLast quarter's cash burn: $13.5B. Compute pledge through 2030: $600B.\nCan OpenAI sell that valuation before the 2027 window? $MSFT $AVGO",
+  "notes": "OPM rebuild of Futu/FT article '营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？' (Dec 28, 2026). All figures transcribed from source with Chinese units converted to $B/$T: 1.25万亿美元=$1.25T, 500亿美元=$50B, 135亿美元=$13.5B, 6000亿美元=$600B. Quarterly cash burn vs Anthropic operating losses are different accounting bases, flagged with * in meta. No clock time in source, so no ET conversion applies. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, grouped spacing gIn < gOut, real OpenAI logo badge (assets/ai-week-logos/badges/openai.png), MiSans font files explicit."
+}
