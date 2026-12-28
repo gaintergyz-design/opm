@@ -1,0 +1,27 @@
+{
+  "stem": "value-vs-growth-20261228",
+  "eyebrow": "US EQUITIES · STYLE ROTATION",
+  "title_top": "Value crushes growth by the widest margin",
+  "title_big": ["+21.8%", "VS -4.5%"],
+  "title_colors": ["#00A98C", "#F1541E"],
+  "subtitle": "Russell 1000 Value vs Growth YTD · Widest gap since 2000",
+  "tag_colors": {
+    "GROWTH": { "color": "#F1541E", "soft": "#FDECE6" },
+    "VALUATION": { "color": "#1F4E8C", "soft": "#EAF1FA" },
+    "RATES": { "color": "#F1541E", "soft": "#FDECE6" },
+    "FLOW": { "color": "#1F4E8C", "soft": "#EAF1FA" },
+    "AI DRAG": { "color": "#F1541E", "soft": "#FDECE6" },
+    "DEFENSIVES": { "color": "#00A98C", "soft": "#E5F7F3" }
+  },
+  "rows": [
+    { "tag": "GROWTH", "stat": "-22%", "title": "Peak-to-trough slide from October", "desc": "Russell 1000 Growth reversed after a record high" },
+    { "tag": "VALUATION", "stat": "PARITY", "title": "Growth now priced like value", "desc": "First time since the global financial crisis" },
+    { "tag": "RATES", "stat": "2 HIKES", "title": "Fed tightened twice in 2026", "desc": "Signals more in 2027 to bring inflation back to 2%" },
+    { "tag": "FLOW", "stat": "UNWIND", "title": "Hedge funds cut tech longs", "desc": "Closing deep-value shorts added fuel to the bid" },
+    { "tag": "AI DRAG", "stat": "-40%", "title": "ORCL leads the AI slide", "desc": "NVDA ~$243 to <$142 · MSFT -3.5% · GOOGL -6%" },
+    { "tag": "DEFENSIVES", "stat": "+32%", "title": "MRK leads the value bid", "desc": "JNJ +24% · PG +23% as margin of safety returns" }
+  ],
+  "meta": "DEC 28, 2026 · YTD PERFORMANCE · RUSSELL 1000 VALUE VS GROWTH",
+  "caption": "$IWD +21.8% YTD vs $IWF -4.5% — the widest value-over-growth gap since 2000.\nGrowth now trades in line with value for the first time since the GFC.\nFed hikes, hedge-fund de-risking and AI names like $ORCL -40% and $NVDA ~$243 to <$142 drove the rotation.\nIs this a real regime shift or just an oversold growth bounce? $SPY",
+  "notes": "OPM rebuild of Futu/WSJ见闻 article '美股价值股强势碾压成长股，跑赢程度创2000年来之最' (Dec 28, 2026; citing Financial Times). All figures transcribed from source: Russell 1000 Value +21.8%, Growth -4.5%, Growth -22% from Oct peak, valuation parity first since GFC, Fed two hikes in 2026, ORCL -40%, NVDA ~$243 to <$142, MSFT -3.5%, GOOGL -6%, MRK +32%, JNJ +24%, PG +23%. No clock time in source, so no ET conversion applies. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, grouped spacing gIn < gOut, MiSans font files explicit."
+}
