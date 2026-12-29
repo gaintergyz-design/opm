@@ -1,0 +1,24 @@
+{
+  "stem": "coreweave-m-a-20261229",
+  "eyebrow": "COREWEAVE · M&A WATCH",
+  "title_a": "Who Could Buy",
+  "title_b": "CoreWeave?",
+  "tag_colors": {
+    "MICROSOFT": { "color": "#1F4E8C", "soft": "#EAF1FA" },
+    "AMAZON": { "color": "#F1541E", "soft": "#FDECE6" },
+    "PRIVATE EQUITY": { "color": "#00A98C", "soft": "#E5F7F3" },
+    "META": { "color": "#1F4E8C", "soft": "#EAF1FA" },
+    "HURDLES": { "color": "#5C6675", "soft": "#EEF1F5" }
+  },
+  "rows": [
+    { "tag": "MICROSOFT", "icon": "logo", "logo": "MSFT", "stat": "~1/3", "title": "Microsoft's share of CRWV revenue", "desc": "First 9 months; cash-rich buyer with a clear motive" },
+    { "tag": "AMAZON", "icon": "logo", "logo": "AMZN", "stat": "TRAINIUM", "title": "Amazon could swap in Trainium chips", "desc": "Replaces aging Nvidia chips; boosts custom chip use" },
+    { "tag": "PRIVATE EQUITY", "icon": "bank", "stat": "$40B", "title": "Private equity: BlackRock's Aligned deal", "desc": "Blackstone 49% of Rowan; KKR AI data-center JV" },
+    { "tag": "META", "icon": "logo", "logo": "META", "stat": "LOW ODDS", "title": "Meta needs capacity, but little is free", "desc": "Most CRWV capacity is already contracted out" },
+    { "tag": "HURDLES", "icon": "lock", "stat": "3 FOUNDERS", "title": "Founders hold super-voting control", "desc": "Any sale needs their OK; $66B debt vs >$4B cash" }
+  ],
+  "meta": "DEC 29, 2026 · POTENTIAL BUYERS · THE INFORMATION, DEC 28",
+  "caption": "Who could buy $CRWV?\n\n$MSFT (~1/3 of revenue), $AMZN (Trainium swap) and $META are all named as potential buyers, alongside private equity.\n\nBut three founders hold super-voting control, and $66B debt complicates any deal.\n\nWhich buyer makes the most sense for $CRWV?",
+  "caption_zh": "谁会收购 $CRWV？\n\n$MSFT（占其约 1/3 收入）、$AMZN（换装 Trainium）和 $META 都被点名为潜在买家，私募股权也在名单上。\n\n但三位创始人掌握超级投票权，$66B 债务也让交易难度不小。\n\n谁最有可能收购 $CRWV？",
+  "notes": "OPM rebuild of Futu article '估值逼近重置成本，CoreWeave成并购资本口中的“肥肉”' (Dec 29, 2026; citing The Information Dec 28). Revision per 阿泽 2026-12-29: title changed to 'Who Could Buy CoreWeave?' (card stays all English), subtitle removed, valuation row removed, MSFT/AMZN/META real logos, institution row uses bank icon, hurdles row uses lock icon, CoreWeave logo 56px high matching the OPM wordmark. Figures transcribed from source with Chinese units converted to $B: 约三分之一收入=~1/3, 400亿美元=$40B, 49% Rowan, 660亿美元总债务=$66B, 略高于40亿美元现金=>$4B, 3 founders super-voting control. Source also states $62B debt in EV context and $93.7B EV / $55B per GW; those are kept out of the card after the valuation row was removed. No clock time in source, so no ET conversion applies. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, grouped spacing gIn < gOut, MiSans font files explicit."
+}
