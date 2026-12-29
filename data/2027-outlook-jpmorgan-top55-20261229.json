@@ -1,0 +1,286 @@
+{
+  "stem": "2027-outlook-jpmorgan-top55-20261229",
+  "eyebrow": "2027 OUTLOOK",
+  "title1": "J.P. Morgan 2027 Top Picks",
+  "title2": "55 Stocks Across 11 Sectors",
+  "subtitle": "Microsoft and Eli Lilly make the list",
+  "cols": 6,
+  "groups": [
+    {
+      "sector": "Technology",
+      "stocks": [
+        {
+          "ticker": "ADSK",
+          "name": "Autodesk"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom"
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft"
+        },
+        {
+          "ticker": "SHOP",
+          "name": "Shopify"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks"
+        },
+        {
+          "ticker": "KLAC",
+          "name": "KLA"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir"
+        },
+        {
+          "ticker": "SNPS",
+          "name": "Synopsys"
+        }
+      ]
+    },
+    {
+      "sector": "Financials",
+      "stocks": [
+        {
+          "ticker": "AON",
+          "name": "Aon"
+        },
+        {
+          "ticker": "FITB",
+          "name": "Fifth Third Bancorp"
+        },
+        {
+          "ticker": "MCO",
+          "name": "Moody's"
+        },
+        {
+          "ticker": "PNPF",
+          "name": "Pinnacle Financial Partners"
+        },
+        {
+          "ticker": "AXP",
+          "name": "American Express"
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard"
+        },
+        {
+          "ticker": "MET",
+          "name": "MetLife"
+        },
+        {
+          "ticker": "VIRT",
+          "name": "Virtu Financial"
+        }
+      ]
+    },
+    {
+      "sector": "Healthcare",
+      "stocks": [
+        {
+          "ticker": "CVS",
+          "name": "CVS Health"
+        },
+        {
+          "ticker": "EW",
+          "name": "Edwards Lifesciences"
+        },
+        {
+          "ticker": "ORIC",
+          "name": "ORIC Pharmaceuticals"
+        },
+        {
+          "ticker": "RLAY",
+          "name": "Relay Therapeutics"
+        },
+        {
+          "ticker": "VRTX",
+          "name": "Vertex Pharmaceuticals"
+        },
+        {
+          "ticker": "DHR",
+          "name": "Danaher"
+        },
+        {
+          "ticker": "LLY",
+          "name": "Eli Lilly"
+        },
+        {
+          "ticker": "PRAX",
+          "name": "Praxis Precision Medicines"
+        },
+        {
+          "ticker": "TNGX",
+          "name": "Tango Therapeutics"
+        }
+      ]
+    },
+    {
+      "sector": "Industrials",
+      "stocks": [
+        {
+          "ticker": "CAT",
+          "name": "Caterpillar"
+        },
+        {
+          "ticker": "EMR",
+          "name": "Emerson Electric"
+        },
+        {
+          "ticker": "HWM",
+          "name": "Howmet Aerospace"
+        },
+        {
+          "ticker": "UAL",
+          "name": "United Airlines"
+        },
+        {
+          "ticker": "CECO",
+          "name": "CECO Environmental"
+        },
+        {
+          "ticker": "GXO",
+          "name": "GXO Logistics"
+        },
+        {
+          "ticker": "NXT",
+          "name": "Nextpower"
+        }
+      ]
+    },
+    {
+      "sector": "Communication Services",
+      "stocks": [
+        {
+          "ticker": "FOXA",
+          "name": "Fox Corp"
+        },
+        {
+          "ticker": "T",
+          "name": "AT&T"
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms"
+        }
+      ]
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "stocks": [
+        {
+          "ticker": "ARMK",
+          "name": "Aramark"
+        },
+        {
+          "ticker": "CVNA",
+          "name": "Carvana"
+        },
+        {
+          "ticker": "RRR",
+          "name": "Red Rock Resorts"
+        },
+        {
+          "ticker": "CAVA",
+          "name": "CAVA Group"
+        },
+        {
+          "ticker": "RCL",
+          "name": "Royal Caribbean"
+        },
+        {
+          "ticker": "TPR",
+          "name": "Tapestry"
+        }
+      ]
+    },
+    {
+      "sector": "Consumer Staples",
+      "stocks": [
+        {
+          "ticker": "BG",
+          "name": "Bunge"
+        },
+        {
+          "ticker": "WMT",
+          "name": "Walmart"
+        },
+        {
+          "ticker": "PG",
+          "name": "Procter & Gamble"
+        }
+      ]
+    },
+    {
+      "sector": "Energy",
+      "stocks": [
+        {
+          "ticker": "AR",
+          "name": "Antero Resources"
+        },
+        {
+          "ticker": "SU",
+          "name": "Suncor Energy"
+        },
+        {
+          "ticker": "HAL",
+          "name": "Halliburton"
+        },
+        {
+          "ticker": "WMB",
+          "name": "Williams Companies"
+        }
+      ]
+    },
+    {
+      "sector": "Materials",
+      "stocks": [
+        {
+          "ticker": "AVY",
+          "name": "Avery Dennison"
+        },
+        {
+          "ticker": "MLM",
+          "name": "Martin Marietta"
+        },
+        {
+          "ticker": "CE",
+          "name": "Celanese"
+        },
+        {
+          "ticker": "NUE",
+          "name": "Nucor"
+        }
+      ]
+    },
+    {
+      "sector": "Utilities",
+      "stocks": [
+        {
+          "ticker": "ETR",
+          "name": "Entergy"
+        }
+      ]
+    },
+    {
+      "sector": "Real Estate",
+      "stocks": [
+        {
+          "ticker": "CBRE",
+          "name": "CBRE Group"
+        },
+        {
+          "ticker": "DLR",
+          "name": "Digital Realty"
+        }
+      ]
+    }
+  ],
+  "total_stocks": 55
+}

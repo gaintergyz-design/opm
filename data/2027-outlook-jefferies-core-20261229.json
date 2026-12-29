@@ -1,0 +1,164 @@
+{
+  "stem": "2027-outlook-jefferies-core-20261229",
+  "eyebrow": "2027 OUTLOOK",
+  "title1": "Jefferies 2027 Core Picks",
+  "title2": "Anthropic, Broadcom Make the List",
+  "subtitle": "27 names across 9 sectors",
+  "cols": 5,
+  "groups": [
+    {
+      "sector": "Technology",
+      "stocks": [
+        {
+          "ticker": "ANT",
+          "name": "Anthropic"
+        },
+        {
+          "ticker": "LSCC",
+          "name": "Lattice Semiconductor"
+        },
+        {
+          "ticker": "SHOP",
+          "name": "Shopify"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom"
+        },
+        {
+          "ticker": "OKTA",
+          "name": "Okta"
+        }
+      ]
+    },
+    {
+      "sector": "Healthcare",
+      "stocks": [
+        {
+          "ticker": "IDXX",
+          "name": "IDEXX Laboratories"
+        },
+        {
+          "ticker": "RDNT",
+          "name": "RadNet"
+        },
+        {
+          "ticker": "VRTX",
+          "name": "Vertex Pharmaceuticals"
+        },
+        {
+          "ticker": "MRK",
+          "name": "Merck"
+        },
+        {
+          "ticker": "SYK",
+          "name": "Stryker"
+        }
+      ]
+    },
+    {
+      "sector": "Financials",
+      "stocks": [
+        {
+          "ticker": "EQH",
+          "name": "Equitable Holdings"
+        },
+        {
+          "ticker": "HOOD",
+          "name": "Robinhood"
+        },
+        {
+          "ticker": "EWBC",
+          "name": "East West Bancorp"
+        }
+      ]
+    },
+    {
+      "sector": "Consumer Staples",
+      "stocks": [
+        {
+          "ticker": "PFGC",
+          "name": "Performance Food Group"
+        }
+      ]
+    },
+    {
+      "sector": "Industrials",
+      "stocks": [
+        {
+          "ticker": "APG",
+          "name": "APi Group"
+        },
+        {
+          "ticker": "CAT",
+          "name": "Caterpillar"
+        },
+        {
+          "ticker": "FDX",
+          "name": "FedEx"
+        },
+        {
+          "ticker": "NXT",
+          "name": "Nextpower"
+        },
+        {
+          "ticker": "BWXT",
+          "name": "BWX Technologies"
+        },
+        {
+          "ticker": "FBIN",
+          "name": "Fortune Brands Innovations"
+        },
+        {
+          "ticker": "FTAI",
+          "name": "FTAI Aviation"
+        }
+      ]
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "stocks": [
+        {
+          "ticker": "AMZN",
+          "name": "Amazon"
+        },
+        {
+          "ticker": "WSM",
+          "name": "Williams-Sonoma"
+        },
+        {
+          "ticker": "DASH",
+          "name": "DoorDash"
+        }
+      ]
+    },
+    {
+      "sector": "Materials",
+      "stocks": [
+        {
+          "ticker": "VALE",
+          "name": "Vale"
+        }
+      ]
+    },
+    {
+      "sector": "Communication Services",
+      "stocks": [
+        {
+          "ticker": "APP",
+          "name": "AppLovin"
+        }
+      ]
+    },
+    {
+      "sector": "Real Estate",
+      "stocks": [
+        {
+          "ticker": "AHR",
+          "name": "American Healthcare REIT"
+        }
+      ]
+    }
+  ],
+  "total_stocks": 27
+}

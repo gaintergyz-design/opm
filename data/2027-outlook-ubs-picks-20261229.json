@@ -1,0 +1,154 @@
+{
+  "stem": "2027-outlook-ubs-picks-20261229",
+  "eyebrow": "2027 OUTLOOK",
+  "title1": "UBS 2027 High-Conviction Picks",
+  "title2": "27 Stocks",
+  "subtitle": "Broadcom, SpaceX and Palantir make the list",
+  "cols": 5,
+  "groups": [
+    {
+      "sector": "Technology",
+      "stocks": [
+        {
+          "ticker": "ACN",
+          "name": "Accenture"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom"
+        },
+        {
+          "ticker": "SPCX",
+          "name": "SpaceX"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir"
+        }
+      ]
+    },
+    {
+      "sector": "Financials",
+      "stocks": [
+        {
+          "ticker": "APO",
+          "name": "Apollo Global Management"
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard"
+        },
+        {
+          "ticker": "SPGI",
+          "name": "S&P Global"
+        },
+        {
+          "ticker": "GS",
+          "name": "Goldman Sachs"
+        },
+        {
+          "ticker": "RGA",
+          "name": "Reinsurance Group of America"
+        }
+      ]
+    },
+    {
+      "sector": "Healthcare",
+      "stocks": [
+        {
+          "ticker": "BIIB",
+          "name": "Biogen"
+        },
+        {
+          "ticker": "IQV",
+          "name": "IQVIA"
+        },
+        {
+          "ticker": "UNH",
+          "name": "UnitedHealth"
+        },
+        {
+          "ticker": "ZBH",
+          "name": "Zimmer Biomet"
+        },
+        {
+          "ticker": "DHR",
+          "name": "Danaher"
+        },
+        {
+          "ticker": "PRAX",
+          "name": "Praxis Precision Medicines"
+        },
+        {
+          "ticker": "VTRS",
+          "name": "Viatris"
+        }
+      ]
+    },
+    {
+      "sector": "Industrials",
+      "stocks": [
+        {
+          "ticker": "MMM",
+          "name": "3M"
+        },
+        {
+          "ticker": "UNP",
+          "name": "Union Pacific"
+        },
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin"
+        },
+        {
+          "ticker": "URI",
+          "name": "United Rentals"
+        }
+      ]
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "stocks": [
+        {
+          "ticker": "HAS",
+          "name": "Hasbro"
+        },
+        {
+          "ticker": "TPR",
+          "name": "Tapestry"
+        },
+        {
+          "ticker": "HD",
+          "name": "Home Depot"
+        },
+        {
+          "ticker": "VSXY",
+          "name": "Victoria's Secret"
+        }
+      ]
+    },
+    {
+      "sector": "Energy",
+      "stocks": [
+        {
+          "ticker": "OVV",
+          "name": "Ovintiv"
+        }
+      ]
+    },
+    {
+      "sector": "Materials",
+      "stocks": [
+        {
+          "ticker": "FM.TO",
+          "name": "First Quantum Minerals"
+        }
+      ]
+    }
+  ],
+  "total_stocks": 27
+}

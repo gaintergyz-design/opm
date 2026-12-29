@@ -1,0 +1,269 @@
+{
+  "stem": "2027-outlook-morgan-stanley-themes-20261229",
+  "eyebrow": "2027 OUTLOOK",
+  "title1": "Morgan Stanley 2027 Global",
+  "title2": "10 Investment Themes",
+  "subtitle": "From AI power to defense — which stocks are favored?",
+  "cols": 5,
+  "groups": [
+    {
+      "sector": "AI Power",
+      "stocks": [
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy"
+        },
+        {
+          "ticker": "HUT",
+          "name": "Hut 8"
+        },
+        {
+          "ticker": "SEI",
+          "name": "Solaris Energy Infrastructure"
+        },
+        {
+          "ticker": "CIFR",
+          "name": "Cipher Digital"
+        },
+        {
+          "ticker": "WULF",
+          "name": "TeraWulf"
+        },
+        {
+          "ticker": "RIOT",
+          "name": "Riot Platforms"
+        }
+      ]
+    },
+    {
+      "sector": "$1.6T AI Capital Flows",
+      "stocks": [
+        {
+          "ticker": "NVDA",
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom"
+        },
+        {
+          "ticker": "SNPS",
+          "name": "Synopsys"
+        },
+        {
+          "ticker": "CDNS",
+          "name": "Cadence Design Systems"
+        },
+        {
+          "ticker": "GEV",
+          "name": "GE Vernova"
+        },
+        {
+          "ticker": "VRT",
+          "name": "Vertiv"
+        }
+      ]
+    },
+    {
+      "sector": "Enterprise AI",
+      "stocks": [
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft"
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet"
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon"
+        },
+        {
+          "ticker": "SNOW",
+          "name": "Snowflake"
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks"
+        },
+        {
+          "ticker": "EQIX",
+          "name": "Equinix"
+        }
+      ]
+    },
+    {
+      "sector": "Distributed Power",
+      "stocks": [
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy"
+        },
+        {
+          "ticker": "INIO",
+          "name": "INNIO"
+        },
+        {
+          "ticker": "BWA",
+          "name": "BorgWarner"
+        },
+        {
+          "ticker": "BKR",
+          "name": "Baker Hughes"
+        },
+        {
+          "ticker": "FTAI",
+          "name": "FTAI Aviation"
+        }
+      ]
+    },
+    {
+      "sector": "AI Agents",
+      "stocks": [
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet"
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms"
+        },
+        {
+          "ticker": "SHOP",
+          "name": "Shopify"
+        },
+        {
+          "ticker": "W",
+          "name": "Wayfair"
+        },
+        {
+          "ticker": "ONON",
+          "name": "On Holding"
+        }
+      ]
+    },
+    {
+      "sector": "Software",
+      "stocks": [
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft"
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks"
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike"
+        },
+        {
+          "ticker": "DDOG",
+          "name": "Datadog"
+        },
+        {
+          "ticker": "SNOW",
+          "name": "Snowflake"
+        },
+        {
+          "ticker": "DOCN",
+          "name": "DigitalOcean"
+        }
+      ]
+    },
+    {
+      "sector": "M&A & Equity Capital Markets",
+      "stocks": [
+        {
+          "ticker": "WFC",
+          "name": "Wells Fargo"
+        },
+        {
+          "ticker": "GLE.PA",
+          "name": "Societe Generale"
+        },
+        {
+          "ticker": "CABK.MC",
+          "name": "CaixaBank"
+        }
+      ]
+    },
+    {
+      "sector": "Digital Assets",
+      "stocks": [
+        {
+          "ticker": "NDAQ",
+          "name": "Nasdaq"
+        },
+        {
+          "ticker": "LSEG.L",
+          "name": "London Stock Exchange Group"
+        },
+        {
+          "ticker": "HOOD",
+          "name": "Robinhood"
+        }
+      ]
+    },
+    {
+      "sector": "Defense",
+      "stocks": [
+        {
+          "ticker": "LDO.MI",
+          "name": "Leonardo"
+        },
+        {
+          "ticker": "NOC",
+          "name": "Northrop Grumman"
+        },
+        {
+          "ticker": "RTX",
+          "name": "RTX Corporation"
+        },
+        {
+          "ticker": "7011.JP",
+          "name": "Mitsubishi Heavy Industries"
+        },
+        {
+          "ticker": "012450.KR",
+          "name": "Hanwha Aerospace"
+        }
+      ]
+    },
+    {
+      "sector": "Experience Economy",
+      "stocks": [
+        {
+          "ticker": "HLT",
+          "name": "Hilton Worldwide"
+        },
+        {
+          "ticker": "H",
+          "name": "Hyatt Hotels"
+        },
+        {
+          "ticker": "LYY",
+          "name": "Live Nation Entertainment"
+        },
+        {
+          "ticker": "FWONK",
+          "name": "Liberty Formula One"
+        },
+        {
+          "ticker": "TKO",
+          "name": "TKO Group Holdings"
+        },
+        {
+          "ticker": "DIS",
+          "name": "Walt Disney"
+        },
+        {
+          "ticker": "CCL",
+          "name": "Carnival"
+        }
+      ]
+    }
+  ],
+  "total_stocks": 52
+}
