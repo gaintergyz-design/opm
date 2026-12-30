@@ -1,0 +1,29 @@
+{
+  "stem": "cybersecurity-rally-20261230",
+  "eyebrow": "CYBERSECURITY CONCEPT",
+  "index": "2,310.801",
+  "index_change": "+40.497 (+1.78%)",
+  "tabs": ["CHART", "CONSTITUENTS"],
+  "active_tab": 1,
+  "col_labels": {
+    "rank": "#",
+    "stock": "TICKER / COMPANY",
+    "last": "LAST",
+    "change": "CHANGE",
+    "turnover": "TURNOVER"
+  },
+  "rows": [
+    { "n": 1, "tk": "RPD",  "name": "Rapid7",         "last": "22.760",  "change": "+5.71%", "turnover": "$50.19M" },
+    { "n": 2, "tk": "ALLT", "name": "Allot",          "last": "9.940",   "change": "+5.63%", "turnover": "$5.03M" },
+    { "n": 3, "tk": "QNC",  "name": "Quantum eMotion","last": "1.390",   "change": "+5.30%", "turnover": "$1.44M" },
+    { "n": 4, "tk": "S",    "name": "SentinelOne",    "last": "36.580",  "change": "+5.02%", "turnover": "$368M" },
+    { "n": 5, "tk": "OKTA", "name": "Okta",           "last": "242.500", "change": "+4.99%", "turnover": "$651M" },
+    { "n": 6, "tk": "AKAM", "name": "Akamai",         "last": "122.000", "change": "+4.02%", "turnover": "$464M" },
+    { "n": 7, "tk": "RBRK", "name": "Rubrik",         "last": "149.420", "change": "+3.96%", "turnover": "$560M" },
+    { "n": 8, "tk": "TLS",  "name": "Telos",          "last": "12.550",  "change": "+3.72%", "turnover": "$25.78M" },
+    { "n": 9, "tk": "YOU",  "name": "Clear Secure",   "last": "59.760",  "change": "+2.82%", "turnover": "$240M" },
+    { "n": 10, "tk": "NTSK", "name": "Netskope",      "last": "41.490",  "change": "+2.75%", "turnover": "$412M" }
+  ],
+  "caption": "$OKTA Google says hackers stole code copies from two Gemini models\nCybersecurity stocks rallied across the board: $RPD +5.71%, $ALLT +5.63%, $S +5.02%, $OKTA +4.99%\nWhich cybersecurity stock has been the biggest winner this year?\nWhich cybersecurity stock looks most attractive now?",
+  "caption_zh": "$OKTA 谷歌称黑客窃取了两款 Gemini 模型的代码副本\n网络安全股普遍上涨：$RPD +5.71%、$ALLT +5.63%、$S +5.02%、$OKTA +4.99%\n今年哪只网络安全股涨势最好？\n现在哪只网络安全股最有吸引力？"
+}

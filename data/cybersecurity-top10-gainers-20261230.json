@@ -1,0 +1,20 @@
+{
+  "stem": "cybersecurity-top10-gainers-20261230",
+  "eyebrow": "US CYBERSECURITY · 2026 YTD RANKING",
+  "title_top": "2026 US CYBERSECURITY",
+  "title_big": ["TOP 10 ", "GAINERS"],
+  "col_labels": { "left": "TICKER / COMPANY", "right": "YTD GAIN" },
+  "meta": "Dec 31, 2025 - Dec 29, 2026 close · US-listed cybersecurity · Mkt cap > $10B",
+  "rows": [
+    { "n": 1,  "tk": "BB",   "name": "BlackBerry",          "pct": 241.69, "value": "+241.69%" },
+    { "n": 2,  "tk": "OKTA", "name": "Okta",                "pct": 180.44, "value": "+180.44%" },
+    { "n": 3,  "tk": "PANW", "name": "Palo Alto Networks",  "pct": 175.63, "value": "+175.63%" },
+    { "n": 4,  "tk": "FTNT", "name": "Fortinet",            "pct": 161.94, "value": "+161.94%" },
+    { "n": 5,  "tk": "TENB", "name": "Tenable",             "pct": 152.91, "value": "+152.91%" },
+    { "n": 6,  "tk": "S",    "name": "SentinelOne",         "pct": 143.87, "value": "+143.87%" },
+    { "n": 7,  "tk": "NTSK", "name": "Netskope",            "pct": 136.55, "value": "+136.55%" },
+    { "n": 8,  "tk": "CRWD", "name": "CrowdStrike",         "pct": 124.53, "value": "+124.53%" },
+    { "n": 9,  "tk": "RDWR", "name": "Radware",             "pct": 106.39, "value": "+106.39%" },
+    { "n": 10, "tk": "FSLY", "name": "Fastly",              "pct": 99.51,  "value": "+99.51%" }
+  ]
+}

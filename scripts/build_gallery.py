@@ -100,6 +100,9 @@ POST_OF = {
     # 2026-12-16：Anthropic 20 家大行目標價拆成兩張圖 → 同一篇帖子（2 圖 + 4 段 thread 一起）
     'anthropic-targets-1of2': 'anthropic-targets-split',
     'anthropic-targets-2of2': 'anthropic-targets-split',
+    # 2026-12-30：谷歌 Gemini 代碼外洩 → 資安股普漲＋2026 YTD Top 10 兩張共用一則文案
+    'cybersecurity-rally': 'cybersecurity-gemini-hack',
+    'cybersecurity-top10-gainers': 'cybersecurity-gemini-hack',
 }
 POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'us-top10-buybacks': 'Us Top10 Buybacks',
@@ -161,7 +164,8 @@ POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
              'burry-shorts': "Michael Burry's 10 Blue-Chip Shorts",
     'gpu-capex-sox': 'GPU Capex Cut & SOX Drawdown', 'ai-rebound-sox-vix': 'AI Rebound: SOX vs VIX',
     'berkshire-vs-sp500': 'Berkshire vs S&P 500 · Annual Returns',
-    'memory-report': 'JPMorgan: Global Memory Report (3 cards)'}
+    'memory-report': 'JPMorgan: Global Memory Report (3 cards)',
+    'cybersecurity-gemini-hack': 'Cybersecurity Rally · Gemini Code Theft (2 cards)'}
 ORDER = ['on-deck', 'winners-losers', 'week-ahead', 'the-close',
          'who-owns-nvda', 'who-owns-spcx', 'who-owns-meta', 'who-owns-aapl',
          'who-owns-msft', 'etf-omah', 'anthropic-s1', 'cpi',
