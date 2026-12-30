@@ -1,0 +1,228 @@
+{
+  "stem": "jan-2027-calendar-20261230",
+  "title": {
+    "big": "JANUARY",
+    "kicker": "MUST-KNOW",
+    "line1": "US MARKET",
+    "line2": "EVENTS"
+  },
+  "banner": "Key events first, opportunities early — US Market Calendar",
+  "meta": "All times ET  ·  January 2027",
+  "columns": {
+    "left": [
+      {
+        "h": 60,
+        "rows": [
+          { "y": 37, "parts": [
+            { "t": "JAN 1", "size": 24, "w": 700 },
+            { "t": "US markets closed — New Year's Day", "size": 17, "w": 700, "gap": 14 }
+          ] }
+        ]
+      },
+      {
+        "h": 116,
+        "photo": "jan-capitol-alt.jpg",
+        "photoShift": "-120",
+        "overlay": 0.66,
+        "rows": [
+          { "y": 35, "parts": [
+            { "t": "JAN 3", "size": 24, "w": 700 },
+            { "t": "12:00 PM ET", "size": 17, "pill": true, "gap": 14 }
+          ] },
+          { "y": 72, "parts": [
+            { "t": "120th Congress convenes", "size": 26, "w": 700 }
+          ] },
+          { "y": 100, "parts": [
+            { "t": "Democrats control both chambers", "size": 19, "w": 400, "c": "#D3D7E0" }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 26, "parts": [
+            { "t": "JAN 5", "size": 22, "w": 700 },
+            { "t": "10:00 AM ET", "size": 16, "pill": true, "gap": 12 }
+          ] },
+          { "y": 51, "parts": [
+            { "t": "US Dec ISM Manufacturing PMI", "size": 19, "w": 700 }
+          ] }
+        ]
+      },
+      {
+        "h": 272,
+        "photo": "jan-ces.jpg",
+        "photoShift": "40",
+        "overlay": 0.62,
+        "rows": [
+          { "y": 38, "parts": [
+            { "t": "JAN 6", "size": 26, "w": 700 }
+          ] },
+          { "y": 100, "parts": [
+            { "t": "CES 2027", "size": 54, "w": 700, "c": "#FFFFFF", "ls": -1.2 }
+          ] },
+          { "y": 140, "parts": [
+            { "t": "US Consumer Electronics Show opens", "size": 21, "w": 700 }
+          ] },
+          { "y": 172, "parts": [
+            { "t": "AMD, Intel, Waymo, Qualcomm showcase", "size": 18, "w": 400, "c": "#D3D7E0" }
+          ] },
+          { "y": 232, "parts": [
+            { "t": "8:15 AM ET", "size": 17, "pill": true },
+            { "t": "US Dec ADP Employment", "size": 19, "w": 700, "gap": 12 }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 26, "parts": [
+            { "t": "JAN 6", "size": 22, "w": 700 },
+            { "t": "11:30 AM ET", "size": 16, "pill": true, "gap": 12 }
+          ] },
+          { "y": 51, "parts": [
+            { "t": "Nvidia Investor & Analyst Q&A", "size": 19, "w": 700 }
+          ] }
+        ]
+      },
+      {
+        "h": 116,
+        "photo": "jan-capitol-alt.jpg",
+        "photoShift": "60",
+        "overlay": 0.70,
+        "rows": [
+          { "y": 35, "parts": [
+            { "t": "JAN 8", "size": 24, "w": 700 },
+            { "t": "8:30 AM ET", "size": 17, "pill": true, "gap": 14 }
+          ] },
+          { "y": 72, "parts": [
+            { "t": "US Dec Nonfarm Payrolls", "size": 25, "w": 700 }
+          ] },
+          { "y": 100, "parts": [
+            { "t": "US Dec Unemployment Rate", "size": 19, "w": 400, "c": "#D3D7E0" }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 26, "parts": [
+            { "t": "JAN 13", "size": 22, "w": 700 },
+            { "t": "8:30 AM ET", "size": 16, "pill": true, "gap": 12 }
+          ] },
+          { "y": 51, "parts": [
+            { "t": "US Dec CPI", "size": 20, "w": 700 }
+          ] }
+        ]
+      }
+    ],
+    "right": [
+      {
+        "h": 224,
+        "photo": "jan-banks.jpg",
+        "photoShift": "60",
+        "overlay": 0.64,
+        "rows": [
+          { "y": 36, "parts": [
+            { "t": "JAN 14", "size": 26, "w": 700 }
+          ] },
+          { "y": 72, "parts": [
+            { "t": "US earnings season kicks off", "size": 26, "w": 700 }
+          ] },
+          { "y": 104, "parts": [
+            { "t": "TSMC, JPMorgan, Morgan Stanley,", "size": 18, "w": 400, "c": "#D3D7E0" }
+          ] },
+          { "y": 128, "parts": [
+            { "t": "Wells Fargo, Citigroup report first", "size": 18, "w": 400, "c": "#D3D7E0" }
+          ] },
+          { "y": 172, "parts": [
+            { "t": "JAN 13 · 2:00 PM ET", "size": 15, "pill": true },
+            { "t": "Fed Beige Book", "size": 18, "w": 700, "gap": 12 }
+          ] },
+          { "y": 206, "parts": [
+            { "t": "8:30 AM ET", "size": 16, "pill": true },
+            { "t": "US Dec PPI", "size": 18, "w": 700, "gap": 12 }
+          ] }
+        ]
+      },
+      {
+        "h": 116,
+        "rows": [
+          { "y": 38, "parts": [
+            { "t": "JAN 14", "size": 21, "w": 700 },
+            { "t": "12:00 PM ET", "size": 15, "pill": true, "gap": 10 },
+            { "t": "Micron Annual Meeting", "size": 18, "w": 700, "gap": 10 }
+          ] },
+          { "y": 86, "parts": [
+            { "t": "JAN 15", "size": 21, "w": 700 },
+            { "t": "8:30 AM ET", "size": 15, "pill": true, "gap": 10 },
+            { "t": "US Dec Retail Sales", "size": 18, "w": 700, "gap": 10 }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 37, "parts": [
+            { "t": "JAN 18", "size": 24, "w": 700 },
+            { "t": "US markets closed — MLK Day", "size": 19, "w": 700, "gap": 16 }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 37, "parts": [
+            { "t": "JAN 18–22", "size": 23, "w": 700 },
+            { "t": "World Economic Forum Davos", "size": 17, "w": 700, "gap": 14 }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 26, "parts": [
+            { "t": "JAN 21", "size": 22, "w": 700 },
+            { "t": "Netflix Q4 earnings", "size": 19, "w": 700, "gap": 14 }
+          ] },
+          { "y": 51, "parts": [
+            { "t": "After market close ET", "size": 17, "w": 400, "c": "#AEB5C2" }
+          ] }
+        ]
+      },
+      {
+        "h": 60,
+        "rows": [
+          { "y": 37, "parts": [
+            { "t": "JAN 27", "size": 24, "w": 700 },
+            { "t": "ASML & Corning earnings", "size": 20, "w": 700, "gap": 16 }
+          ] }
+        ]
+      },
+      {
+        "h": 164,
+        "photo": "jan-fed.jpg",
+        "photoShift": "80",
+        "overlay": 0.74,
+        "rows": [
+          { "y": 34, "parts": [
+            { "t": "JAN 27", "size": 24, "w": 700 },
+            { "t": "2:00 PM ET", "size": 16, "pill": true, "gap": 14 }
+          ] },
+          { "y": 66, "parts": [
+            { "t": "FOMC rate decision", "size": 24, "w": 700 }
+          ] },
+          { "y": 102, "parts": [
+            { "t": "2:30 PM ET", "size": 15, "pill": true },
+            { "t": "Fed Chair Warsh press conference", "size": 17, "w": 700, "gap": 10 }
+          ] },
+          { "y": 140, "parts": [
+            { "t": "JAN 28", "size": 20, "w": 700 },
+            { "t": "8:30 AM ET", "size": 15, "pill": true, "gap": 10 },
+            { "t": "US Dec PCE", "size": 17, "w": 700, "gap": 10 }
+          ] }
+        ]
+      }
+    ]
+  }
+}
