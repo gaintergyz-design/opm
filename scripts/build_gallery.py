@@ -103,8 +103,12 @@ POST_OF = {
     # 2026-12-30：谷歌 Gemini 代碼外洩 → 資安股普漲＋2026 YTD Top 10 兩張共用一則文案
     'cybersecurity-rally': 'cybersecurity-gemini-hack',
     'cybersecurity-top10-gainers': 'cybersecurity-gemini-hack',
+    # 2026-12-30：標普500死亡交叉 → 走勢圖＋近20次表現表兩張共用一則文案
+    'sp500-death-cross-chart': 'sp500-death-cross',
+    'sp500-death-cross-performance': 'sp500-death-cross',
 }
-POST_NAME = {'ondeck': 'On Deck', 'theclose': 'The Close',
+POST_NAME = {'sp500-death-cross': 'S&P 500 Death Cross',
+             'ondeck': 'On Deck', 'theclose': 'The Close',
              'us-top10-buybacks': 'Us Top10 Buybacks',
              'earnings-micron': 'Micron Technology',
              'financial-scorecard-aapl-googl': 'Apple vs Google',
