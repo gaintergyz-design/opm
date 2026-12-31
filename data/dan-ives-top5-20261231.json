@@ -1,0 +1,19 @@
+{
+  "stem": "dan-ives-top5-20261231",
+  "eyebrow": "YORKVILLE IVES  ·  2027 OUTLOOK",
+  "title_top": "DAN IVES' TOP 5",
+  "title_accent": "2027",
+  "title_bottom": "TECH PICKS FOR 2027",
+  "center_name": "DAN IVES",
+  "center_firm": "YORKVILLE IVES",
+  "meta": "CLOSE: DEC 30, 2026 (ET) · CNBC INTERVIEW DEC 29",
+  "nodes": [
+    { "tk": "MSFT", "name": "Microsoft", "close": "462.17", "chg": 0.07, "angle": -90 },
+    { "tk": "PLTR", "name": "Palantir", "close": "212.92", "chg": 2.11, "angle": -18 },
+    { "tk": "AAPL", "name": "Apple", "close": "339.98", "chg": -1.00, "angle": 54 },
+    { "tk": "CRWD", "name": "CrowdStrike", "close": "272.10", "chg": 3.41, "angle": 126 },
+    { "tk": "AMZN", "name": "Amazon", "close": "271.84", "chg": -0.78, "angle": 198 }
+  ],
+  "caption_en": "$MSFT Dan Ives' 2027 top 5: Amazon in, Nvidia out\n\n$MSFT, $PLTR, $AAPL, $CRWD, $AMZN — backed by ~$2.5T in cloud backlogs. He calls the AI demand-cliff story \"fictional.\"\n\nWhich of these 5 has the biggest upside in 2027?",
+  "caption_zh": "$MSFT Dan Ives 的 2027 五大首选：亚马逊进、英伟达出\n\n$MSFT、$PLTR、$AAPL、$CRWD、$AMZN——背后是约 2.5 万亿美元的云订单积压。他称 AI 需求断崖的说法「虚构成分多于现实」。\n\n这 5 只里，2027 年哪只上涨空间最大？"
+}
