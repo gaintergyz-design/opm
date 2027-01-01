@@ -106,6 +106,11 @@ POST_OF = {
     # 2026-12-30：標普500死亡交叉 → 走勢圖＋近20次表現表兩張共用一則文案
     'sp500-death-cross-chart': 'sp500-death-cross',
     'sp500-death-cross-performance': 'sp500-death-cross',
+    # 2027-01-01：板塊記分卡「名稱/代碼對調 + 無分割線 + 每板塊底色」四輪迭代合併為同一專題
+    'us-sector-scorecard-clean': 'us-sector-scorecard-swap',
+    'us-sector-scorecard-cards': 'us-sector-scorecard-swap',
+    'us-sector-scorecard-blocks': 'us-sector-scorecard-swap',
+    'us-sector-scorecard-swapped': 'us-sector-scorecard-swap',
 }
 POST_NAME = {'sp500-death-cross': 'S&P 500 Death Cross',
              'ondeck': 'On Deck', 'theclose': 'The Close',
@@ -169,11 +174,14 @@ POST_NAME = {'sp500-death-cross': 'S&P 500 Death Cross',
     'gpu-capex-sox': 'GPU Capex Cut & SOX Drawdown', 'ai-rebound-sox-vix': 'AI Rebound: SOX vs VIX',
     'berkshire-vs-sp500': 'Berkshire vs S&P 500 · Annual Returns',
     'memory-report': 'JPMorgan: Global Memory Report (3 cards)',
-    'cybersecurity-gemini-hack': 'Cybersecurity Rally · Gemini Code Theft (2 cards)'}
+    'cybersecurity-gemini-hack': 'Cybersecurity Rally · Gemini Code Theft (2 cards)',
+    'us-sector-scorecard-swap': '2026 Sector ETF Scorecard · Name / Ticker Swap (4 cards)'}
 ORDER = ['on-deck', 'winners-losers', 'week-ahead', 'the-close',
          'who-owns-nvda', 'who-owns-spcx', 'who-owns-meta', 'who-owns-aapl',
          'who-owns-msft', 'etf-omah', 'anthropic-s1', 'cpi',
-         'eisman-scenarios', 'eisman-risks']
+         'eisman-scenarios', 'eisman-risks',
+         'us-sector-scorecard-clean', 'us-sector-scorecard-cards',
+         'us-sector-scorecard-blocks', 'us-sector-scorecard-swapped']
 
 # 總結型系列：多張卡（-p01..pNN）共用一則貼文 → 歸併成同一 kind、同一 post 組
 def kind_alias(kind):
