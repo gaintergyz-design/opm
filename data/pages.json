@@ -2,31 +2,31 @@
   "handle": "@onepagemarket",
   "disclaimer": "For informational purposes only. Not investment advice. The relevant data and content are obtained from public sources and for reference only. All third-party trademarks, brand names and logos displayed are for identification purposes only and remain the property of their respective owners.",
   "source": "Nasdaq official calendar & screener",
-  "generated_at": "2026-12-26 00:27",
-  "week_label": "Dec 21 – Dec 25",
+  "generated_at": "2027-01-01 21:34",
+  "week_label": "Dec 28 – Jan 01",
   "ondeck": {
-    "session": "2026-12-28",
+    "session": "2027-01-04",
     "slot": "next session",
     "prev_close": [
       {
         "label": "S&P 500",
-        "pct": 0.71
+        "pct": -0.9
       },
       {
         "label": "Nasdaq",
-        "pct": 0.63
+        "pct": -0.96
       },
       {
         "label": "Dow Jones",
-        "pct": 0.86
+        "pct": -0.88
       },
       {
         "label": "Russell 2000",
-        "pct": 0.47
+        "pct": -0.9
       },
       {
         "label": "SOX",
-        "pct": -0.9
+        "pct": -1.6
       }
     ],
     "econ": [],
@@ -41,92 +41,92 @@
     }
   },
   "winners": {
-    "from": "2026-12-21",
-    "to": "2026-12-25",
-    "universe": 1809,
+    "from": "2026-12-28",
+    "to": "2027-01-01",
+    "universe": 1793,
     "is_demo": false,
     "gainers": [
       {
-        "ticker": "XIFR",
-        "pct": 96.0
+        "ticker": "TGB",
+        "pct": 19.04
       },
       {
-        "ticker": "MAAS",
-        "pct": 26.63
+        "ticker": "AVPT",
+        "pct": 16.87
       },
       {
-        "ticker": "USAR",
-        "pct": 17.21
+        "ticker": "RBRK",
+        "pct": 16.86
       },
       {
-        "ticker": "MP",
-        "pct": 15.99
+        "ticker": "TAP-A",
+        "pct": 16.16
       },
       {
-        "ticker": "MSTR",
-        "pct": 13.66
+        "ticker": "S",
+        "pct": 12.81
       },
       {
-        "ticker": "ALM",
-        "pct": 12.65
+        "ticker": "RGC",
+        "pct": 11.38
       },
       {
-        "ticker": "AMC",
-        "pct": 10.76
+        "ticker": "BB",
+        "pct": 9.97
       },
       {
-        "ticker": "AGLT",
-        "pct": 10.45
+        "ticker": "HBM",
+        "pct": 9.89
       },
       {
-        "ticker": "SA",
-        "pct": 9.84
+        "ticker": "IONQ",
+        "pct": 9.87
       },
       {
-        "ticker": "GME",
-        "pct": 9.35
+        "ticker": "FCX",
+        "pct": 9.38
       }
     ],
     "losers": [
       {
-        "ticker": "RGTI",
-        "pct": -15.65
+        "ticker": "MAAS",
+        "pct": -46.09
       },
       {
-        "ticker": "ASTS",
-        "pct": -15.23
+        "ticker": "PLBL",
+        "pct": -22.14
       },
       {
-        "ticker": "IONQ",
-        "pct": -14.38
+        "ticker": "CIFR",
+        "pct": -14.56
       },
       {
-        "ticker": "AXTI",
-        "pct": -13.49
+        "ticker": "GLXY",
+        "pct": -13.62
       },
       {
-        "ticker": "CDNS",
-        "pct": -13.27
+        "ticker": "AGLT",
+        "pct": -11.92
       },
       {
-        "ticker": "QBTS",
-        "pct": -12.49
+        "ticker": "WULF",
+        "pct": -11.83
       },
       {
-        "ticker": "TWST",
-        "pct": -12.16
+        "ticker": "HUT",
+        "pct": -11.48
       },
       {
-        "ticker": "PL",
-        "pct": -11.1
+        "ticker": "ACCV",
+        "pct": -11.2
       },
       {
-        "ticker": "CDNA",
-        "pct": -11.04
+        "ticker": "AVRX",
+        "pct": -11.09
       },
       {
-        "ticker": "MXL",
-        "pct": -10.58
+        "ticker": "CRWV",
+        "pct": -10.76
       }
     ]
   },
@@ -134,15 +134,19 @@
     "days": [
       {
         "day": "Mon",
-        "date": "Dec 21",
+        "date": "Dec 28",
         "count": 0,
-        "econ": [],
+        "econ": [
+          "Goods Trade Balance",
+          "Prelim Wholesale Inventories m/m",
+          "President Trump Speaks"
+        ],
         "before": [],
         "after": []
       },
       {
         "day": "Tue",
-        "date": "Dec 22",
+        "date": "Dec 29",
         "count": 0,
         "econ": [],
         "before": [],
@@ -150,7 +154,7 @@
       },
       {
         "day": "Wed",
-        "date": "Dec 23",
+        "date": "Dec 30",
         "count": 0,
         "econ": [],
         "before": [],
@@ -158,7 +162,7 @@
       },
       {
         "day": "Thu",
-        "date": "Dec 24",
+        "date": "Dec 31",
         "count": 0,
         "econ": [],
         "before": [],
@@ -166,7 +170,7 @@
       },
       {
         "day": "Fri",
-        "date": "Dec 25",
+        "date": "Jan 01",
         "count": 0,
         "econ": [],
         "before": [],
