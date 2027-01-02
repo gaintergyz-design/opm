@@ -1,0 +1,16 @@
+{
+  "stem": "sp500-2027-eps-concentration-20270102",
+  "eyebrow": "S&P 500 · 2027 EPS FORECAST",
+  "title_top": "Strip out Nvidia and Micron",
+  "title_big": ["16.4%", "→ 9.5%"],
+  "subtitle": "2027E S&P 500 EPS growth · the 6.9pp removed by two stocks",
+  "meta": "2027E EPS GROWTH · PERCENTAGE POINTS & RELATIVE CHANGE",
+  "numbers": {
+    "all": 16.4,
+    "exTwo": 9.5,
+    "deltaPp": 6.9,
+    "dropPct": 42.1
+  },
+  "caption": "$NVDA $MU S&P 500 2027E EPS growth is +16.4%.\n\nStrip out Nvidia and Micron and it falls to +9.5% — a 42% slowdown.\n\nIs 2027 earnings growth really that concentrated?\nSee the chart here 👇",
+  "notes": "User-provided figures: S&P 500 constituents 2027E EPS growth 16.4%; excluding NVDA (Nvidia) and MU (Micron) 9.5%; drop >40%. Derived: -6.9pp and -42.1% relative to 16.4% (rounded to -42% on card). No source/date claimed on card per OPM footer convention. Card all English, M=60, 1080x1350, no diagonal watermark, OPM wordmark top-right, eyebrow top-aligned, uniform module gap gOut=28, real NVDA/MU logos from assets/sp500-2027-eps/badges/."
+}

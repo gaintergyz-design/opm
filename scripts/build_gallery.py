@@ -170,7 +170,8 @@ POST_NAME = {'sp500-death-cross': 'S&P 500 Death Cross',
     'berkshire-vs-sp500': 'Berkshire vs S&P 500 · Annual Returns',
     'memory-report': 'JPMorgan: Global Memory Report (3 cards)',
     'cybersecurity-gemini-hack': 'Cybersecurity Rally · Gemini Code Theft (2 cards)',
-    'us-sector-scorecard-clean': '2026 Sector ETF Scorecard · Name / Ticker Swap'}
+    'us-sector-scorecard-clean': '2026 Sector ETF Scorecard · Name / Ticker Swap',
+    'sp500-2027-eps-concentration': 'S&P 500 2027 EPS Growth · Two-Stock Concentration'}
 ORDER = ['on-deck', 'winners-losers', 'week-ahead', 'the-close',
          'who-owns-nvda', 'who-owns-spcx', 'who-owns-meta', 'who-owns-aapl',
          'who-owns-msft', 'etf-omah', 'anthropic-s1', 'cpi',
