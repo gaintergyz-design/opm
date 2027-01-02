@@ -1,0 +1,43 @@
+{
+  "stem": "nvda-2026-reset-20270102",
+  "eyebrow": "NVDA · WALL STREET'S 2027 OUTLOOK",
+  "title_top": "Nvidia's 2026 washout",
+  "title_big": ["2027 ", "RESET"],
+  "meta": "NVDA · 2026 FULL YEAR · AS OF DEC 31, 2026 ET",
+  "tag_colors": {
+    "2026 PRESSURE": { "color": "#F1541E", "ink": "#B93A12", "soft": "#FFF2EC" },
+    "FINANCING":     { "color": "#2563EB", "ink": "#1D4ED8", "soft": "#EAF1FF" },
+    "COMPLIANCE":    { "color": "#FF8A1E", "ink": "#A85C00", "soft": "#FFF4E0" },
+    "BUYBACKS":      { "color": "#00A98C", "ink": "#00785F", "soft": "#EAF7F3" }
+  },
+  "modules": [
+    {
+      "tag": "2026 PRESSURE",
+      "type": "stats",
+      "stats": [
+        { "big": "$5T → $3.2T", "size": 60, "sub": "Market cap off its 2026 peak" },
+        { "big": "-27%+", "size": 68, "sub": "Full-year · worst since 2022" }
+      ]
+    },
+    {
+      "tag": "FINANCING",
+      "type": "point",
+      "title_lines": ["Reset customer", "financing"],
+      "desc_lines": ["Adjust customer funding", "to ease demand concerns"]
+    },
+    {
+      "tag": "COMPLIANCE",
+      "type": "point",
+      "title_lines": ["Tighten", "compliance"],
+      "desc_lines": ["Strengthen compliance", "to rebuild market trust"]
+    },
+    {
+      "tag": "BUYBACKS",
+      "type": "point",
+      "title_lines": ["Expand share", "repurchases"],
+      "desc_lines": ["Larger buybacks to support", "and turn sentiment around"]
+    }
+  ],
+  "caption": "$NVDA -27%+ in 2026, worst year since 2022\nMarket cap fell from a $5T peak to ~$3.2T.\nWall Street's 2027 fix: reset customer financing, tighten compliance, expand buybacks.\nCan those levers turn sentiment around? $NVDA",
+  "notes": "Source material supplied by user (2027-01-02). 2x2 grid layout: four equal 464x440 cards with 32px gaps, TOP=296 -> BOT=1208. All English, $T convention; footer meta marks full-year as of Dec 31, 2026 ET. Chinese caption lives only in captions-zh/ and workspace output/, never in out/."
+}
